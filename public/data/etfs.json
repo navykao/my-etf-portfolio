@@ -3,11 +3,11 @@
     "symbol": "GLDM",
     "name": "SPDR Gold MiniShares Trust",
     "type": "ETF",
-    "price": 72.66,
-    "change": 0.31,
-    "changePercent": 0.4285,
-    "open": 72.59,
-    "dayHigh": 72.695,
+    "price": 73.23,
+    "change": 0.88,
+    "changePercent": 1.2163,
+    "open": 72.48,
+    "dayHigh": 73.52,
     "dayLow": 72.38,
     "previousClose": 72.35,
     "high52w": 109.74,
@@ -23,7 +23,7 @@
     "divGrowth5Y": null,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1,
     "beta": null,
     "yieldTTM": 0,
@@ -63,14 +63,6 @@
     "return5Y": null,
     "return10Y": null,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 76.38,
-        "h": 76.95,
-        "l": 75.972,
-        "c": 76.099998,
-        "v": 6340300
-      },
       {
         "t": 1794960000,
         "o": 74.75,
@@ -222,6 +214,14 @@
         "l": 72.745,
         "c": 73.21,
         "v": 3735900
+      },
+      {
+        "t": 1797379200,
+        "o": 72.055,
+        "h": 72.4,
+        "l": 71.45,
+        "c": 72.35,
+        "v": 6037500
       }
     ],
     "top10Holdings": [],
@@ -231,12 +231,12 @@
     "symbol": "QTUM",
     "name": "",
     "type": "ETF",
-    "price": 129.79,
-    "change": 5.03,
-    "changePercent": 4.0317,
-    "open": 127.58,
-    "dayHigh": 129.86,
-    "dayLow": 127.58,
+    "price": 131.44,
+    "change": 6.68,
+    "changePercent": 5.3543,
+    "open": 127.66,
+    "dayHigh": 131.7499,
+    "dayLow": 127.66,
     "previousClose": 124.76,
     "high52w": 170,
     "low52w": 101.41,
@@ -251,7 +251,7 @@
     "divGrowth5Y": 0,
     "divGrowth10Y": 0,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 86,
     "beta": 0,
     "yieldTTM": 0,
@@ -373,14 +373,6 @@
     "return5Y": 0,
     "return10Y": 0,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 124.51,
-        "h": 124.51,
-        "l": 120.17,
-        "c": 122.42,
-        "v": 335900
-      },
       {
         "t": 1794960000,
         "o": 123.59,
@@ -532,6 +524,14 @@
         "l": 121.24,
         "c": 121.4,
         "v": 234400
+      },
+      {
+        "t": 1797379200,
+        "o": 124.48,
+        "h": 125.28,
+        "l": 121.86,
+        "c": 124.76,
+        "v": 556100
       }
     ]
   },
@@ -539,15 +539,15 @@
     "symbol": "SPYI",
     "name": "NEOS S&P 500 High Income ETF",
     "type": "ETF",
-    "price": 49.15,
-    "change": 1.07,
-    "changePercent": 2.2255,
-    "open": 48.69,
-    "dayHigh": 49.19,
+    "price": 49.6,
+    "change": 1.52,
+    "changePercent": 3.1614,
+    "open": 48.68,
+    "dayHigh": 49.6,
     "dayLow": 48.67,
     "previousClose": 48.08,
     "high52w": 54.47,
-    "low52w": 47.575,
+    "low52w": 47.515,
     "volume": 0,
     "avgVolume": 0,
     "totalAssets": 12600000000,
@@ -559,7 +559,7 @@
     "divGrowth5Y": 0,
     "divGrowth10Y": 0,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 470,
     "beta": 0,
     "yieldTTM": 0,
@@ -681,14 +681,6 @@
     "return5Y": 0,
     "return10Y": 0,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 51.58,
-        "h": 51.6,
-        "l": 50.79,
-        "c": 51.12,
-        "v": 3263800
-      },
       {
         "t": 1794960000,
         "o": 50.73,
@@ -840,6 +832,14 @@
         "l": 48.060001,
         "c": 48.07,
         "v": 3686600
+      },
+      {
+        "t": 1797379200,
+        "o": 47.79,
+        "h": 48.24,
+        "l": 47.51,
+        "c": 48.080002,
+        "v": 4238800
       }
     ]
   },
@@ -847,12 +847,12 @@
     "symbol": "QQQI",
     "name": "NEOS Nasdaq-100 High Income ETF",
     "type": "ETF",
-    "price": 48.86,
-    "change": 1.34,
-    "changePercent": 2.8199,
-    "open": 48.24,
-    "dayHigh": 48.925,
-    "dayLow": 48.24,
+    "price": 49.38,
+    "change": 1.86,
+    "changePercent": 3.9141,
+    "open": 48.29,
+    "dayHigh": 49.395,
+    "dayLow": 48.27,
     "previousClose": 47.52,
     "high52w": 57.84,
     "low52w": 45.31,
@@ -867,7 +867,7 @@
     "divGrowth5Y": 0,
     "divGrowth10Y": 0,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 107,
     "beta": 0,
     "yieldTTM": 0,
@@ -989,14 +989,6 @@
     "return5Y": 0,
     "return10Y": 0,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 50.025002,
-        "h": 50.047001,
-        "l": 48.86,
-        "c": 49.55,
-        "v": 6939100
-      },
       {
         "t": 1794960000,
         "o": 49.27,
@@ -1148,6 +1140,14 @@
         "l": 47.19,
         "c": 47.2,
         "v": 4798100
+      },
+      {
+        "t": 1797379200,
+        "o": 47.275,
+        "h": 47.7,
+        "l": 46.74,
+        "c": 47.52,
+        "v": 4298400
       }
     ]
   },
@@ -1155,11 +1155,11 @@
     "symbol": "AVUV",
     "name": "Avantis U.S. Small Cap Value ETF",
     "type": "ETF",
-    "price": 109.68,
-    "change": 1.32,
-    "changePercent": 1.2182,
-    "open": 108.85,
-    "dayHigh": 109.75,
+    "price": 110.32,
+    "change": 1.96,
+    "changePercent": 1.8088,
+    "open": 108.9,
+    "dayHigh": 110.36,
     "dayLow": 108.765,
     "previousClose": 108.36,
     "high52w": 129.05,
@@ -1175,7 +1175,7 @@
     "divGrowth5Y": 0,
     "divGrowth10Y": 0,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 791,
     "beta": 0,
     "yieldTTM": 0,
@@ -1292,14 +1292,6 @@
     "return5Y": 0,
     "return10Y": 0,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 120.13,
-        "h": 121.051003,
-        "l": 118.785,
-        "c": 119,
-        "v": 1225200
-      },
       {
         "t": 1794960000,
         "o": 118.65,
@@ -1451,6 +1443,14 @@
         "l": 108.22,
         "c": 108.24,
         "v": 2309800
+      },
+      {
+        "t": 1797379200,
+        "o": 107.735,
+        "h": 108.76,
+        "l": 107.28,
+        "c": 108.36,
+        "v": 2465300
       }
     ]
   },
@@ -1458,12 +1458,12 @@
     "symbol": "SOXL",
     "name": "Direxion Daily Semiconductor Bull 3X ETF",
     "type": "ETF",
-    "price": 42.62,
-    "change": 6.66,
-    "changePercent": 18.5206,
-    "open": 39.3075,
-    "dayHigh": 42.94,
-    "dayLow": 39.3075,
+    "price": 45.1,
+    "change": 9.14,
+    "changePercent": 25.4171,
+    "open": 39.995,
+    "dayHigh": 45.73,
+    "dayLow": 39.87,
     "previousClose": 35.96,
     "high52w": 302,
     "low52w": 24.605,
@@ -1478,7 +1478,7 @@
     "divGrowth5Y": 71.15,
     "divGrowth10Y": 118.15,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 38,
     "beta": null,
     "yieldTTM": null,
@@ -1595,14 +1595,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 50.51,
-        "h": 50.58,
-        "l": 43.51,
-        "c": 49.07,
-        "v": 266118300
-      },
       {
         "t": 1794960000,
         "o": 51.24,
@@ -1754,6 +1746,14 @@
         "l": 30.12,
         "c": 30.14,
         "v": 252517500
+      },
+      {
+        "t": 1797379200,
+        "o": 34.69,
+        "h": 37.060001,
+        "l": 32.72,
+        "c": 35.96,
+        "v": 304746100
       }
     ]
   },
@@ -1761,12 +1761,12 @@
     "symbol": "VOO",
     "name": "Vanguard S&P 500 ETF",
     "type": "ETF",
-    "price": 654.55,
-    "change": 14.72,
-    "changePercent": 2.3006,
-    "open": 646.905,
-    "dayHigh": 655.27,
-    "dayLow": 646.905,
+    "price": 660.95,
+    "change": 21.12,
+    "changePercent": 3.3009,
+    "open": 647.99,
+    "dayHigh": 661.13,
+    "dayLow": 647.77,
     "previousClose": 639.83,
     "high52w": 718.47,
     "low52w": 578.46,
@@ -1781,7 +1781,7 @@
     "divGrowth5Y": 5.76,
     "divGrowth10Y": 6.07,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 515,
     "beta": 1,
     "yieldTTM": 1.26,
@@ -1821,14 +1821,6 @@
     "return5Y": 89.94,
     "return10Y": 324.78,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 678.82001,
-        "h": 679.97998,
-        "l": 668.27002,
-        "c": 673.19,
-        "v": 10039700
-      },
       {
         "t": 1794960000,
         "o": 674.10999,
@@ -1980,6 +1972,14 @@
         "l": 632.79999,
         "c": 633.02002,
         "v": 14057900
+      },
+      {
+        "t": 1797379200,
+        "o": 635.95001,
+        "h": 642.12,
+        "l": 632.14001,
+        "c": 639.83002,
+        "v": 23535500
       }
     ],
     "top10Holdings": [
@@ -2085,12 +2085,12 @@
     "symbol": "IVV",
     "name": "iShares Core S&P 500 ETF",
     "type": "ETF",
-    "price": 712.42,
-    "change": 15.94,
-    "changePercent": 2.2887,
-    "open": 704.535,
-    "dayHigh": 713.17,
-    "dayLow": 704.535,
+    "price": 719.29,
+    "change": 22.81,
+    "changePercent": 3.275,
+    "open": 705.28,
+    "dayHigh": 719.59,
+    "dayLow": 705.11,
     "previousClose": 696.48,
     "high52w": 785.03,
     "low52w": 632.14,
@@ -2105,7 +2105,7 @@
     "divGrowth5Y": 7.22,
     "divGrowth10Y": 5.41,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 508,
     "beta": 1,
     "yieldTTM": 1.27,
@@ -2145,14 +2145,6 @@
     "return5Y": 90.22,
     "return10Y": 324.75,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 741.65002,
-        "h": 743.030029,
-        "l": 730.29999,
-        "c": 735.70001,
-        "v": 4395500
-      },
       {
         "t": 1794960000,
         "o": 736.62,
@@ -2304,6 +2296,14 @@
         "l": 688.69,
         "c": 688.94,
         "v": 15265700
+      },
+      {
+        "t": 1797379200,
+        "o": 692.15002,
+        "h": 698.82001,
+        "l": 688.030029,
+        "c": 696.47998,
+        "v": 21592400
       }
     ],
     "top10Holdings": [
@@ -2409,12 +2409,12 @@
     "symbol": "SPY",
     "name": "State Street SPDR S&P 500 ETF T",
     "type": "ETF",
-    "price": 712.07,
-    "change": 15.92,
-    "changePercent": 2.2869,
-    "open": 703.655,
-    "dayHigh": 712.86,
-    "dayLow": 703.655,
+    "price": 719.14,
+    "change": 22.99,
+    "changePercent": 3.3024,
+    "open": 704.91,
+    "dayHigh": 719.24,
+    "dayLow": 704.86,
     "previousClose": 696.15,
     "high52w": 781.62,
     "low52w": 629.28,
@@ -2429,7 +2429,7 @@
     "divGrowth5Y": 5.82,
     "divGrowth10Y": 5.49,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 506,
     "beta": 1,
     "yieldTTM": 1.28,
@@ -2469,14 +2469,6 @@
     "return5Y": 89.53,
     "return10Y": 322.83,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 738.39001,
-        "h": 739.76001,
-        "l": 727,
-        "c": 732.44,
-        "v": 71636300
-      },
       {
         "t": 1794960000,
         "o": 733.37,
@@ -2628,6 +2620,14 @@
         "l": 688.45001,
         "c": 688.57001,
         "v": 75841500
+      },
+      {
+        "t": 1797379200,
+        "o": 691.90002,
+        "h": 698.62,
+        "l": 687.76001,
+        "c": 696.15002,
+        "v": 64870200
       }
     ],
     "top10Holdings": [
@@ -2733,11 +2733,11 @@
     "symbol": "VTI",
     "name": "Vanguard Total Stock Market ETF",
     "type": "ETF",
-    "price": 351.51,
-    "change": 7.69,
-    "changePercent": 2.2366,
-    "open": 348.095,
-    "dayHigh": 351.8985,
+    "price": 354.71,
+    "change": 10.89,
+    "changePercent": 3.1674,
+    "open": 348,
+    "dayHigh": 354.8,
     "dayLow": 348,
     "previousClose": 343.82,
     "high52w": 385.1199,
@@ -2753,7 +2753,7 @@
     "divGrowth5Y": 5.92,
     "divGrowth10Y": 6.34,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2531,
     "beta": 1,
     "yieldTTM": 1.3,
@@ -2891,14 +2891,6 @@
     "return5Y": 79.89,
     "return10Y": 306.13,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 363.47,
-        "h": 364.10001,
-        "l": 357.73999,
-        "c": 360.19,
-        "v": 4541500
-      },
       {
         "t": 1794960000,
         "o": 360.67001,
@@ -3050,6 +3042,14 @@
         "l": 340.26001,
         "c": 340.26001,
         "v": 6040800
+      },
+      {
+        "t": 1797379200,
+        "o": 342.089996,
+        "h": 345.10999,
+        "l": 339.78,
+        "c": 343.82001,
+        "v": 4698200
       }
     ]
   },
@@ -3057,12 +3057,12 @@
     "symbol": "TQQQ",
     "name": "ProShares UltraPro QQQ",
     "type": "ETF",
-    "price": 49.77,
-    "change": 4.32,
-    "changePercent": 9.505,
-    "open": 47.71,
-    "dayHigh": 49.964999999999996,
-    "dayLow": 47.71,
+    "price": 51.51,
+    "change": 6.06,
+    "changePercent": 13.3333,
+    "open": 47.96,
+    "dayHigh": 51.56,
+    "dayLow": 47.86,
     "previousClose": 45.45,
     "high52w": 88.09,
     "low52w": 37.32,
@@ -3077,7 +3077,7 @@
     "divGrowth5Y": 501.61,
     "divGrowth10Y": 81.33,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 107,
     "beta": null,
     "yieldTTM": null,
@@ -3194,14 +3194,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 53.33,
-        "h": 53.39,
-        "l": 49.38,
-        "c": 51.81,
-        "v": 120958000
-      },
       {
         "t": 1794960000,
         "o": 52.81,
@@ -3353,6 +3345,14 @@
         "l": 42.89,
         "c": 42.94,
         "v": 102363700
+      },
+      {
+        "t": 1797379200,
+        "o": 44.73,
+        "h": 46.07,
+        "l": 43.18,
+        "c": 45.45,
+        "v": 84930500
       }
     ]
   },
@@ -3360,12 +3360,12 @@
     "symbol": "QQQ",
     "name": "Invesco QQQ Trust, Series 1",
     "type": "ETF",
-    "price": 659.07,
-    "change": 20.13,
-    "changePercent": 3.1505,
-    "open": 649.55,
-    "dayHigh": 660,
-    "dayLow": 649.55,
+    "price": 667.39,
+    "change": 28.45,
+    "changePercent": 4.4527,
+    "open": 650.66,
+    "dayHigh": 667.68,
+    "dayLow": 650.19,
     "previousClose": 638.94,
     "high52w": 762.86,
     "low52w": 555.6,
@@ -3380,7 +3380,7 @@
     "divGrowth5Y": 9.72,
     "divGrowth10Y": 9.12,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 104,
     "beta": 1.15,
     "yieldTTM": 0.5,
@@ -3420,14 +3420,6 @@
     "return5Y": 123.5,
     "return10Y": 617.03,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 663.049988,
-        "h": 663.35999,
-        "l": 646.64001,
-        "c": 656.95001,
-        "v": 55693800
-      },
       {
         "t": 1794960000,
         "o": 661.030029,
@@ -3579,6 +3571,14 @@
         "l": 626.34003,
         "c": 626.53003,
         "v": 42917000
+      },
+      {
+        "t": 1797379200,
+        "o": 635.35999,
+        "h": 641.91998,
+        "l": 627.83002,
+        "c": 638.94,
+        "v": 49667300
       }
     ],
     "top10Holdings": [
@@ -3684,12 +3684,12 @@
     "symbol": "SMH",
     "name": "VanEck Semiconductor ETF",
     "type": "ETF",
-    "price": 457.81,
-    "change": 25.52,
-    "changePercent": 5.9034,
-    "open": 445.449,
-    "dayHigh": 459.2,
-    "dayLow": 445.449,
+    "price": 468.28,
+    "change": 35.99,
+    "changePercent": 8.3254,
+    "open": 447.928,
+    "dayHigh": 468.88,
+    "dayLow": 447.864,
     "previousClose": 432.29,
     "high52w": 671.83,
     "low52w": 338.062,
@@ -3704,7 +3704,7 @@
     "divGrowth5Y": 8.02,
     "divGrowth10Y": 6.83,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 26,
     "beta": 1.35,
     "yieldTTM": 0.55,
@@ -3842,14 +3842,6 @@
     "return5Y": 381,
     "return10Y": 2174.97,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 466.42999,
-        "h": 466.42999,
-        "l": 445.32001,
-        "c": 460.10001,
-        "v": 12251100
-      },
       {
         "t": 1794960000,
         "o": 467.98001,
@@ -4001,6 +3993,14 @@
         "l": 409.41,
         "c": 409.57999,
         "v": 7613400
+      },
+      {
+        "t": 1797379200,
+        "o": 427,
+        "h": 436.10001,
+        "l": 419.040009,
+        "c": 432.29001,
+        "v": 11168900
       }
     ]
   },
@@ -4008,12 +4008,12 @@
     "symbol": "VGT",
     "name": "Vanguard Information Tech ETF",
     "type": "ETF",
-    "price": 105.41,
-    "change": 3.7,
-    "changePercent": 3.6378,
-    "open": 103.83,
-    "dayHigh": 105.61,
-    "dayLow": 103.83,
+    "price": 107.09,
+    "change": 5.38,
+    "changePercent": 5.2895,
+    "open": 104.11,
+    "dayHigh": 107.1,
+    "dayLow": 104.11,
     "previousClose": 101.71,
     "high52w": 130.66,
     "low52w": 83.09,
@@ -4028,7 +4028,7 @@
     "divGrowth5Y": 2.54,
     "divGrowth10Y": 5.49,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 320,
     "beta": 1.22,
     "yieldTTM": 0.45,
@@ -4166,14 +4166,6 @@
     "return5Y": 155.44,
     "return10Y": 835.06,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 108.19,
-        "h": 108.22,
-        "l": 104.5,
-        "c": 106.81,
-        "v": 8031300
-      },
       {
         "t": 1794960000,
         "o": 107.79,
@@ -4325,6 +4317,14 @@
         "l": 99.12,
         "c": 99.14,
         "v": 4879000
+      },
+      {
+        "t": 1797379200,
+        "o": 101.19,
+        "h": 102.22,
+        "l": 99.38,
+        "c": 101.71,
+        "v": 4868900
       }
     ]
   },
@@ -4332,12 +4332,12 @@
     "symbol": "XLK",
     "name": "State Street Technology Select ",
     "type": "ETF",
-    "price": 162.67,
-    "change": 6.13,
-    "changePercent": 3.9159,
-    "open": 160.105,
-    "dayHigh": 163.015,
-    "dayLow": 160.105,
+    "price": 165.48,
+    "change": 8.94,
+    "changePercent": 5.711,
+    "open": 160.53,
+    "dayHigh": 165.54,
+    "dayLow": 160.5,
     "previousClose": 156.54,
     "high52w": 203.25,
     "low52w": 126.68,
@@ -4352,7 +4352,7 @@
     "divGrowth5Y": 6.84,
     "divGrowth10Y": 6.52,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 79,
     "beta": 1.2,
     "yieldTTM": 0.85,
@@ -4490,14 +4490,6 @@
     "return5Y": 166.99,
     "return10Y": 812.95,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 165.35001,
-        "h": 165.53,
-        "l": 159.63,
-        "c": 163.25999,
-        "v": 17317200
-      },
       {
         "t": 1794960000,
         "o": 164.66,
@@ -4649,6 +4641,14 @@
         "l": 151.94,
         "c": 152,
         "v": 12019800
+      },
+      {
+        "t": 1797379200,
+        "o": 155.55,
+        "h": 157.41,
+        "l": 152.92999,
+        "c": 156.53999,
+        "v": 14792000
       }
     ]
   },
@@ -4656,12 +4656,12 @@
     "symbol": "VUG",
     "name": "Vanguard Growth ETF",
     "type": "ETF",
-    "price": 79.96,
-    "change": 2.51,
-    "changePercent": 3.2408,
-    "open": 78.905,
-    "dayHigh": 80.12,
-    "dayLow": 78.905,
+    "price": 80.85,
+    "change": 3.4,
+    "changePercent": 4.3899,
+    "open": 78.95,
+    "dayHigh": 80.9,
+    "dayLow": 78.94,
     "previousClose": 77.45,
     "high52w": 92.995,
     "low52w": 69.63,
@@ -4676,7 +4676,7 @@
     "divGrowth5Y": 3.59,
     "divGrowth10Y": 3.75,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 139,
     "beta": 1.13,
     "yieldTTM": 0.52,
@@ -4814,14 +4814,6 @@
     "return5Y": 103.01,
     "return10Y": 436.81,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 82.12,
-        "h": 82.2,
-        "l": 80.28,
-        "c": 81.44,
-        "v": 11181000
-      },
       {
         "t": 1794960000,
         "o": 82.029999,
@@ -4973,6 +4965,14 @@
         "l": 76.3,
         "c": 76.3,
         "v": 10760200
+      },
+      {
+        "t": 1797379200,
+        "o": 77.12,
+        "h": 77.82,
+        "l": 76.15,
+        "c": 77.45,
+        "v": 12810900
       }
     ]
   },
@@ -4980,11 +4980,11 @@
     "symbol": "VEA",
     "name": "Vanguard FTSE Developed Markets",
     "type": "ETF",
-    "price": 65.33,
-    "change": 0.79,
-    "changePercent": 1.224,
-    "open": 65.025,
-    "dayHigh": 65.35,
+    "price": 65.83,
+    "change": 1.29,
+    "changePercent": 1.9988,
+    "open": 65.01,
+    "dayHigh": 65.85,
     "dayLow": 64.95,
     "previousClose": 64.54,
     "high52w": 74.0351,
@@ -5000,7 +5000,7 @@
     "divGrowth5Y": 12,
     "divGrowth10Y": 6.01,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2839,
     "beta": 0.86,
     "yieldTTM": 3.05,
@@ -5138,14 +5138,6 @@
     "return5Y": 58.01,
     "return10Y": 161.65,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 67.77,
-        "h": 67.84,
-        "l": 67.11,
-        "c": 67.41,
-        "v": 13156600
-      },
       {
         "t": 1794960000,
         "o": 67.099998,
@@ -5297,6 +5289,14 @@
         "l": 64.42,
         "c": 64.44,
         "v": 17033200
+      },
+      {
+        "t": 1797379200,
+        "o": 64.3,
+        "h": 64.67,
+        "l": 63.9,
+        "c": 64.54,
+        "v": 23366800
       }
     ]
   },
@@ -5304,12 +5304,12 @@
     "symbol": "BND",
     "name": "Vanguard Total Bond Market ETF",
     "type": "ETF",
-    "price": 70.88,
-    "change": -0.5,
-    "changePercent": -0.7005,
-    "open": 70.935,
-    "dayHigh": 70.94500000000001,
-    "dayLow": 70.8,
+    "price": 70.79,
+    "change": -0.59,
+    "changePercent": -0.8266,
+    "open": 70.9,
+    "dayHigh": 70.9158,
+    "dayLow": 70.79,
     "previousClose": 71.38,
     "high52w": 75.23,
     "low52w": 69.652,
@@ -5324,7 +5324,7 @@
     "divGrowth5Y": 7.99,
     "divGrowth10Y": 3.38,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 10600,
     "beta": 0.06,
     "yieldTTM": 2.9,
@@ -5366,14 +5366,6 @@
     "return5Y": 0.24,
     "return10Y": 16.75,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 70.57,
-        "h": 70.77,
-        "l": 70.55,
-        "c": 70.71,
-        "v": 15708300
-      },
       {
         "t": 1794960000,
         "o": 70.77,
@@ -5525,6 +5517,14 @@
         "l": 71.41,
         "c": 71.55,
         "v": 10399100
+      },
+      {
+        "t": 1797379200,
+        "o": 71.44,
+        "h": 71.53,
+        "l": 71.26,
+        "c": 71.38,
+        "v": 11389200
       }
     ]
   },
@@ -5532,11 +5532,11 @@
     "symbol": "VXUS",
     "name": "Vanguard Total International St",
     "type": "ETF",
-    "price": 77.97,
-    "change": 1.06,
-    "changePercent": 1.3782,
-    "open": 77.6425,
-    "dayHigh": 78.00500000000001,
+    "price": 78.53,
+    "change": 1.62,
+    "changePercent": 2.1064,
+    "open": 77.545,
+    "dayHigh": 78.56,
     "dayLow": 77.47,
     "previousClose": 76.91,
     "high52w": 88.62,
@@ -5552,7 +5552,7 @@
     "divGrowth5Y": 11.35,
     "divGrowth10Y": 6.14,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 37,
     "beta": 0.85,
     "yieldTTM": 2.8,
@@ -5686,14 +5686,6 @@
     "return5Y": 50.75,
     "return10Y": 152.54,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 80.45,
-        "h": 80.56,
-        "l": 79.65,
-        "c": 80.11,
-        "v": 6908500
-      },
       {
         "t": 1794960000,
         "o": 79.73,
@@ -5845,6 +5837,14 @@
         "l": 76.57,
         "c": 76.59,
         "v": 10361800
+      },
+      {
+        "t": 1797379200,
+        "o": 76.66,
+        "h": 77.029999,
+        "l": 76.15,
+        "c": 76.91,
+        "v": 9721300
       }
     ]
   },
@@ -5852,12 +5852,12 @@
     "symbol": "SOXX",
     "name": "iShares PHLX SOX Semiconductor ",
     "type": "ETF",
-    "price": 145.15,
-    "change": 8.31,
-    "changePercent": 6.0728,
-    "open": 140.9025,
-    "dayHigh": 145.525,
-    "dayLow": 140.9025,
+    "price": 148.78,
+    "change": 11.94,
+    "changePercent": 8.7255,
+    "open": 141.765,
+    "dayHigh": 149.05,
+    "dayLow": 141.65,
     "previousClose": 136.84,
     "high52w": 218.65,
     "low52w": 94.81,
@@ -5872,7 +5872,7 @@
     "divGrowth5Y": 9.81,
     "divGrowth10Y": 15.63,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 33,
     "beta": 1.33,
     "yieldTTM": 0.6,
@@ -5912,14 +5912,6 @@
     "return5Y": 280.39,
     "return10Y": 1770.31,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 142.89,
-        "h": 142.99001,
-        "l": 136.16,
-        "c": 141.46001,
-        "v": 39173300
-      },
       {
         "t": 1794960000,
         "o": 143.77,
@@ -6071,6 +6063,14 @@
         "l": 128.34,
         "c": 128.39999,
         "v": 29310100
+      },
+      {
+        "t": 1797379200,
+        "o": 134.82001,
+        "h": 138.25,
+        "l": 132.089996,
+        "c": 136.84,
+        "v": 42151200
       }
     ],
     "top10Holdings": [
@@ -6176,11 +6176,11 @@
     "symbol": "FTEC",
     "name": "Fidelity MSCI Information Technology Index ETF",
     "type": "ETF",
-    "price": 251.64,
-    "change": 8.8,
-    "changePercent": 3.6238,
-    "open": 248.81,
-    "dayHigh": 252.1,
+    "price": 255.56,
+    "change": 12.72,
+    "changePercent": 5.238,
+    "open": 248.58,
+    "dayHigh": 255.68,
     "dayLow": 248.58,
     "previousClose": 242.84,
     "high52w": 311.83,
@@ -6196,7 +6196,7 @@
     "divGrowth5Y": 3.88,
     "divGrowth10Y": 7.99,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 292,
     "beta": null,
     "yieldTTM": null,
@@ -6313,14 +6313,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 257.98001,
-        "h": 257.98999,
-        "l": 249.31,
-        "c": 254.73,
-        "v": 453400
-      },
       {
         "t": 1794960000,
         "o": 256.95001,
@@ -6472,6 +6464,14 @@
         "l": 236.5,
         "c": 236.55,
         "v": 254900
+      },
+      {
+        "t": 1797379200,
+        "o": 241.35001,
+        "h": 244.059998,
+        "l": 237.38,
+        "c": 242.84,
+        "v": 289500
       }
     ]
   },
@@ -6479,12 +6479,12 @@
     "symbol": "AGG",
     "name": "iShares Core U.S. Aggregate Bon",
     "type": "ETF",
-    "price": 95.91,
-    "change": -0.28,
-    "changePercent": -0.2911,
-    "open": 95.935,
-    "dayHigh": 95.945,
-    "dayLow": 95.795,
+    "price": 95.81,
+    "change": -0.38,
+    "changePercent": -0.3951,
+    "open": 95.94,
+    "dayHigh": 95.9575,
+    "dayLow": 95.785,
     "previousClose": 96.19,
     "high52w": 101.4557,
     "low52w": 93.835,
@@ -6499,7 +6499,7 @@
     "divGrowth5Y": 11.34,
     "divGrowth10Y": 3.63,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 9800,
     "beta": 0.06,
     "yieldTTM": 2.85,
@@ -6541,14 +6541,6 @@
     "return5Y": 0.16,
     "return10Y": 16.48,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 95.11,
-        "h": 95.38,
-        "l": 95.080002,
-        "c": 95.26,
-        "v": 12228700
-      },
       {
         "t": 1794960000,
         "o": 95.39,
@@ -6700,6 +6692,14 @@
         "l": 96.28,
         "c": 96.47,
         "v": 13906200
+      },
+      {
+        "t": 1797379200,
+        "o": 96.31,
+        "h": 96.45,
+        "l": 96.07,
+        "c": 96.19,
+        "v": 11552900
       }
     ]
   },
@@ -6707,11 +6707,11 @@
     "symbol": "VT",
     "name": "Vanguard Total World Stock Inde",
     "type": "ETF",
-    "price": 146.91,
-    "change": 2.77,
-    "changePercent": 1.9217,
-    "open": 145.71,
-    "dayHigh": 146.97,
+    "price": 148.04,
+    "change": 3.9,
+    "changePercent": 2.7057,
+    "open": 145.67,
+    "dayHigh": 148.08,
     "dayLow": 145.67,
     "previousClose": 144.14,
     "high52w": 162.71,
@@ -6727,7 +6727,7 @@
     "divGrowth5Y": 9.91,
     "divGrowth10Y": 6.64,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 314,
     "beta": 0.93,
     "yieldTTM": 1.75,
@@ -6861,14 +6861,6 @@
     "return5Y": 68.1,
     "return10Y": 232.27,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 152,
-        "h": 152.080002,
-        "l": 149.77,
-        "c": 150.64999,
-        "v": 3440000
-      },
       {
         "t": 1794960000,
         "o": 150.53999,
@@ -7020,6 +7012,14 @@
         "l": 142.89999,
         "c": 142.91,
         "v": 5443300
+      },
+      {
+        "t": 1797379200,
+        "o": 143.39,
+        "h": 144.5,
+        "l": 142.55,
+        "c": 144.14,
+        "v": 8306400
       }
     ]
   },
@@ -7027,12 +7027,12 @@
     "symbol": "SPMO",
     "name": "Invesco S&P 500 Momentum ETF",
     "type": "ETF",
-    "price": 127.43,
-    "change": 3.71,
-    "changePercent": 2.9987,
-    "open": 125.445,
-    "dayHigh": 127.469,
-    "dayLow": 125.445,
+    "price": 129.13,
+    "change": 5.41,
+    "changePercent": 4.3728,
+    "open": 125.89,
+    "dayHigh": 129.21,
+    "dayLow": 125.88,
     "previousClose": 123.72,
     "high52w": 162.3,
     "low52w": 107.24,
@@ -7047,7 +7047,7 @@
     "divGrowth5Y": 12.03,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 104,
     "beta": 1.1,
     "yieldTTM": 0.75,
@@ -7185,14 +7185,6 @@
     "return5Y": 176.31,
     "return10Y": 508.25,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 128.558,
-        "h": 128.558,
-        "l": 125.28,
-        "c": 127.29,
-        "v": 1823000
-      },
       {
         "t": 1794960000,
         "o": 127.73,
@@ -7344,6 +7336,14 @@
         "l": 120.37,
         "c": 120.39,
         "v": 2471600
+      },
+      {
+        "t": 1797379200,
+        "o": 122.66,
+        "h": 124.23,
+        "l": 121.52,
+        "c": 123.72,
+        "v": 1643700
       }
     ]
   },
@@ -7351,11 +7351,11 @@
     "symbol": "IEFA",
     "name": "iShares Core MSCI EAFE ETF",
     "type": "ETF",
-    "price": 90.12,
-    "change": 0.96,
-    "changePercent": 1.0767,
-    "open": 89.84,
-    "dayHigh": 90.135,
+    "price": 90.75,
+    "change": 1.59,
+    "changePercent": 1.7833,
+    "open": 89.83,
+    "dayHigh": 90.82,
     "dayLow": 89.62,
     "previousClose": 89.16,
     "high52w": 101.44,
@@ -7371,7 +7371,7 @@
     "divGrowth5Y": 19.35,
     "divGrowth10Y": 8.31,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2324,
     "beta": 0.87,
     "yieldTTM": 3.1,
@@ -7509,14 +7509,6 @@
     "return5Y": 49.52,
     "return10Y": 144.24,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 94.78,
-        "h": 94.96,
-        "l": 94.040001,
-        "c": 94.37,
-        "v": 9733900
-      },
       {
         "t": 1794960000,
         "o": 93.81,
@@ -7668,6 +7660,14 @@
         "l": 89.22,
         "c": 89.25,
         "v": 14362700
+      },
+      {
+        "t": 1797379200,
+        "o": 88.83,
+        "h": 89.28,
+        "l": 88.4,
+        "c": 89.16,
+        "v": 18875100
       }
     ]
   },
@@ -7675,11 +7675,11 @@
     "symbol": "IUSB",
     "name": "iShares Core Total USD Bond Market ETF",
     "type": "ETF",
-    "price": 44.62,
-    "change": -0.12,
-    "changePercent": -0.2682,
+    "price": 44.58,
+    "change": -0.16,
+    "changePercent": -0.3576,
     "open": 44.62,
-    "dayHigh": 44.64,
+    "dayHigh": 44.635,
     "dayLow": 44.555,
     "previousClose": 44.74,
     "high52w": 47.23,
@@ -7695,7 +7695,7 @@
     "divGrowth5Y": 8.75,
     "divGrowth10Y": 6.3,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1,
     "beta": null,
     "yieldTTM": null,
@@ -7722,14 +7722,6 @@
     ],
     "sectorBreakdown": [],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 44.3,
-        "h": 44.42,
-        "l": 44.29,
-        "c": 44.39,
-        "v": 6890500
-      },
       {
         "t": 1794960000,
         "o": 44.42,
@@ -7881,6 +7873,14 @@
         "l": 44.72,
         "c": 44.85,
         "v": 6251300
+      },
+      {
+        "t": 1797379200,
+        "o": 44.77,
+        "h": 44.84,
+        "l": 44.67,
+        "c": 44.74,
+        "v": 6223800
       }
     ]
   },
@@ -7888,11 +7888,11 @@
     "symbol": "VTV",
     "name": "Vanguard Value ETF",
     "type": "ETF",
-    "price": 216.31,
-    "change": 2.48,
-    "changePercent": 1.1598,
-    "open": 214.605,
-    "dayHigh": 216.31,
+    "price": 217.88,
+    "change": 4.05,
+    "changePercent": 1.894,
+    "open": 214.7,
+    "dayHigh": 217.94,
     "dayLow": 214.5,
     "previousClose": 213.83,
     "high52w": 231.99,
@@ -7908,7 +7908,7 @@
     "divGrowth5Y": 5.88,
     "divGrowth10Y": 6.29,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 309,
     "beta": 0.87,
     "yieldTTM": 1.8,
@@ -8046,14 +8046,6 @@
     "return5Y": 65.95,
     "return10Y": 221.43,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 225.92,
-        "h": 226.92999,
-        "l": 223.31,
-        "c": 223.89999,
-        "v": 3874100
-      },
       {
         "t": 1794960000,
         "o": 222.84,
@@ -8205,6 +8197,14 @@
         "l": 212.39999,
         "c": 212.48,
         "v": 4931600
+      },
+      {
+        "t": 1797379200,
+        "o": 212.19,
+        "h": 214.53999,
+        "l": 211.61,
+        "c": 213.83,
+        "v": 4214700
       }
     ]
   },
@@ -8212,11 +8212,11 @@
     "symbol": "ITOT",
     "name": "iShares Core S&P Total U.S. Stock Market ETF",
     "type": "ETF",
-    "price": 155.22,
-    "change": 3.45,
-    "changePercent": 2.2732,
-    "open": 153.72,
-    "dayHigh": 155.3578,
+    "price": 156.6,
+    "change": 4.83,
+    "changePercent": 3.1824,
+    "open": 153.66,
+    "dayHigh": 156.66,
     "dayLow": 153.66,
     "previousClose": 151.77,
     "high52w": 171.03,
@@ -8232,7 +8232,7 @@
     "divGrowth5Y": 5.29,
     "divGrowth10Y": 6.11,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1900,
     "beta": null,
     "yieldTTM": null,
@@ -8349,14 +8349,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 161.11,
-        "h": 161.37,
-        "l": 158.57001,
-        "c": 159.72,
-        "v": 2607800
-      },
       {
         "t": 1794960000,
         "o": 159.84,
@@ -8508,6 +8500,14 @@
         "l": 150.19,
         "c": 150.22,
         "v": 4516100
+      },
+      {
+        "t": 1797379200,
+        "o": 150.95,
+        "h": 152.31,
+        "l": 149.97,
+        "c": 151.77,
+        "v": 4961200
       }
     ]
   },
@@ -8515,12 +8515,12 @@
     "symbol": "SCHG",
     "name": "Schwab U.S. Large-Cap Growth ET",
     "type": "ETF",
-    "price": 32.32,
-    "change": 0.98,
-    "changePercent": 3.127,
-    "open": 31.865,
-    "dayHigh": 32.36,
-    "dayLow": 31.865,
+    "price": 32.68,
+    "change": 1.34,
+    "changePercent": 4.2757,
+    "open": 31.91,
+    "dayHigh": 32.68,
+    "dayLow": 31.9,
     "previousClose": 31.34,
     "high52w": 37.1,
     "low52w": 27.96,
@@ -8535,7 +8535,7 @@
     "divGrowth5Y": 9.57,
     "divGrowth10Y": 4.58,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 191,
     "beta": 1.12,
     "yieldTTM": 0.55,
@@ -8673,14 +8673,6 @@
     "return5Y": 109.03,
     "return10Y": 466.22,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 33.17,
-        "h": 33.21,
-        "l": 32.43,
-        "c": 32.86,
-        "v": 14329200
-      },
       {
         "t": 1794960000,
         "o": 33.049999,
@@ -8832,6 +8824,14 @@
         "l": 30.88,
         "c": 30.89,
         "v": 12607100
+      },
+      {
+        "t": 1797379200,
+        "o": 31.19,
+        "h": 31.48,
+        "l": 30.83,
+        "c": 31.34,
+        "v": 14977200
       }
     ]
   },
@@ -8839,11 +8839,11 @@
     "symbol": "IEMG",
     "name": "iShares Core MSCI Emerging Mark",
     "type": "ETF",
-    "price": 69.52,
-    "change": 1.43,
-    "changePercent": 2.1002,
-    "open": 68.865,
-    "dayHigh": 69.545,
+    "price": 70.14,
+    "change": 2.05,
+    "changePercent": 3.0107,
+    "open": 68.85,
+    "dayHigh": 70.17,
     "dayLow": 68.79,
     "previousClose": 68.09,
     "high52w": 86.49,
@@ -8859,7 +8859,7 @@
     "divGrowth5Y": 9.77,
     "divGrowth10Y": 6.39,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2350,
     "beta": 0.9,
     "yieldTTM": 2.2,
@@ -8993,14 +8993,6 @@
     "return5Y": 42.89,
     "return10Y": 161.63,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 71.38,
-        "h": 71.44,
-        "l": 70.24,
-        "c": 71.080002,
-        "v": 15178200
-      },
       {
         "t": 1794960000,
         "o": 71.059998,
@@ -9152,6 +9144,14 @@
         "l": 66.81,
         "c": 66.86,
         "v": 19873400
+      },
+      {
+        "t": 1797379200,
+        "o": 67.66,
+        "h": 68.25,
+        "l": 67.059998,
+        "c": 68.089996,
+        "v": 20203800
       }
     ]
   },
@@ -9159,12 +9159,12 @@
     "symbol": "IWF",
     "name": "iShares Russell 1000 Growth Fun",
     "type": "ETF",
-    "price": 109.73,
-    "change": 3.51,
-    "changePercent": 3.3045,
-    "open": 108.08,
-    "dayHigh": 109.92,
-    "dayLow": 108.08,
+    "price": 111.13,
+    "change": 4.91,
+    "changePercent": 4.6225,
+    "open": 108.27,
+    "dayHigh": 111.2,
+    "dayLow": 108.27,
     "previousClose": 106.22,
     "high52w": 129.7951,
     "low52w": 101.27,
@@ -9179,7 +9179,7 @@
     "divGrowth5Y": 2.12,
     "divGrowth10Y": 1.87,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 375,
     "beta": 1.14,
     "yieldTTM": 0.55,
@@ -9317,14 +9317,6 @@
     "return5Y": 103.84,
     "return10Y": 448.43,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 111.66,
-        "h": 111.83,
-        "l": 109,
-        "c": 110.73,
-        "v": 7657800
-      },
       {
         "t": 1794960000,
         "o": 111.51,
@@ -9476,6 +9468,14 @@
         "l": 104.21,
         "c": 104.24,
         "v": 19600800
+      },
+      {
+        "t": 1797379200,
+        "o": 105.61,
+        "h": 106.67,
+        "l": 104.28,
+        "c": 106.22,
+        "v": 16563600
       }
     ]
   },
@@ -9483,12 +9483,12 @@
     "symbol": "SPYG",
     "name": "State Street SPDR Portfolio S&P",
     "type": "ETF",
-    "price": 108.27,
-    "change": 3.42,
-    "changePercent": 3.2618,
-    "open": 106.895,
-    "dayHigh": 108.4699,
-    "dayLow": 106.895,
+    "price": 109.63,
+    "change": 4.78,
+    "changePercent": 4.5589,
+    "open": 106.91,
+    "dayHigh": 109.7,
+    "dayLow": 106.9,
     "previousClose": 104.85,
     "high52w": 127.125,
     "low52w": 93.61,
@@ -9503,7 +9503,7 @@
     "divGrowth5Y": 3.49,
     "divGrowth10Y": 3.46,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 217,
     "beta": 1.1,
     "yieldTTM": 0.47,
@@ -9637,14 +9637,6 @@
     "return5Y": 108.8,
     "return10Y": 429.42,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 111.72,
-        "h": 111.83,
-        "l": 109.22,
-        "c": 110.86,
-        "v": 2897700
-      },
       {
         "t": 1794960000,
         "o": 111.43,
@@ -9796,6 +9788,14 @@
         "l": 103.13,
         "c": 103.15,
         "v": 3205600
+      },
+      {
+        "t": 1797379200,
+        "o": 104.29,
+        "h": 105.33,
+        "l": 103.14,
+        "c": 104.85,
+        "v": 4404300
       }
     ]
   },
@@ -9803,11 +9803,11 @@
     "symbol": "VWO",
     "name": "Vanguard FTSE Emerging Markets ",
     "type": "ETF",
-    "price": 53.6,
-    "change": 1,
-    "changePercent": 1.9011,
-    "open": 53.145,
-    "dayHigh": 53.6,
+    "price": 53.9,
+    "change": 1.3,
+    "changePercent": 2.4715,
+    "open": 53.14,
+    "dayHigh": 53.94,
     "dayLow": 53.14,
     "previousClose": 52.6,
     "high52w": 61.535,
@@ -9823,7 +9823,7 @@
     "divGrowth5Y": 9.42,
     "divGrowth10Y": 3.46,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 12,
     "beta": 0.88,
     "yieldTTM": 2.5,
@@ -9957,14 +9957,6 @@
     "return5Y": 32.18,
     "return10Y": 136.12,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 54.48,
-        "h": 54.63,
-        "l": 53.94,
-        "c": 54.3,
-        "v": 11593000
-      },
       {
         "t": 1794960000,
         "o": 54.080002,
@@ -10116,6 +10108,14 @@
         "l": 51.87,
         "c": 51.87,
         "v": 13160000
+      },
+      {
+        "t": 1797379200,
+        "o": 52.42,
+        "h": 52.69,
+        "l": 52.040001,
+        "c": 52.6,
+        "v": 17818000
       }
     ]
   },
@@ -10123,11 +10123,11 @@
     "symbol": "MGK",
     "name": "Vanguard Mega Cap Growth ETF",
     "type": "ETF",
-    "price": 81.71,
-    "change": 2.63,
-    "changePercent": 3.3257,
-    "open": 80.765,
-    "dayHigh": 81.87,
+    "price": 82.68,
+    "change": 3.6,
+    "changePercent": 4.5524,
+    "open": 80.7,
+    "dayHigh": 82.705,
     "dayLow": 80.7,
     "previousClose": 79.08,
     "high52w": 95.525,
@@ -10143,7 +10143,7 @@
     "divGrowth5Y": 2.22,
     "divGrowth10Y": 1.5,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 56,
     "beta": 1.15,
     "yieldTTM": 0.48,
@@ -10281,14 +10281,6 @@
     "return5Y": 111.51,
     "return10Y": 479.76,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 83.55,
-        "h": 83.64,
-        "l": 81.65,
-        "c": 82.88,
-        "v": 1842300
-      },
       {
         "t": 1794960000,
         "o": 83.49,
@@ -10440,6 +10432,14 @@
         "l": 77.77,
         "c": 77.79,
         "v": 1619500
+      },
+      {
+        "t": 1797379200,
+        "o": 78.75,
+        "h": 79.48,
+        "l": 77.71,
+        "c": 79.080002,
+        "v": 2395500
       }
     ]
   },
@@ -10447,12 +10447,12 @@
     "symbol": "IYW",
     "name": "iShares U.S. Technology ETF",
     "type": "ETF",
-    "price": 218,
-    "change": 7.69,
-    "changePercent": 3.6565,
-    "open": 214.9,
-    "dayHigh": 218.44,
-    "dayLow": 214.9,
+    "price": 221.29,
+    "change": 10.98,
+    "changePercent": 5.2209,
+    "open": 215.28,
+    "dayHigh": 221.345,
+    "dayLow": 215.28,
     "previousClose": 210.31,
     "high52w": 274.44,
     "low52w": 172.542,
@@ -10467,7 +10467,7 @@
     "divGrowth5Y": -6.89,
     "divGrowth10Y": -1.9,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 152,
     "beta": 1.22,
     "yieldTTM": 0.45,
@@ -10605,14 +10605,6 @@
     "return5Y": 168.56,
     "return10Y": 876.56,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 225.42999,
-        "h": 225.59,
-        "l": 218.39,
-        "c": 222.66,
-        "v": 1092200
-      },
       {
         "t": 1794960000,
         "o": 224.42,
@@ -10764,6 +10756,14 @@
         "l": 205.14999,
         "c": 205.19,
         "v": 907800
+      },
+      {
+        "t": 1797379200,
+        "o": 209.029999,
+        "h": 211.36,
+        "l": 205.74001,
+        "c": 210.31,
+        "v": 920700
       }
     ]
   },
@@ -10771,11 +10771,11 @@
     "symbol": "SCHX",
     "name": "Schwab U.S. Large-Cap ETF",
     "type": "ETF",
-    "price": 28,
-    "change": 0.63,
-    "changePercent": 2.3018,
-    "open": 27.705,
-    "dayHigh": 28.02,
+    "price": 28.27,
+    "change": 0.9,
+    "changePercent": 3.2883,
+    "open": 27.71,
+    "dayHigh": 28.27,
     "dayLow": 27.7,
     "previousClose": 27.37,
     "high52w": 30.7923,
@@ -10791,7 +10791,7 @@
     "divGrowth5Y": 4.49,
     "divGrowth10Y": 5.82,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 742,
     "beta": 1,
     "yieldTTM": 1.1,
@@ -10929,14 +10929,6 @@
     "return5Y": 85.34,
     "return10Y": 320.82,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 29.049999,
-        "h": 29.1,
-        "l": 28.58,
-        "c": 28.79,
-        "v": 21478000
-      },
       {
         "t": 1794960000,
         "o": 28.84,
@@ -11088,6 +11080,14 @@
         "l": 27.08,
         "c": 27.08,
         "v": 27872700
+      },
+      {
+        "t": 1797379200,
+        "o": 27.22,
+        "h": 27.46,
+        "l": 27.040001,
+        "c": 27.37,
+        "v": 23461900
       }
     ]
   },
@@ -11095,11 +11095,11 @@
     "symbol": "VONG",
     "name": "Vanguard Russell 1000 Growth ET",
     "type": "ETF",
-    "price": 113.16,
-    "change": 3.64,
-    "changePercent": 3.3236,
-    "open": 111.6675,
-    "dayHigh": 113.3575,
+    "price": 114.63,
+    "change": 5.11,
+    "changePercent": 4.6658,
+    "open": 111.675,
+    "dayHigh": 114.64,
     "dayLow": 111.65,
     "previousClose": 109.52,
     "high52w": 133.63,
@@ -11115,7 +11115,7 @@
     "divGrowth5Y": 4.13,
     "divGrowth10Y": 4,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 378,
     "beta": 1.14,
     "yieldTTM": 0.52,
@@ -11253,14 +11253,6 @@
     "return5Y": 105.02,
     "return10Y": 454.43,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 114.99,
-        "h": 115.15,
-        "l": 112.2,
-        "c": 113.95,
-        "v": 1942900
-      },
       {
         "t": 1794960000,
         "o": 114.7,
@@ -11412,6 +11404,14 @@
         "l": 107.46,
         "c": 107.46,
         "v": 6779400
+      },
+      {
+        "t": 1797379200,
+        "o": 108.9,
+        "h": 109.99,
+        "l": 107.55,
+        "c": 109.52,
+        "v": 2709600
       }
     ]
   },
@@ -11419,11 +11419,11 @@
     "symbol": "VEU",
     "name": "Vanguard FTSE All World Ex US E",
     "type": "ETF",
-    "price": 76.26,
-    "change": 1.05,
-    "changePercent": 1.3961,
-    "open": 75.745,
-    "dayHigh": 76.26,
+    "price": 76.8,
+    "change": 1.59,
+    "changePercent": 2.1141,
+    "open": 75.73,
+    "dayHigh": 76.825,
     "dayLow": 75.73,
     "previousClose": 75.21,
     "high52w": 86.52,
@@ -11439,7 +11439,7 @@
     "divGrowth5Y": 12.6,
     "divGrowth10Y": 5.63,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2524,
     "beta": 0.85,
     "yieldTTM": 2.7,
@@ -11577,14 +11577,6 @@
     "return5Y": 51.92,
     "return10Y": 155.98,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 78.79,
-        "h": 78.9,
-        "l": 77.98,
-        "c": 78.39,
-        "v": 3148700
-      },
       {
         "t": 1794960000,
         "o": 78.010002,
@@ -11736,6 +11728,14 @@
         "l": 74.81,
         "c": 74.81,
         "v": 5635800
+      },
+      {
+        "t": 1797379200,
+        "o": 74.91,
+        "h": 75.31,
+        "l": 74.43,
+        "c": 75.21,
+        "v": 7470000
       }
     ]
   },
@@ -11743,11 +11743,11 @@
     "symbol": "IUSG",
     "name": "iShares Core S&P U.S. Growth ETF",
     "type": "ETF",
-    "price": 170.86,
-    "change": 5.29,
-    "changePercent": 3.195,
-    "open": 168.9275,
-    "dayHigh": 171.15,
+    "price": 173.03,
+    "change": 7.46,
+    "changePercent": 4.5056,
+    "open": 168.96,
+    "dayHigh": 173.03,
     "dayLow": 168.895,
     "previousClose": 165.57,
     "high52w": 200.015,
@@ -11763,7 +11763,7 @@
     "divGrowth5Y": 2.43,
     "divGrowth10Y": 5.1,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 405,
     "beta": null,
     "yieldTTM": null,
@@ -11880,14 +11880,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 176.50999,
-        "h": 176.64999,
-        "l": 172.52,
-        "c": 174.89,
-        "v": 1052200
-      },
       {
         "t": 1794960000,
         "o": 175.69,
@@ -12039,6 +12031,14 @@
         "l": 162.89999,
         "c": 162.89999,
         "v": 1795100
+      },
+      {
+        "t": 1797379200,
+        "o": 164.53,
+        "h": 166.34,
+        "l": 162.96001,
+        "c": 165.57001,
+        "v": 1508600
       }
     ]
   },
@@ -12046,11 +12046,11 @@
     "symbol": "SCHF",
     "name": "Schwab International Equity ETF",
     "type": "ETF",
-    "price": 24.84,
-    "change": 0.31,
-    "changePercent": 1.2638,
-    "open": 24.67,
-    "dayHigh": 24.84,
+    "price": 25.03,
+    "change": 0.5,
+    "changePercent": 2.0383,
+    "open": 24.66,
+    "dayHigh": 25.04,
     "dayLow": 24.66,
     "previousClose": 24.53,
     "high52w": 28.685,
@@ -12066,7 +12066,7 @@
     "divGrowth5Y": 17.04,
     "divGrowth10Y": 10.2,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1438,
     "beta": null,
     "yieldTTM": null,
@@ -12183,14 +12183,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 26.34,
-        "h": 26.36,
-        "l": 26.08,
-        "c": 26.21,
-        "v": 16478500
-      },
       {
         "t": 1794960000,
         "o": 26.08,
@@ -12342,6 +12334,14 @@
         "l": 24.49,
         "c": 24.51,
         "v": 37504500
+      },
+      {
+        "t": 1797379200,
+        "o": 24.45,
+        "h": 24.59,
+        "l": 24.3,
+        "c": 24.53,
+        "v": 36394300
       }
     ]
   },
@@ -12349,12 +12349,12 @@
     "symbol": "SCHB",
     "name": "Schwab U.S. Broad Market ETF",
     "type": "ETF",
-    "price": 27.39,
-    "change": 0.61,
-    "changePercent": 2.2778,
-    "open": 27.07,
-    "dayHigh": 27.41,
-    "dayLow": 27.07,
+    "price": 27.63,
+    "change": 0.85,
+    "changePercent": 3.174,
+    "open": 27.1,
+    "dayHigh": 27.64,
+    "dayLow": 27.09,
     "previousClose": 26.78,
     "high52w": 30.15,
     "low52w": 24.28,
@@ -12369,7 +12369,7 @@
     "divGrowth5Y": 4.45,
     "divGrowth10Y": 5.85,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2100,
     "beta": 1,
     "yieldTTM": 1.2,
@@ -12503,14 +12503,6 @@
     "return5Y": 80.95,
     "return10Y": 307.51,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 28.42,
-        "h": 28.45,
-        "l": 27.95,
-        "c": 28.15,
-        "v": 23577100
-      },
       {
         "t": 1794960000,
         "o": 28.19,
@@ -12662,6 +12654,14 @@
         "l": 26.5,
         "c": 26.5,
         "v": 17220700
+      },
+      {
+        "t": 1797379200,
+        "o": 26.63,
+        "h": 26.87,
+        "l": 26.45,
+        "c": 26.78,
+        "v": 19031200
       }
     ]
   },
@@ -12669,11 +12669,11 @@
     "symbol": "IXUS",
     "name": "iShares Core MSCI Total Interna",
     "type": "ETF",
-    "price": 86.32,
-    "change": 1.17,
-    "changePercent": 1.374,
-    "open": 85.865,
-    "dayHigh": 86.35000000000001,
+    "price": 86.99,
+    "change": 1.84,
+    "changePercent": 2.1609,
+    "open": 85.83,
+    "dayHigh": 86.99,
     "dayLow": 85.76,
     "previousClose": 85.15,
     "high52w": 98.825,
@@ -12689,7 +12689,7 @@
     "divGrowth5Y": 17.16,
     "divGrowth10Y": 7.03,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 42,
     "beta": 0.85,
     "yieldTTM": 2.6,
@@ -12823,14 +12823,6 @@
     "return5Y": 50.17,
     "return10Y": 152.56,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 90.11,
-        "h": 90.2,
-        "l": 89.17,
-        "c": 89.67,
-        "v": 2645600
-      },
       {
         "t": 1794960000,
         "o": 89.29,
@@ -12982,6 +12974,14 @@
         "l": 84.68,
         "c": 84.73,
         "v": 4301800
+      },
+      {
+        "t": 1797379200,
+        "o": 84.86,
+        "h": 85.27,
+        "l": 84.24,
+        "c": 85.15,
+        "v": 8857600
       }
     ]
   },
@@ -12989,11 +12989,11 @@
     "symbol": "VV",
     "name": "Vanguard Large-Cap ETF",
     "type": "ETF",
-    "price": 328.61,
-    "change": 7.51,
-    "changePercent": 2.3388,
-    "open": 325.62,
-    "dayHigh": 328.935,
+    "price": 331.91,
+    "change": 10.81,
+    "changePercent": 3.3666,
+    "open": 325.24,
+    "dayHigh": 331.91,
     "dayLow": 325.24,
     "previousClose": 321.1,
     "high52w": 360.675,
@@ -13009,7 +13009,7 @@
     "divGrowth5Y": 6.01,
     "divGrowth10Y": 6.21,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 391,
     "beta": 1,
     "yieldTTM": 1.1,
@@ -13147,14 +13147,6 @@
     "return5Y": 87.04,
     "return10Y": 324.8,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 340.32001,
-        "h": 340.79999,
-        "l": 335,
-        "c": 337.25,
-        "v": 410100
-      },
       {
         "t": 1794960000,
         "o": 337.95001,
@@ -13306,6 +13298,14 @@
         "l": 317.78,
         "c": 317.84,
         "v": 698100
+      },
+      {
+        "t": 1797379200,
+        "o": 319.45001,
+        "h": 322.29999,
+        "l": 317.34,
+        "c": 321.10001,
+        "v": 678000
       }
     ]
   },
@@ -13313,12 +13313,12 @@
     "symbol": "MBB",
     "name": "iShares MBS ETF",
     "type": "ETF",
-    "price": 91.4,
-    "change": -0.34,
-    "changePercent": -0.3706,
+    "price": 91.27,
+    "change": -0.47,
+    "changePercent": -0.5123,
     "open": 91.42,
-    "dayHigh": 91.46000000000001,
-    "dayLow": 91.265,
+    "dayHigh": 91.45,
+    "dayLow": 91.21,
     "previousClose": 91.74,
     "high52w": 96.965,
     "low52w": 88.58,
@@ -13333,7 +13333,7 @@
     "divGrowth5Y": 13.75,
     "divGrowth10Y": 2.65,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 11106,
     "beta": null,
     "yieldTTM": null,
@@ -13354,14 +13354,6 @@
     "top10Holdings": [],
     "sectorBreakdown": [],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 90.41,
-        "h": 90.74,
-        "l": 90.38,
-        "c": 90.62,
-        "v": 4103400
-      },
       {
         "t": 1794960000,
         "o": 90.79,
@@ -13513,6 +13505,14 @@
         "l": 91.78,
         "c": 92.019997,
         "v": 3365000
+      },
+      {
+        "t": 1797379200,
+        "o": 91.88,
+        "h": 92.029999,
+        "l": 91.61,
+        "c": 91.74,
+        "v": 2888300
       }
     ]
   },
@@ -13520,11 +13520,11 @@
     "symbol": "USIG",
     "name": "iShares Broad USD Investment Grade Corporate Bond ETF",
     "type": "ETF",
-    "price": 49.13,
-    "change": -0.11,
-    "changePercent": -0.2234,
-    "open": 49.095,
-    "dayHigh": 49.16,
+    "price": 49.1,
+    "change": -0.14,
+    "changePercent": -0.2843,
+    "open": 49.09,
+    "dayHigh": 49.1888,
     "dayLow": 49.065,
     "previousClose": 49.24,
     "high52w": 52.4597,
@@ -13540,7 +13540,7 @@
     "divGrowth5Y": 8.57,
     "divGrowth10Y": 3.16,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 11388,
     "beta": null,
     "yieldTTM": null,
@@ -13561,14 +13561,6 @@
     "top10Holdings": [],
     "sectorBreakdown": [],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 48.88,
-        "h": 48.99,
-        "l": 48.86,
-        "c": 48.91,
-        "v": 2365900
-      },
       {
         "t": 1794960000,
         "o": 48.95,
@@ -13720,6 +13712,14 @@
         "l": 49.26,
         "c": 49.35,
         "v": 1886000
+      },
+      {
+        "t": 1797379200,
+        "o": 49.3,
+        "h": 49.34,
+        "l": 49.13,
+        "c": 49.24,
+        "v": 10901100
       }
     ]
   },
@@ -13727,11 +13727,11 @@
     "symbol": "VIG",
     "name": "Vanguard Div Appreciation ETF",
     "type": "ETF",
-    "price": 237.35,
-    "change": 3.02,
-    "changePercent": 1.2888,
-    "open": 235.625,
-    "dayHigh": 237.415,
+    "price": 238.92,
+    "change": 4.59,
+    "changePercent": 1.9588,
+    "open": 235.58,
+    "dayHigh": 238.92,
     "dayLow": 235.55,
     "previousClose": 234.33,
     "high52w": 253.745,
@@ -13747,7 +13747,7 @@
     "divGrowth5Y": 8.14,
     "divGrowth10Y": 6.91,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 343,
     "beta": 0.8,
     "yieldTTM": 1.7,
@@ -13885,14 +13885,6 @@
     "return5Y": 62.8,
     "return10Y": 243.36,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 247.62,
-        "h": 249.21001,
-        "l": 245.37,
-        "c": 246.33,
-        "v": 991300
-      },
       {
         "t": 1794960000,
         "o": 245.5,
@@ -14044,6 +14036,14 @@
         "l": 232.98,
         "c": 233.020004,
         "v": 1996200
+      },
+      {
+        "t": 1797379200,
+        "o": 233.089996,
+        "h": 235.39999,
+        "l": 232.22,
+        "c": 234.33,
+        "v": 2064000
       }
     ]
   },
@@ -14051,12 +14051,12 @@
     "symbol": "IVW",
     "name": "iShares S&P 500 Growth ETF",
     "type": "ETF",
-    "price": 124.84,
-    "change": 3.92,
-    "changePercent": 3.2418,
-    "open": 122.795,
-    "dayHigh": 125.08,
-    "dayLow": 122.795,
+    "price": 126.45,
+    "change": 5.53,
+    "changePercent": 4.5733,
+    "open": 123.28,
+    "dayHigh": 126.5,
+    "dayLow": 123.28,
     "previousClose": 120.92,
     "high52w": 146.8299,
     "low52w": 108.13,
@@ -14071,7 +14071,7 @@
     "divGrowth5Y": -0.22,
     "divGrowth10Y": 0.87,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 220,
     "beta": 1.1,
     "yieldTTM": 0.55,
@@ -14205,14 +14205,6 @@
     "return5Y": 108.23,
     "return10Y": 427.43,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 129.029999,
-        "h": 129.16,
-        "l": 126.19,
-        "c": 127.97,
-        "v": 1588700
-      },
       {
         "t": 1794960000,
         "o": 128.74001,
@@ -14364,6 +14356,14 @@
         "l": 118.9,
         "c": 118.95,
         "v": 2102900
+      },
+      {
+        "t": 1797379200,
+        "o": 120.24,
+        "h": 121.46,
+        "l": 118.95,
+        "c": 120.92,
+        "v": 2095800
       }
     ]
   },
@@ -14371,12 +14371,12 @@
     "symbol": "VOOG",
     "name": "Vanguard S&P 500 Growth ETF",
     "type": "ETF",
-    "price": 75.17,
-    "change": 2.36,
-    "changePercent": 3.2413,
-    "open": 74.185,
-    "dayHigh": 75.29,
-    "dayLow": 74.185,
+    "price": 76.12,
+    "change": 3.31,
+    "changePercent": 4.5461,
+    "open": 74.21,
+    "dayHigh": 76.15,
+    "dayLow": 74.2,
     "previousClose": 72.81,
     "high52w": 88.25,
     "low52w": 64.99,
@@ -14391,7 +14391,7 @@
     "divGrowth5Y": 2.77,
     "divGrowth10Y": 3.55,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 220,
     "beta": 1.1,
     "yieldTTM": 0.5,
@@ -14525,14 +14525,6 @@
     "return5Y": 107.56,
     "return10Y": 425.3,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 77.58,
-        "h": 77.67,
-        "l": 75.85,
-        "c": 76.92,
-        "v": 1419100
-      },
       {
         "t": 1794960000,
         "o": 77.38,
@@ -14684,6 +14676,14 @@
         "l": 71.58,
         "c": 71.58,
         "v": 1226400
+      },
+      {
+        "t": 1797379200,
+        "o": 72.39,
+        "h": 73.12,
+        "l": 71.6,
+        "c": 72.81,
+        "v": 1128300
       }
     ]
   },
@@ -14691,12 +14691,12 @@
     "symbol": "VYM",
     "name": "Vanguard High Dividend Yield ET",
     "type": "ETF",
-    "price": 155.76,
-    "change": 2.28,
-    "changePercent": 1.4855,
-    "open": 154.18,
-    "dayHigh": 155.81,
-    "dayLow": 154.18,
+    "price": 156.91,
+    "change": 3.43,
+    "changePercent": 2.2348,
+    "open": 154.37,
+    "dayHigh": 156.92,
+    "dayLow": 154.1861,
     "previousClose": 153.48,
     "high52w": 167.61,
     "low52w": 142.83,
@@ -14711,7 +14711,7 @@
     "divGrowth5Y": 3.15,
     "divGrowth10Y": 4.96,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 562,
     "beta": 0.8,
     "yieldTTM": 3,
@@ -14849,14 +14849,6 @@
     "return5Y": 68.34,
     "return10Y": 207.43,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 162.23,
-        "h": 163.25,
-        "l": 160.63,
-        "c": 161.17999,
-        "v": 1098500
-      },
       {
         "t": 1794960000,
         "o": 160.67,
@@ -15008,6 +15000,14 @@
         "l": 152.58,
         "c": 152.59,
         "v": 1895900
+      },
+      {
+        "t": 1797379200,
+        "o": 152.74001,
+        "h": 154.039993,
+        "l": 152.059998,
+        "c": 153.48,
+        "v": 1845300
       }
     ]
   },
@@ -15015,12 +15015,12 @@
     "symbol": "SPDW",
     "name": "State Street SPDR Portfolio Developed World ex-US ETF",
     "type": "ETF",
-    "price": 46.43,
-    "change": 0.56,
-    "changePercent": 1.2208,
-    "open": 46.03,
-    "dayHigh": 46.436555,
-    "dayLow": 46.03,
+    "price": 46.79,
+    "change": 0.92,
+    "changePercent": 2.0057,
+    "open": 46.15,
+    "dayHigh": 46.79,
+    "dayLow": 46.1472,
     "previousClose": 45.87,
     "high52w": 52.43,
     "low52w": 44,
@@ -15035,7 +15035,7 @@
     "divGrowth5Y": 18.4,
     "divGrowth10Y": 7.44,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2250,
     "beta": null,
     "yieldTTM": null,
@@ -15152,14 +15152,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 48.16,
-        "h": 48.18,
-        "l": 47.67,
-        "c": 47.9,
-        "v": 5990300
-      },
       {
         "t": 1794960000,
         "o": 47.69,
@@ -15311,6 +15303,14 @@
         "l": 45.82,
         "c": 45.82,
         "v": 5690000
+      },
+      {
+        "t": 1797379200,
+        "o": 45.67,
+        "h": 45.95,
+        "l": 45.43,
+        "c": 45.87,
+        "v": 7783400
       }
     ]
   },
@@ -15318,11 +15318,11 @@
     "symbol": "VYMI",
     "name": "Vanguard International High Dividend Yield ETF",
     "type": "ETF",
-    "price": 94.69,
-    "change": 0.86,
-    "changePercent": 0.9166,
-    "open": 94.37,
-    "dayHigh": 94.71000000000001,
+    "price": 95.24,
+    "change": 1.41,
+    "changePercent": 1.5027,
+    "open": 94.35,
+    "dayHigh": 95.28,
     "dayLow": 94.24,
     "previousClose": 93.83,
     "high52w": 107.2857,
@@ -15338,7 +15338,7 @@
     "divGrowth5Y": 10.88,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1582,
     "beta": null,
     "yieldTTM": null,
@@ -15455,14 +15455,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 100.56,
-        "h": 100.74,
-        "l": 99.885,
-        "c": 100.16,
-        "v": 973200
-      },
       {
         "t": 1794960000,
         "o": 99.44,
@@ -15614,6 +15606,14 @@
         "l": 94.050003,
         "c": 94.050003,
         "v": 1183800
+      },
+      {
+        "t": 1797379200,
+        "o": 93.73,
+        "h": 94.010002,
+        "l": 93.28,
+        "c": 93.83,
+        "v": 1309900
       }
     ]
   },
@@ -15621,12 +15621,12 @@
     "symbol": "BNDX",
     "name": "Vanguard Total International Bo",
     "type": "ETF",
-    "price": 47.09,
-    "change": -0.96,
-    "changePercent": -1.9979,
-    "open": 47.085,
-    "dayHigh": 47.095,
-    "dayLow": 47.015,
+    "price": 47.01,
+    "change": -1.04,
+    "changePercent": -2.1644,
+    "open": 47.03,
+    "dayHigh": 47.0778,
+    "dayLow": 47,
     "previousClose": 48.05,
     "high52w": 49.31,
     "low52w": 46.6314,
@@ -15641,7 +15641,7 @@
     "divGrowth5Y": 27.71,
     "divGrowth10Y": 9.96,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 6800,
     "beta": 0.05,
     "yieldTTM": 2.4,
@@ -15683,14 +15683,6 @@
     "return5Y": 1.4,
     "return10Y": 17.88,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 47.21,
-        "h": 47.31,
-        "l": 47.21,
-        "c": 47.31,
-        "v": 5354800
-      },
       {
         "t": 1794960000,
         "o": 47.21,
@@ -15842,6 +15834,14 @@
         "l": 48.029999,
         "c": 48.12,
         "v": 4920600
+      },
+      {
+        "t": 1797379200,
+        "o": 48.029999,
+        "h": 48.12,
+        "l": 48.02,
+        "c": 48.049999,
+        "v": 6268700
       }
     ]
   },
@@ -15849,12 +15849,12 @@
     "symbol": "VTEB",
     "name": "Vanguard Tax-Exempt Bond ETF",
     "type": "ETF",
-    "price": 47.9,
-    "change": -0.2,
-    "changePercent": -0.4158,
-    "open": 47.87,
+    "price": 47.84,
+    "change": -0.26,
+    "changePercent": -0.5405,
+    "open": 47.86,
     "dayHigh": 47.9375,
-    "dayLow": 47.86,
+    "dayLow": 47.79,
     "previousClose": 48.1,
     "high52w": 51.18,
     "low52w": 46.8701,
@@ -15869,7 +15869,7 @@
     "divGrowth5Y": 10.32,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 10189,
     "beta": null,
     "yieldTTM": null,
@@ -15890,14 +15890,6 @@
     "top10Holdings": [],
     "sectorBreakdown": [],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 48.6,
-        "h": 48.62,
-        "l": 48.36,
-        "c": 48.38,
-        "v": 12457400
-      },
       {
         "t": 1794960000,
         "o": 48.41,
@@ -16049,6 +16041,14 @@
         "l": 47.96,
         "c": 48.02,
         "v": 28280900
+      },
+      {
+        "t": 1797379200,
+        "o": 47.9,
+        "h": 48.16,
+        "l": 47.9,
+        "c": 48.099998,
+        "v": 29977800
       }
     ]
   },
@@ -16056,11 +16056,11 @@
     "symbol": "SCHD",
     "name": "Schwab US Dividend Equity ETF",
     "type": "ETF",
-    "price": 33.5,
-    "change": 0.33,
-    "changePercent": 0.9949,
-    "open": 33.26,
-    "dayHigh": 33.51,
+    "price": 33.69,
+    "change": 0.52,
+    "changePercent": 1.5677,
+    "open": 33.3,
+    "dayHigh": 33.6999,
     "dayLow": 33.225,
     "previousClose": 33.17,
     "high52w": 36.38,
@@ -16076,7 +16076,7 @@
     "divGrowth5Y": 8.68,
     "divGrowth10Y": 10.43,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 102,
     "beta": 0.78,
     "yieldTTM": 3.9,
@@ -16214,14 +16214,6 @@
     "return5Y": 47.69,
     "return10Y": 234.7,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 35.59,
-        "h": 35.78,
-        "l": 35.22,
-        "c": 35.31,
-        "v": 23691200
-      },
       {
         "t": 1794960000,
         "o": 35.080002,
@@ -16373,6 +16365,14 @@
         "l": 33.029999,
         "c": 33.040001,
         "v": 37038400
+      },
+      {
+        "t": 1797379200,
+        "o": 32.89,
+        "h": 33.24,
+        "l": 32.81,
+        "c": 33.17,
+        "v": 35398400
       }
     ]
   },
@@ -16380,11 +16380,11 @@
     "symbol": "SPTM",
     "name": "State Street SPDR Portfolio S&P 1500 Composite Stock Market ETF",
     "type": "ETF",
-    "price": 86.34,
-    "change": 1.85,
-    "changePercent": 2.1896,
-    "open": 85.63,
-    "dayHigh": 86.41,
+    "price": 87.11,
+    "change": 2.62,
+    "changePercent": 3.101,
+    "open": 85.5,
+    "dayHigh": 87.11,
     "dayLow": 85.485,
     "previousClose": 84.49,
     "high52w": 94.615,
@@ -16400,7 +16400,7 @@
     "divGrowth5Y": 7.01,
     "divGrowth10Y": 6.34,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1472,
     "beta": null,
     "yieldTTM": null,
@@ -16517,14 +16517,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 89.48,
-        "h": 89.67,
-        "l": 88.22,
-        "c": 88.77,
-        "v": 743900
-      },
       {
         "t": 1794960000,
         "o": 88.84,
@@ -16676,6 +16668,14 @@
         "l": 83.56,
         "c": 83.57,
         "v": 978600
+      },
+      {
+        "t": 1797379200,
+        "o": 83.99,
+        "h": 84.74,
+        "l": 83.49,
+        "c": 84.49,
+        "v": 1663900
       }
     ]
   },
@@ -16683,11 +16683,11 @@
     "symbol": "VO",
     "name": "Vanguard Mid-Cap ETF",
     "type": "ETF",
-    "price": 78.79,
-    "change": 1.36,
-    "changePercent": 1.7564,
-    "open": 77.9725,
-    "dayHigh": 78.795,
+    "price": 79.15,
+    "change": 1.72,
+    "changePercent": 2.2214,
+    "open": 77.98,
+    "dayHigh": 79.15,
     "dayLow": 77.83,
     "previousClose": 77.43,
     "high52w": 84.5901,
@@ -16703,7 +16703,7 @@
     "divGrowth5Y": 8.41,
     "divGrowth10Y": 7.92,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 236,
     "beta": 1.05,
     "yieldTTM": 1.3,
@@ -16841,14 +16841,6 @@
     "return5Y": 43.76,
     "return10Y": 196.25,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 80.62,
-        "h": 80.82,
-        "l": 79.26,
-        "c": 79.49,
-        "v": 2519800
-      },
       {
         "t": 1794960000,
         "o": 79.35,
@@ -17000,6 +16992,14 @@
         "l": 76.8,
         "c": 76.83,
         "v": 4662200
+      },
+      {
+        "t": 1797379200,
+        "o": 76.77,
+        "h": 77.67,
+        "l": 76.52,
+        "c": 77.43,
+        "v": 4083300
       }
     ]
   },
@@ -17007,11 +17007,11 @@
     "symbol": "IJH",
     "name": "iShares Core S&P Mid-Cap ETF",
     "type": "ETF",
-    "price": 70.33,
-    "change": 0.94,
-    "changePercent": 1.3547,
-    "open": 69.785,
-    "dayHigh": 70.33,
+    "price": 70.58,
+    "change": 1.19,
+    "changePercent": 1.7149,
+    "open": 69.82,
+    "dayHigh": 70.6,
     "dayLow": 69.78,
     "previousClose": 69.39,
     "high52w": 78.71,
@@ -17027,7 +17027,7 @@
     "divGrowth5Y": 9.6,
     "divGrowth10Y": 7.18,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 364,
     "beta": 1.07,
     "yieldTTM": 1.5,
@@ -17165,14 +17165,6 @@
     "return5Y": 41.76,
     "return10Y": 189.38,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 72.46,
-        "h": 72.85,
-        "l": 71.5,
-        "c": 71.75,
-        "v": 9421700
-      },
       {
         "t": 1794960000,
         "o": 71.45,
@@ -17324,6 +17316,14 @@
         "l": 68.75,
         "c": 68.8,
         "v": 6550900
+      },
+      {
+        "t": 1797379200,
+        "o": 68.95,
+        "h": 69.64,
+        "l": 68.6,
+        "c": 69.39,
+        "v": 10706800
       }
     ]
   },
@@ -17331,11 +17331,11 @@
     "symbol": "IWY",
     "name": "iShares Russell Top 200 Growth ETF",
     "type": "ETF",
-    "price": 258.51,
-    "change": 8.5,
-    "changePercent": 3.3999,
-    "open": 255.165,
-    "dayHigh": 258.98,
+    "price": 262.02,
+    "change": 12.01,
+    "changePercent": 4.8038,
+    "open": 255.14,
+    "dayHigh": 262.09,
     "dayLow": 255.14,
     "previousClose": 250.01,
     "high52w": 305.245,
@@ -17351,7 +17351,7 @@
     "divGrowth5Y": 1.22,
     "divGrowth10Y": 1.49,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 104,
     "beta": null,
     "yieldTTM": null,
@@ -17468,14 +17468,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 263.51999,
-        "h": 263.79001,
-        "l": 257.44,
-        "c": 261.25,
-        "v": 321200
-      },
       {
         "t": 1794960000,
         "o": 263.31,
@@ -17627,6 +17619,14 @@
         "l": 245.35001,
         "c": 245.49001,
         "v": 407700
+      },
+      {
+        "t": 1797379200,
+        "o": 248.78,
+        "h": 251.19,
+        "l": 245.52,
+        "c": 250.0099945,
+        "v": 471100
       }
     ]
   },
@@ -17634,11 +17634,11 @@
     "symbol": "IWB",
     "name": "iShares Russell 1000 ETF",
     "type": "ETF",
-    "price": 389.12,
-    "change": 8.23,
-    "changePercent": 2.1607,
-    "open": 385.505,
-    "dayHigh": 389.4961,
+    "price": 392.66,
+    "change": 11.77,
+    "changePercent": 3.0901,
+    "open": 385.47,
+    "dayHigh": 392.81,
     "dayLow": 384.94,
     "previousClose": 380.89,
     "high52w": 427.04,
@@ -17654,7 +17654,7 @@
     "divGrowth5Y": 5.56,
     "divGrowth10Y": 5.06,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 955,
     "beta": 1,
     "yieldTTM": 0.94,
@@ -17792,14 +17792,6 @@
     "return5Y": 83.92,
     "return10Y": 313.93,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 404.17001,
-        "h": 404.81,
-        "l": 398.01001,
-        "c": 400.56,
-        "v": 603900
-      },
       {
         "t": 1794960000,
         "o": 401.040009,
@@ -17951,6 +17943,14 @@
         "l": 376.79999,
         "c": 376.92001,
         "v": 1615000
+      },
+      {
+        "t": 1797379200,
+        "o": 378.76001,
+        "h": 382,
+        "l": 376.29001,
+        "c": 380.89001,
+        "v": 1692900
       }
     ]
   },
@@ -17958,11 +17958,11 @@
     "symbol": "VB",
     "name": "Vanguard Small-Cap ETF",
     "type": "ETF",
-    "price": 279.84,
-    "change": 4.3,
-    "changePercent": 1.5606,
-    "open": 277.74,
-    "dayHigh": 279.9199,
+    "price": 280.82,
+    "change": 5.28,
+    "changePercent": 1.9162,
+    "open": 277.86,
+    "dayHigh": 280.88,
     "dayLow": 277.38,
     "previousClose": 275.54,
     "high52w": 309.51,
@@ -17978,7 +17978,7 @@
     "divGrowth5Y": 8.57,
     "divGrowth10Y": 6.36,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1300,
     "beta": 1.18,
     "yieldTTM": 1.12,
@@ -18116,14 +18116,6 @@
     "return5Y": 38.32,
     "return10Y": 193.94,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 286.25,
-        "h": 287.37,
-        "l": 282,
-        "c": 282.57999,
-        "v": 473500
-      },
       {
         "t": 1794960000,
         "o": 281.95999,
@@ -18275,6 +18267,14 @@
         "l": 272.70999,
         "c": 272.75,
         "v": 542100
+      },
+      {
+        "t": 1797379200,
+        "o": 273.73001,
+        "h": 276.39001,
+        "l": 272.040009,
+        "c": 275.54001,
+        "v": 682600
       }
     ]
   },
@@ -18282,11 +18282,11 @@
     "symbol": "VLUE",
     "name": "iShares MSCI USA Value Factor E",
     "type": "ETF",
-    "price": 181.11,
-    "change": 3.12,
-    "changePercent": 1.7529,
-    "open": 179.66,
-    "dayHigh": 181.14,
+    "price": 183.62,
+    "change": 5.63,
+    "changePercent": 3.1631,
+    "open": 179.65,
+    "dayHigh": 183.73,
     "dayLow": 179.3,
     "previousClose": 177.99,
     "high52w": 206.55,
@@ -18302,7 +18302,7 @@
     "divGrowth5Y": 8.63,
     "divGrowth10Y": 5.83,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 150,
     "beta": 0.88,
     "yieldTTM": 2.2,
@@ -18440,14 +18440,6 @@
     "return5Y": 91.87,
     "return10Y": 283.79,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 184.78999,
-        "h": 184.78999,
-        "l": 180.58,
-        "c": 182.33,
-        "v": 279900
-      },
       {
         "t": 1794960000,
         "o": 182.49001,
@@ -18599,6 +18591,14 @@
         "l": 174.27,
         "c": 174.28999,
         "v": 388800
+      },
+      {
+        "t": 1797379200,
+        "o": 176.71001,
+        "h": 178.64,
+        "l": 175.66,
+        "c": 177.99001,
+        "v": 1404200
       }
     ]
   },
@@ -18606,11 +18606,11 @@
     "symbol": "MTUM",
     "name": "iShares MSCI USA Momentum Factor ETF",
     "type": "ETF",
-    "price": 66.07,
-    "change": 1.78,
-    "changePercent": 2.7687,
-    "open": 65.47,
-    "dayHigh": 66.13,
+    "price": 66.79,
+    "change": 2.5,
+    "changePercent": 3.8886,
+    "open": 65.46,
+    "dayHigh": 66.81,
     "dayLow": 65.36,
     "previousClose": 64.29,
     "high52w": 86.4,
@@ -18626,7 +18626,7 @@
     "divGrowth5Y": 14.77,
     "divGrowth10Y": 9.45,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 128,
     "beta": null,
     "yieldTTM": null,
@@ -18743,14 +18743,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 65.94,
-        "h": 66.019997,
-        "l": 64.099998,
-        "c": 65.3,
-        "v": 3509300
-      },
       {
         "t": 1794960000,
         "o": 65.7,
@@ -18902,6 +18894,14 @@
         "l": 62.58,
         "c": 62.58,
         "v": 4342100
+      },
+      {
+        "t": 1797379200,
+        "o": 63.56,
+        "h": 64.52,
+        "l": 63.25,
+        "c": 64.29,
+        "v": 3877900
       }
     ]
   },
@@ -18909,11 +18909,11 @@
     "symbol": "OEF",
     "name": "iShares S&P 100 ETF",
     "type": "ETF",
-    "price": 346.59,
-    "change": 8.23,
-    "changePercent": 2.4323,
-    "open": 343.14,
-    "dayHigh": 347.215,
+    "price": 350.63,
+    "change": 12.27,
+    "changePercent": 3.6263,
+    "open": 343.05,
+    "dayHigh": 350.67,
     "dayLow": 343.05,
     "previousClose": 338.36,
     "high52w": 390.69,
@@ -18929,7 +18929,7 @@
     "divGrowth5Y": 5.21,
     "divGrowth10Y": 5.01,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 104,
     "beta": null,
     "yieldTTM": null,
@@ -19046,14 +19046,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 363.10999,
-        "h": 363.5,
-        "l": 357.070007,
-        "c": 360.17999,
-        "v": 208200
-      },
       {
         "t": 1794960000,
         "o": 361.44,
@@ -19205,6 +19197,14 @@
         "l": 334.56,
         "c": 334.69,
         "v": 290700
+      },
+      {
+        "t": 1797379200,
+        "o": 336.5,
+        "h": 339.47,
+        "l": 333.88,
+        "c": 338.35999,
+        "v": 478900
       }
     ]
   },
@@ -19212,11 +19212,11 @@
     "symbol": "XLI",
     "name": "State Street Industrial Select ",
     "type": "ETF",
-    "price": 163.08,
-    "change": 2.96,
-    "changePercent": 1.8486,
-    "open": 161.32,
-    "dayHigh": 163.39,
+    "price": 163.64,
+    "change": 3.52,
+    "changePercent": 2.1984,
+    "open": 161.22,
+    "dayHigh": 163.705,
     "dayLow": 161.19,
     "previousClose": 160.12,
     "high52w": 188.19,
@@ -19232,7 +19232,7 @@
     "divGrowth5Y": 9.96,
     "divGrowth10Y": 5.84,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 86,
     "beta": 1.02,
     "yieldTTM": 1.1,
@@ -19370,14 +19370,6 @@
     "return5Y": 75.85,
     "return10Y": 265.45,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 165.45,
-        "h": 166.89999,
-        "l": 163.75,
-        "c": 164.75,
-        "v": 8225400
-      },
       {
         "t": 1794960000,
         "o": 164.59,
@@ -19529,6 +19521,14 @@
         "l": 159.13,
         "c": 159.19,
         "v": 9729500
+      },
+      {
+        "t": 1797379200,
+        "o": 159.5,
+        "h": 160.63,
+        "l": 158.31,
+        "c": 160.12,
+        "v": 11191800
       }
     ]
   },
@@ -19536,12 +19536,12 @@
     "symbol": "SPYV",
     "name": "State Street SPDR Portfolio S&P",
     "type": "ETF",
-    "price": 61.33,
-    "change": 0.75,
-    "changePercent": 1.238,
-    "open": 60.805,
-    "dayHigh": 61.3601,
-    "dayLow": 60.805,
+    "price": 61.7,
+    "change": 1.12,
+    "changePercent": 1.8488,
+    "open": 60.88,
+    "dayHigh": 61.705,
+    "dayLow": 60.8468,
     "previousClose": 60.58,
     "high52w": 65.52,
     "low52w": 55.441,
@@ -19556,7 +19556,7 @@
     "divGrowth5Y": 4.21,
     "divGrowth10Y": 5.16,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 396,
     "beta": 0.89,
     "yieldTTM": 1.72,
@@ -19694,14 +19694,6 @@
     "return5Y": 65.69,
     "return10Y": 212.24,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 63.94,
-        "h": 64.22,
-        "l": 63.21,
-        "c": 63.39,
-        "v": 2856900
-      },
       {
         "t": 1794960000,
         "o": 63.17,
@@ -19853,6 +19845,14 @@
         "l": 60.29,
         "c": 60.29,
         "v": 3181700
+      },
+      {
+        "t": 1797379200,
+        "o": 60.16,
+        "h": 60.79,
+        "l": 59.97,
+        "c": 60.58,
+        "v": 9080500
       }
     ]
   },
@@ -19860,11 +19860,11 @@
     "symbol": "DGRO",
     "name": "iShares Core Dividend Growth ET",
     "type": "ETF",
-    "price": 76.47,
-    "change": 0.75,
-    "changePercent": 0.9905,
-    "open": 76.08,
-    "dayHigh": 76.505,
+    "price": 76.96,
+    "change": 1.24,
+    "changePercent": 1.6376,
+    "open": 75.96,
+    "dayHigh": 76.96,
     "dayLow": 75.94,
     "previousClose": 75.72,
     "high52w": 82.9,
@@ -19880,7 +19880,7 @@
     "divGrowth5Y": 7.09,
     "divGrowth10Y": 8.72,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 395,
     "beta": 0.82,
     "yieldTTM": 2.5,
@@ -20018,14 +20018,6 @@
     "return5Y": 62.34,
     "return10Y": 250.48,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 80.86,
-        "h": 81.305,
-        "l": 80.11,
-        "c": 80.31,
-        "v": 2008600
-      },
       {
         "t": 1794960000,
         "o": 79.95,
@@ -20177,6 +20169,14 @@
         "l": 75.47,
         "c": 75.47,
         "v": 3191300
+      },
+      {
+        "t": 1797379200,
+        "o": 75.3,
+        "h": 76.040001,
+        "l": 75.059998,
+        "c": 75.72,
+        "v": 2609400
       }
     ]
   },
@@ -20184,11 +20184,11 @@
     "symbol": "IGSB",
     "name": "iShares 1-5 Year Investment Grade Corporate Bond ETF",
     "type": "ETF",
-    "price": 51.32,
-    "change": -0.02,
-    "changePercent": -0.039,
-    "open": 51.315,
-    "dayHigh": 51.324999999999996,
+    "price": 51.28,
+    "change": -0.06,
+    "changePercent": -0.1169,
+    "open": 51.3,
+    "dayHigh": 51.32,
     "dayLow": 51.2601,
     "previousClose": 51.34,
     "high52w": 53.25,
@@ -20204,7 +20204,7 @@
     "divGrowth5Y": 16,
     "divGrowth10Y": 13.37,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 4604,
     "beta": null,
     "yieldTTM": null,
@@ -20225,14 +20225,6 @@
     "top10Holdings": [],
     "sectorBreakdown": [],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 51.24,
-        "h": 51.33,
-        "l": 51.23,
-        "c": 51.26,
-        "v": 4431700
-      },
       {
         "t": 1794960000,
         "o": 51.29,
@@ -20384,6 +20376,14 @@
         "l": 51.35,
         "c": 51.41,
         "v": 4901200
+      },
+      {
+        "t": 1797379200,
+        "o": 51.38,
+        "h": 51.43,
+        "l": 51.31,
+        "c": 51.34,
+        "v": 5776000
       }
     ]
   },
@@ -20391,11 +20391,11 @@
     "symbol": "VCIT",
     "name": "Vanguard Intermediate-Term Corp",
     "type": "ETF",
-    "price": 78.67,
-    "change": -0.51,
-    "changePercent": -0.6441,
-    "open": 78.665,
-    "dayHigh": 78.7,
+    "price": 78.66,
+    "change": -0.52,
+    "changePercent": -0.6567,
+    "open": 78.64,
+    "dayHigh": 78.7599,
     "dayLow": 78.555,
     "previousClose": 79.18,
     "high52w": 84.84,
@@ -20411,7 +20411,7 @@
     "divGrowth5Y": 9.75,
     "divGrowth10Y": 3.4,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1900,
     "beta": 0.15,
     "yieldTTM": 3.8,
@@ -20453,14 +20453,6 @@
     "return5Y": 6.12,
     "return10Y": 33.52,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 78.65,
-        "h": 78.8,
-        "l": 78.57,
-        "c": 78.68,
-        "v": 10641900
-      },
       {
         "t": 1794960000,
         "o": 78.75,
@@ -20612,6 +20604,14 @@
         "l": 79.25,
         "c": 79.43,
         "v": 12526400
+      },
+      {
+        "t": 1797379200,
+        "o": 79.31,
+        "h": 79.42,
+        "l": 79.040001,
+        "c": 79.18,
+        "v": 13233100
       }
     ]
   },
@@ -20619,11 +20619,11 @@
     "symbol": "VGK",
     "name": "Vanguard FTSEEuropean ETF",
     "type": "ETF",
-    "price": 82.78,
-    "change": 0.53,
-    "changePercent": 0.6444,
-    "open": 82.4675,
-    "dayHigh": 82.835,
+    "price": 83.36,
+    "change": 1.11,
+    "changePercent": 1.3495,
+    "open": 82.48,
+    "dayHigh": 83.39,
     "dayLow": 82.38,
     "previousClose": 82.25,
     "high52w": 93.29,
@@ -20639,7 +20639,7 @@
     "divGrowth5Y": 13.77,
     "divGrowth10Y": 4.61,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1202,
     "beta": 0.88,
     "yieldTTM": 3.5,
@@ -20777,14 +20777,6 @@
     "return5Y": 50.71,
     "return10Y": 148.22,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 87.39,
-        "h": 87.55,
-        "l": 86.74,
-        "c": 86.97,
-        "v": 2478800
-      },
       {
         "t": 1794960000,
         "o": 86.36,
@@ -20936,6 +20928,14 @@
         "l": 82.52,
         "c": 82.53,
         "v": 1740800
+      },
+      {
+        "t": 1797379200,
+        "o": 82.14,
+        "h": 82.37,
+        "l": 81.66,
+        "c": 82.25,
+        "v": 3431900
       }
     ]
   },
@@ -20943,11 +20943,11 @@
     "symbol": "IUSV",
     "name": "iShares Core S&P U.S. Value ETF",
     "type": "ETF",
-    "price": 109.88,
-    "change": 1.36,
-    "changePercent": 1.2532,
-    "open": 109.15,
-    "dayHigh": 109.96,
+    "price": 110.53,
+    "change": 2.01,
+    "changePercent": 1.8522,
+    "open": 109.01,
+    "dayHigh": 110.53,
     "dayLow": 108.99,
     "previousClose": 108.52,
     "high52w": 118.29,
@@ -20963,7 +20963,7 @@
     "divGrowth5Y": 5.14,
     "divGrowth10Y": 5.16,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 693,
     "beta": 0.88,
     "yieldTTM": 2,
@@ -21101,14 +21101,6 @@
     "return5Y": 64,
     "return10Y": 212.29,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 115.29,
-        "h": 115.91,
-        "l": 114.059998,
-        "c": 114.39,
-        "v": 605300
-      },
       {
         "t": 1794960000,
         "o": 114.22,
@@ -21260,6 +21252,14 @@
         "l": 108,
         "c": 108.010002,
         "v": 895600
+      },
+      {
+        "t": 1797379200,
+        "o": 107.95,
+        "h": 108.94,
+        "l": 107.44,
+        "c": 108.52,
+        "v": 1091800
       }
     ]
   },
@@ -21267,11 +21267,11 @@
     "symbol": "VCSH",
     "name": "Vanguard Short-Term Corporate B",
     "type": "ETF",
-    "price": 77.08,
-    "change": -0.4,
-    "changePercent": -0.5163,
+    "price": 77.05,
+    "change": -0.43,
+    "changePercent": -0.555,
     "open": 77.06,
-    "dayHigh": 77.0964,
+    "dayHigh": 77.105,
     "dayLow": 77.0147,
     "previousClose": 77.48,
     "high52w": 80.26,
@@ -21287,7 +21287,7 @@
     "divGrowth5Y": 16.65,
     "divGrowth10Y": 7.73,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2400,
     "beta": 0.07,
     "yieldTTM": 3.2,
@@ -21329,14 +21329,6 @@
     "return5Y": 12,
     "return10Y": 30.4,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 77.26,
-        "h": 77.42,
-        "l": 77.23,
-        "c": 77.34,
-        "v": 4833800
-      },
       {
         "t": 1794960000,
         "o": 77.36,
@@ -21488,6 +21480,14 @@
         "l": 77.46,
         "c": 77.55,
         "v": 5685200
+      },
+      {
+        "t": 1797379200,
+        "o": 77.53,
+        "h": 77.58,
+        "l": 77.41,
+        "c": 77.48,
+        "v": 9505500
       }
     ]
   },
@@ -21495,12 +21495,12 @@
     "symbol": "IAGG",
     "name": "iShares Core International Aggregate Bond ETF",
     "type": "ETF",
-    "price": 50.28,
-    "change": -0.13,
-    "changePercent": -0.2579,
-    "open": 50.29,
-    "dayHigh": 50.3125,
-    "dayLow": 50.275,
+    "price": 50.24,
+    "change": -0.17,
+    "changePercent": -0.3372,
+    "open": 50.28,
+    "dayHigh": 50.315,
+    "dayLow": 50.23,
     "previousClose": 50.41,
     "high52w": 51.61,
     "low52w": 48.81,
@@ -21515,7 +21515,7 @@
     "divGrowth5Y": 10.93,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 7999,
     "beta": null,
     "yieldTTM": null,
@@ -21536,14 +21536,6 @@
     "top10Holdings": [],
     "sectorBreakdown": [],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 49.55,
-        "h": 49.61,
-        "l": 49.54,
-        "c": 49.6,
-        "v": 1343500
-      },
       {
         "t": 1794960000,
         "o": 49.58,
@@ -21695,6 +21687,14 @@
         "l": 50.4,
         "c": 50.51,
         "v": 5072400
+      },
+      {
+        "t": 1797379200,
+        "o": 50.43,
+        "h": 50.47,
+        "l": 50.37,
+        "c": 50.41,
+        "v": 4168600
       }
     ]
   },
@@ -21702,11 +21702,11 @@
     "symbol": "MGV",
     "name": "Vanguard Mega Cap Value ETF",
     "type": "ETF",
-    "price": 160.59,
-    "change": 1.69,
-    "changePercent": 1.0636,
-    "open": 159.54999999999998,
-    "dayHigh": 160.66,
+    "price": 162.01,
+    "change": 3.11,
+    "changePercent": 1.9572,
+    "open": 159.54,
+    "dayHigh": 162.05,
     "dayLow": 159.54,
     "previousClose": 158.9,
     "high52w": 172.07,
@@ -21722,7 +21722,7 @@
     "divGrowth5Y": 7.06,
     "divGrowth10Y": 6.7,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 123,
     "beta": null,
     "yieldTTM": null,
@@ -21839,14 +21839,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 167.38,
-        "h": 168.25,
-        "l": 165.84,
-        "c": 166.44,
-        "v": 325000
-      },
       {
         "t": 1794960000,
         "o": 165.46001,
@@ -21998,6 +21990,14 @@
         "l": 157.8,
         "c": 157.85001,
         "v": 416300
+      },
+      {
+        "t": 1797379200,
+        "o": 157.72,
+        "h": 159.38,
+        "l": 157.24001,
+        "c": 158.89999,
+        "v": 469400
       }
     ]
   },
@@ -22005,11 +22005,11 @@
     "symbol": "IJR",
     "name": "iShares Core S&P Small-Cap ETF",
     "type": "ETF",
-    "price": 131.03,
-    "change": 1.7,
-    "changePercent": 1.3145,
-    "open": 130.0575,
-    "dayHigh": 131.15,
+    "price": 131.89,
+    "change": 2.56,
+    "changePercent": 1.9794,
+    "open": 129.815,
+    "dayHigh": 131.95,
     "dayLow": 129.675,
     "previousClose": 129.33,
     "high52w": 150.69,
@@ -22025,7 +22025,7 @@
     "divGrowth5Y": 9.03,
     "divGrowth10Y": 6.94,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 567,
     "beta": 1.1,
     "yieldTTM": 1.2,
@@ -22163,14 +22163,6 @@
     "return5Y": 30.32,
     "return10Y": 181.99,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 138.42,
-        "h": 139.020004,
-        "l": 136.71001,
-        "c": 137,
-        "v": 3011800
-      },
       {
         "t": 1794960000,
         "o": 136.5,
@@ -22322,6 +22314,14 @@
         "l": 128.050003,
         "c": 128.17,
         "v": 7085700
+      },
+      {
+        "t": 1797379200,
+        "o": 128.44,
+        "h": 129.84,
+        "l": 127.76,
+        "c": 129.33,
+        "v": 5175800
       }
     ]
   },
@@ -22329,11 +22329,11 @@
     "symbol": "FNDF",
     "name": "Schwab Fundamental International Equity ETF",
     "type": "ETF",
-    "price": 49.03,
-    "change": 0.46,
-    "changePercent": 0.9471,
-    "open": 48.8375,
-    "dayHigh": 49.045,
+    "price": 49.42,
+    "change": 0.85,
+    "changePercent": 1.7501,
+    "open": 48.85,
+    "dayHigh": 49.42,
     "dayLow": 48.77,
     "previousClose": 48.57,
     "high52w": 56.475,
@@ -22349,7 +22349,7 @@
     "divGrowth5Y": 19.57,
     "divGrowth10Y": 12.12,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 864,
     "beta": null,
     "yieldTTM": null,
@@ -22466,14 +22466,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 52.75,
-        "h": 52.81,
-        "l": 52.31,
-        "c": 52.52,
-        "v": 1733400
-      },
       {
         "t": 1794960000,
         "o": 52.13,
@@ -22625,6 +22617,14 @@
         "l": 48.72,
         "c": 48.74,
         "v": 4033300
+      },
+      {
+        "t": 1797379200,
+        "o": 48.48,
+        "h": 48.66,
+        "l": 48.18,
+        "c": 48.57,
+        "v": 3830300
       }
     ]
   },
@@ -22632,11 +22632,11 @@
     "symbol": "GSLC",
     "name": "TR Activebeta US Large Cap Equity ETF",
     "type": "ETF",
-    "price": 136.35,
-    "change": 2.8,
-    "changePercent": 2.0966,
-    "open": 135.26,
-    "dayHigh": 136.43,
+    "price": 137.57,
+    "change": 4.02,
+    "changePercent": 3.0101,
+    "open": 135.14,
+    "dayHigh": 137.57,
     "dayLow": 135.14,
     "previousClose": 133.55,
     "high52w": 148.935,
@@ -22652,7 +22652,7 @@
     "divGrowth5Y": 7.17,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 384,
     "beta": null,
     "yieldTTM": null,
@@ -22769,14 +22769,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 141.49001,
-        "h": 141.647,
-        "l": 139.42,
-        "c": 140.23,
-        "v": 214300
-      },
       {
         "t": 1794960000,
         "o": 140.42,
@@ -22928,6 +22920,14 @@
         "l": 131.92999,
         "c": 131.94,
         "v": 197400
+      },
+      {
+        "t": 1797379200,
+        "o": 132.64999,
+        "h": 133.88499,
+        "l": 131.92,
+        "c": 133.55,
+        "v": 188600
       }
     ]
   },
@@ -22935,12 +22935,12 @@
     "symbol": "BSV",
     "name": "Vanguard Short-Term Bond ETF",
     "type": "ETF",
-    "price": 76.41,
-    "change": -0.4,
-    "changePercent": -0.5208,
-    "open": 76.48,
-    "dayHigh": 76.48,
-    "dayLow": 76.36,
+    "price": 76.36,
+    "change": -0.45,
+    "changePercent": -0.5859,
+    "open": 76.43,
+    "dayHigh": 76.43,
+    "dayLow": 76.35,
     "previousClose": 76.81,
     "high52w": 79.32,
     "low52w": 76.02,
@@ -22955,7 +22955,7 @@
     "divGrowth5Y": 19.63,
     "divGrowth10Y": 10.61,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2800,
     "beta": 0.05,
     "yieldTTM": 2.8,
@@ -22997,14 +22997,6 @@
     "return5Y": 8.21,
     "return10Y": 21.29,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 76.47,
-        "h": 76.59,
-        "l": 76.45,
-        "c": 76.55,
-        "v": 2353800
-      },
       {
         "t": 1794960000,
         "o": 76.56,
@@ -23156,6 +23148,14 @@
         "l": 76.76,
         "c": 76.89,
         "v": 5815300
+      },
+      {
+        "t": 1797379200,
+        "o": 76.84,
+        "h": 76.92,
+        "l": 76.78,
+        "c": 76.81,
+        "v": 3409100
       }
     ]
   },
@@ -23163,12 +23163,12 @@
     "symbol": "MUB",
     "name": "iShares National Muni Bond ETF",
     "type": "ETF",
-    "price": 102.59,
-    "change": -0.11,
-    "changePercent": -0.1071,
-    "open": 102.5125,
+    "price": 102.52,
+    "change": -0.18,
+    "changePercent": -0.1753,
+    "open": 102.51,
     "dayHigh": 102.66,
-    "dayLow": 102.5,
+    "dayLow": 102.44,
     "previousClose": 102.7,
     "high52w": 109,
     "low52w": 100.07,
@@ -23183,7 +23183,7 @@
     "divGrowth5Y": 7.85,
     "divGrowth10Y": 2.58,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 5000,
     "beta": 0.05,
     "yieldTTM": 2.4,
@@ -23225,14 +23225,6 @@
     "return5Y": 3.76,
     "return10Y": 20.25,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 103.5,
-        "h": 103.63,
-        "l": 103,
-        "c": 103.010002,
-        "v": 10997800
-      },
       {
         "t": 1794960000,
         "o": 103.13,
@@ -23384,6 +23376,14 @@
         "l": 102.41,
         "c": 102.56,
         "v": 18224900
+      },
+      {
+        "t": 1797379200,
+        "o": 102.36,
+        "h": 102.77,
+        "l": 102.28,
+        "c": 102.7,
+        "v": 18180100
       }
     ]
   },
@@ -23391,11 +23391,11 @@
     "symbol": "SPHQ",
     "name": "Invesco S&P 500 Quality ETF",
     "type": "ETF",
-    "price": 81.77,
-    "change": 1.23,
-    "changePercent": 1.5272,
-    "open": 81.38,
-    "dayHigh": 81.8322,
+    "price": 82.43,
+    "change": 1.89,
+    "changePercent": 2.3467,
+    "open": 81.37,
+    "dayHigh": 82.46,
     "dayLow": 81.32,
     "previousClose": 80.54,
     "high52w": 90.36,
@@ -23411,7 +23411,7 @@
     "divGrowth5Y": 7.58,
     "divGrowth10Y": 7.14,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 102,
     "beta": null,
     "yieldTTM": null,
@@ -23528,14 +23528,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 82.68,
-        "h": 82.89,
-        "l": 81.42,
-        "c": 81.86,
-        "v": 1321500
-      },
       {
         "t": 1794960000,
         "o": 81.86,
@@ -23687,6 +23679,14 @@
         "l": 79,
         "c": 79,
         "v": 1560700
+      },
+      {
+        "t": 1797379200,
+        "o": 79.6,
+        "h": 80.71,
+        "l": 79.45,
+        "c": 80.54,
+        "v": 14181700
       }
     ]
   },
@@ -23694,11 +23694,11 @@
     "symbol": "VXF",
     "name": "Vanguard Extended Market ETF",
     "type": "ETF",
-    "price": 222.8,
-    "change": 3.84,
-    "changePercent": 1.7537,
+    "price": 224.19,
+    "change": 5.23,
+    "changePercent": 2.3886,
     "open": 220.91,
-    "dayHigh": 223.11,
+    "dayHigh": 224.2,
     "dayLow": 220.63,
     "previousClose": 218.96,
     "high52w": 250.75,
@@ -23714,7 +23714,7 @@
     "divGrowth5Y": 1.87,
     "divGrowth10Y": 5.66,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2609,
     "beta": 1.12,
     "yieldTTM": 1.1,
@@ -23848,14 +23848,6 @@
     "return5Y": 34.05,
     "return10Y": 209.82,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 225.029999,
-        "h": 225.84,
-        "l": 221.17,
-        "c": 222.27,
-        "v": 434500
-      },
       {
         "t": 1794960000,
         "o": 221.97,
@@ -24007,6 +23999,14 @@
         "l": 217.17,
         "c": 217.19,
         "v": 587900
+      },
+      {
+        "t": 1797379200,
+        "o": 218.21001,
+        "h": 219.77,
+        "l": 216.19,
+        "c": 218.96001,
+        "v": 650600
       }
     ]
   },
@@ -24014,11 +24014,11 @@
     "symbol": "QUAL",
     "name": "iShares MSCI USA Quality Factor ETF",
     "type": "ETF",
-    "price": 52.49,
-    "change": 0.94,
-    "changePercent": 1.8235,
-    "open": 52.12,
-    "dayHigh": 52.545,
+    "price": 52.96,
+    "change": 1.41,
+    "changePercent": 2.7352,
+    "open": 52.11,
+    "dayHigh": 52.98,
     "dayLow": 52.11,
     "previousClose": 51.55,
     "high52w": 57.03,
@@ -24034,7 +24034,7 @@
     "divGrowth5Y": 1.59,
     "divGrowth10Y": 5.12,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 121,
     "beta": null,
     "yieldTTM": null,
@@ -24151,14 +24151,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 55,
-        "h": 55.18,
-        "l": 54.25,
-        "c": 54.49,
-        "v": 3370500
-      },
       {
         "t": 1794960000,
         "o": 54.59,
@@ -24310,6 +24302,14 @@
         "l": 50.84,
         "c": 50.84,
         "v": 4656200
+      },
+      {
+        "t": 1797379200,
+        "o": 51.060001,
+        "h": 51.69,
+        "l": 50.94,
+        "c": 51.55,
+        "v": 11148600
       }
     ]
   },
@@ -24317,11 +24317,11 @@
     "symbol": "SPEM",
     "name": "State Street SPDR Portfolio Emerging Markets ETF",
     "type": "ETF",
-    "price": 46.56,
-    "change": 0.86,
-    "changePercent": 1.8818,
-    "open": 46.345,
-    "dayHigh": 46.58,
+    "price": 46.83,
+    "change": 1.13,
+    "changePercent": 2.4726,
+    "open": 46.23,
+    "dayHigh": 46.86,
     "dayLow": 46.22,
     "previousClose": 45.7,
     "high52w": 53.5401,
@@ -24337,7 +24337,7 @@
     "divGrowth5Y": 9.87,
     "divGrowth10Y": 7.59,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2547,
     "beta": null,
     "yieldTTM": null,
@@ -24454,14 +24454,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 47.5,
-        "h": 47.58,
-        "l": 47.0099983,
-        "c": 47.34,
-        "v": 2312800
-      },
       {
         "t": 1794960000,
         "o": 47.12,
@@ -24613,6 +24605,14 @@
         "l": 45.12,
         "c": 45.14,
         "v": 3470800
+      },
+      {
+        "t": 1797379200,
+        "o": 45.6,
+        "h": 45.79,
+        "l": 45.25,
+        "c": 45.7,
+        "v": 4927300
       }
     ]
   },
@@ -24620,11 +24620,11 @@
     "symbol": "IWV",
     "name": "iShares Russell 3000 ETF",
     "type": "ETF",
-    "price": 403.75,
-    "change": 8.73,
-    "changePercent": 2.21,
-    "open": 400.175,
-    "dayHigh": 404.29,
+    "price": 407.38,
+    "change": 12.36,
+    "changePercent": 3.129,
+    "open": 400.12,
+    "dayHigh": 407.4,
     "dayLow": 400.03,
     "previousClose": 395.02,
     "high52w": 443.905,
@@ -24640,7 +24640,7 @@
     "divGrowth5Y": 4.85,
     "divGrowth10Y": 4.04,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2126,
     "beta": null,
     "yieldTTM": null,
@@ -24753,14 +24753,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 419.089996,
-        "h": 420.10001,
-        "l": 413.01001,
-        "c": 415.79999,
-        "v": 1211600
-      },
       {
         "t": 1794960000,
         "o": 416.01001,
@@ -24912,6 +24904,14 @@
         "l": 391.22,
         "c": 391.22,
         "v": 511500
+      },
+      {
+        "t": 1797379200,
+        "o": 392.88,
+        "h": 396.44,
+        "l": 390.56,
+        "c": 395.019989,
+        "v": 696900
       }
     ]
   },
@@ -24919,11 +24919,11 @@
     "symbol": "VONV",
     "name": "Vanguard Russell 1000 Value ETF",
     "type": "ETF",
-    "price": 108.27,
-    "change": 1.38,
-    "changePercent": 1.291,
-    "open": 107.55,
-    "dayHigh": 108.33,
+    "price": 108.91,
+    "change": 2.02,
+    "changePercent": 1.8898,
+    "open": 107.6,
+    "dayHigh": 108.91,
     "dayLow": 107.42,
     "previousClose": 106.89,
     "high52w": 117.13,
@@ -24939,7 +24939,7 @@
     "divGrowth5Y": 6.51,
     "divGrowth10Y": 4.92,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 809,
     "beta": null,
     "yieldTTM": null,
@@ -25056,14 +25056,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 113.8,
-        "h": 114.14,
-        "l": 112.5,
-        "c": 112.78,
-        "v": 624200
-      },
       {
         "t": 1794960000,
         "o": 112.46,
@@ -25215,6 +25207,14 @@
         "l": 106.5,
         "c": 106.52,
         "v": 6436300
+      },
+      {
+        "t": 1797379200,
+        "o": 106.18,
+        "h": 107.28,
+        "l": 105.85,
+        "c": 106.89,
+        "v": 1976200
       }
     ]
   },
@@ -25222,11 +25222,11 @@
     "symbol": "SCHV",
     "name": "Schwab U.S. Large-Cap Value ETF",
     "type": "ETF",
-    "price": 32.8,
-    "change": 0.41,
-    "changePercent": 1.2658,
-    "open": 32.5575,
-    "dayHigh": 32.815,
+    "price": 33.01,
+    "change": 0.62,
+    "changePercent": 1.9142,
+    "open": 32.56,
+    "dayHigh": 33.03,
     "dayLow": 32.53,
     "previousClose": 32.39,
     "high52w": 35.485,
@@ -25242,7 +25242,7 @@
     "divGrowth5Y": 1.42,
     "divGrowth10Y": 4.24,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 566,
     "beta": 0.87,
     "yieldTTM": 1.9,
@@ -25380,14 +25380,6 @@
     "return5Y": 58.57,
     "return10Y": 191.32,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 34.29,
-        "h": 34.47,
-        "l": 33.94,
-        "c": 34.029999,
-        "v": 4061300
-      },
       {
         "t": 1794960000,
         "o": 33.87,
@@ -25539,6 +25531,14 @@
         "l": 32.18,
         "c": 32.18,
         "v": 6786300
+      },
+      {
+        "t": 1797379200,
+        "o": 32.18,
+        "h": 32.49,
+        "l": 32.060001,
+        "c": 32.39,
+        "v": 7719700
       }
     ]
   },
@@ -25546,11 +25546,11 @@
     "symbol": "XLF",
     "name": "State Street Financial Select S",
     "type": "ETF",
-    "price": 53.79,
-    "change": 0.62,
-    "changePercent": 1.1661,
-    "open": 53.375,
-    "dayHigh": 53.86,
+    "price": 54.25,
+    "change": 1.08,
+    "changePercent": 2.0312,
+    "open": 53.36,
+    "dayHigh": 54.28,
     "dayLow": 53.345,
     "previousClose": 53.17,
     "high52w": 60.04,
@@ -25566,7 +25566,7 @@
     "divGrowth5Y": 6.07,
     "divGrowth10Y": 4.79,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 80,
     "beta": 1.05,
     "yieldTTM": 1.3,
@@ -25704,14 +25704,6 @@
     "return5Y": 48.34,
     "return10Y": 234.97,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 57.75,
-        "h": 58.029999,
-        "l": 56.97,
-        "c": 57.07,
-        "v": 54343500
-      },
       {
         "t": 1794960000,
         "o": 56.78,
@@ -25863,6 +25855,14 @@
         "l": 52.79,
         "c": 52.81,
         "v": 79889800
+      },
+      {
+        "t": 1797379200,
+        "o": 52.64,
+        "h": 53.34,
+        "l": 52.49,
+        "c": 53.17,
+        "v": 55871000
       }
     ]
   },
@@ -25870,11 +25870,11 @@
     "symbol": "IWD",
     "name": "iShares Russell 1000 Value ETF",
     "type": "ETF",
-    "price": 245.53,
-    "change": 3.09,
-    "changePercent": 1.2745,
-    "open": 243.825,
-    "dayHigh": 245.72,
+    "price": 247.02,
+    "change": 4.58,
+    "changePercent": 1.8891,
+    "open": 243.85,
+    "dayHigh": 247.07,
     "dayLow": 243.605,
     "previousClose": 242.44,
     "high52w": 267.24,
@@ -25890,7 +25890,7 @@
     "divGrowth5Y": 6.39,
     "divGrowth10Y": 3.58,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 863,
     "beta": 0.86,
     "yieldTTM": 1.9,
@@ -26028,14 +26028,6 @@
     "return5Y": 59.16,
     "return10Y": 188.71,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 259.35999,
-        "h": 260.42999,
-        "l": 256.51001,
-        "c": 257.10999,
-        "v": 1833800
-      },
       {
         "t": 1794960000,
         "o": 256.23001,
@@ -26187,6 +26179,14 @@
         "l": 241.59,
         "c": 241.63,
         "v": 3798900
+      },
+      {
+        "t": 1797379200,
+        "o": 241.22,
+        "h": 243.42,
+        "l": 240.10001,
+        "c": 242.44,
+        "v": 4322800
       }
     ]
   },
@@ -26194,11 +26194,11 @@
     "symbol": "VBR",
     "name": "Vanguard Small-Cap Value ETF",
     "type": "ETF",
-    "price": 230.88,
-    "change": 2.58,
-    "changePercent": 1.1301,
-    "open": 229.43,
-    "dayHigh": 230.9399,
+    "price": 231.81,
+    "change": 3.51,
+    "changePercent": 1.5375,
+    "open": 229.37,
+    "dayHigh": 231.88,
     "dayLow": 229,
     "previousClose": 228.3,
     "high52w": 251.845,
@@ -26214,7 +26214,7 @@
     "divGrowth5Y": 9.54,
     "divGrowth10Y": 6.26,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 776,
     "beta": 1.07,
     "yieldTTM": 1.95,
@@ -26352,14 +26352,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 243.13,
-        "h": 244.53999,
-        "l": 239.98,
-        "c": 240.24001,
-        "v": 285100
-      },
       {
         "t": 1794960000,
         "o": 239.31,
@@ -26511,6 +26503,14 @@
         "l": 227,
         "c": 227.059998,
         "v": 428800
+      },
+      {
+        "t": 1797379200,
+        "o": 227.3,
+        "h": 229.28,
+        "l": 225.73,
+        "c": 228.3,
+        "v": 604800
       }
     ]
   },
@@ -26518,12 +26518,12 @@
     "symbol": "VMBS",
     "name": "Vanguard Mortgage-Backed Securities ETF",
     "type": "ETF",
-    "price": 45.14,
-    "change": -0.31,
-    "changePercent": -0.6821,
-    "open": 45.1175,
-    "dayHigh": 45.159,
-    "dayLow": 45.065,
+    "price": 45.05,
+    "change": -0.4,
+    "changePercent": -0.8801,
+    "open": 45.12,
+    "dayHigh": 45.15,
+    "dayLow": 45.05,
     "previousClose": 45.45,
     "high52w": 47.9,
     "low52w": 43.952,
@@ -26538,7 +26538,7 @@
     "divGrowth5Y": 18.77,
     "divGrowth10Y": 5.52,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 5107,
     "beta": null,
     "yieldTTM": null,
@@ -26559,14 +26559,6 @@
     "top10Holdings": [],
     "sectorBreakdown": [],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 44.8,
-        "h": 45,
-        "l": 44.8,
-        "c": 44.98,
-        "v": 2461100
-      },
       {
         "t": 1794960000,
         "o": 44.97,
@@ -26718,6 +26710,14 @@
         "l": 45.49,
         "c": 45.57,
         "v": 1545300
+      },
+      {
+        "t": 1797379200,
+        "o": 45.48,
+        "h": 45.58,
+        "l": 45.38,
+        "c": 45.45,
+        "v": 2279400
       }
     ]
   },
@@ -26725,11 +26725,11 @@
     "symbol": "HDV",
     "name": "iShares Core High Dividend ETF",
     "type": "ETF",
-    "price": 29.04,
-    "change": 0.16,
-    "changePercent": 0.554,
-    "open": 28.88,
-    "dayHigh": 29.05,
+    "price": 29.2,
+    "change": 0.32,
+    "changePercent": 1.108,
+    "open": 28.86,
+    "dayHigh": 29.21,
     "dayLow": 28.8109,
     "previousClose": 28.88,
     "high52w": 31.425,
@@ -26745,7 +26745,7 @@
     "divGrowth5Y": 2.29,
     "divGrowth10Y": 3.38,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 80,
     "beta": 0.72,
     "yieldTTM": 3.8,
@@ -26883,14 +26883,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 30.64,
-        "h": 30.96,
-        "l": 30.55,
-        "c": 30.57,
-        "v": 4443800
-      },
       {
         "t": 1794960000,
         "o": 30.25,
@@ -27042,6 +27034,14 @@
         "l": 28.88,
         "c": 28.88,
         "v": 6758500
+      },
+      {
+        "t": 1797379200,
+        "o": 28.69,
+        "h": 29.01,
+        "l": 28.66,
+        "c": 28.88,
+        "v": 5161100
       }
     ]
   },
@@ -27049,11 +27049,11 @@
     "symbol": "IGIB",
     "name": "iShares 5-10 Year Investment Grade Corporate Bond ETF",
     "type": "ETF",
-    "price": 50.82,
-    "change": -0.11,
-    "changePercent": -0.216,
-    "open": 50.8303,
-    "dayHigh": 50.85,
+    "price": 50.81,
+    "change": -0.12,
+    "changePercent": -0.2356,
+    "open": 50.7906,
+    "dayHigh": 50.88,
     "dayLow": 50.75,
     "previousClose": 50.93,
     "high52w": 54.5796,
@@ -27069,7 +27069,7 @@
     "divGrowth5Y": 10.82,
     "divGrowth10Y": 6.45,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2965,
     "beta": null,
     "yieldTTM": null,
@@ -27090,14 +27090,6 @@
     "top10Holdings": [],
     "sectorBreakdown": [],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 50.51,
-        "h": 50.68,
-        "l": 50.51,
-        "c": 50.6,
-        "v": 3143400
-      },
       {
         "t": 1794960000,
         "o": 50.64,
@@ -27249,6 +27241,14 @@
         "l": 50.96,
         "c": 51.07,
         "v": 3397800
+      },
+      {
+        "t": 1797379200,
+        "o": 50.99,
+        "h": 51.07,
+        "l": 50.84,
+        "c": 50.93,
+        "v": 3193000
       }
     ]
   },
@@ -27256,11 +27256,11 @@
     "symbol": "VOE",
     "name": "Vanguard Mid-Cap Value ETF",
     "type": "ETF",
-    "price": 199.05,
-    "change": 2.5,
-    "changePercent": 1.2719,
-    "open": 197.57,
-    "dayHigh": 199.08,
+    "price": 199.79,
+    "change": 3.24,
+    "changePercent": 1.6484,
+    "open": 197.29,
+    "dayHigh": 199.93,
     "dayLow": 196.6401,
     "previousClose": 196.55,
     "high52w": 215.35,
@@ -27276,7 +27276,7 @@
     "divGrowth5Y": 7.25,
     "divGrowth10Y": 6.04,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 173,
     "beta": null,
     "yieldTTM": null,
@@ -27393,14 +27393,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 209.57001,
-        "h": 210.82001,
-        "l": 206.83,
-        "c": 207.23,
-        "v": 465900
-      },
       {
         "t": 1794960000,
         "o": 206.21001,
@@ -27552,6 +27544,14 @@
         "l": 195.71001,
         "c": 195.71001,
         "v": 539800
+      },
+      {
+        "t": 1797379200,
+        "o": 195.42999,
+        "h": 197.2,
+        "l": 194.73,
+        "c": 196.55,
+        "v": 649100
       }
     ]
   },
@@ -27559,11 +27559,11 @@
     "symbol": "SCHE",
     "name": "Schwab Emerging Markets Equity ETF",
     "type": "ETF",
-    "price": 32.32,
-    "change": 0.58,
-    "changePercent": 1.8273,
-    "open": 32.1075,
-    "dayHigh": 32.345,
+    "price": 32.53,
+    "change": 0.79,
+    "changePercent": 2.489,
+    "open": 32.1,
+    "dayHigh": 32.54,
     "dayLow": 32.1,
     "previousClose": 31.74,
     "high52w": 37.64,
@@ -27579,7 +27579,7 @@
     "divGrowth5Y": 8.01,
     "divGrowth10Y": 6.82,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2060,
     "beta": null,
     "yieldTTM": null,
@@ -27692,14 +27692,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 33.5,
-        "h": 33.6,
-        "l": 33.15,
-        "c": 33.39,
-        "v": 3287900
-      },
       {
         "t": 1794960000,
         "o": 33.27,
@@ -27851,6 +27843,14 @@
         "l": 31.3,
         "c": 31.33,
         "v": 6548000
+      },
+      {
+        "t": 1797379200,
+        "o": 31.62,
+        "h": 31.79,
+        "l": 31.39,
+        "c": 31.74,
+        "v": 12385300
       }
     ]
   },
@@ -27858,11 +27858,11 @@
     "symbol": "SCHA",
     "name": "Schwab U.S. Small-Cap ETF",
     "type": "ETF",
-    "price": 31.25,
-    "change": 0.49,
-    "changePercent": 1.593,
-    "open": 31.0225,
-    "dayHigh": 31.28,
+    "price": 31.41,
+    "change": 0.65,
+    "changePercent": 2.1131,
+    "open": 31,
+    "dayHigh": 31.42,
     "dayLow": 30.94,
     "previousClose": 30.76,
     "high52w": 36.2,
@@ -27878,7 +27878,7 @@
     "divGrowth5Y": 8.16,
     "divGrowth10Y": 5.18,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1671,
     "beta": 1.15,
     "yieldTTM": 1.3,
@@ -28016,14 +28016,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 32.33,
-        "h": 32.45,
-        "l": 31.85,
-        "c": 31.96,
-        "v": 2315800
-      },
       {
         "t": 1794960000,
         "o": 31.9,
@@ -28175,6 +28167,14 @@
         "l": 30.51,
         "c": 30.52,
         "v": 3540400
+      },
+      {
+        "t": 1797379200,
+        "o": 30.61,
+        "h": 30.86,
+        "l": 30.4,
+        "c": 30.76,
+        "v": 4310500
       }
     ]
   },
@@ -28182,11 +28182,11 @@
     "symbol": "EFV",
     "name": "iShares MSCI EAFE Value ETF",
     "type": "ETF",
-    "price": 36.38,
-    "change": 0.28,
-    "changePercent": 0.7756,
-    "open": 36.36,
-    "dayHigh": 36.415,
+    "price": 36.64,
+    "change": 0.54,
+    "changePercent": 1.4958,
+    "open": 36.35,
+    "dayHigh": 36.66,
     "dayLow": 36.19,
     "previousClose": 36.1,
     "high52w": 41.6,
@@ -28202,7 +28202,7 @@
     "divGrowth5Y": 21.06,
     "divGrowth10Y": 5.93,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 377,
     "beta": null,
     "yieldTTM": null,
@@ -28319,14 +28319,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 39.6,
-        "h": 39.64,
-        "l": 39.28,
-        "c": 39.38,
-        "v": 4303800
-      },
       {
         "t": 1794960000,
         "o": 39.09,
@@ -28478,6 +28470,14 @@
         "l": 36.34,
         "c": 36.35,
         "v": 6528900
+      },
+      {
+        "t": 1797379200,
+        "o": 36.040001,
+        "h": 36.22,
+        "l": 35.91,
+        "c": 36.099998,
+        "v": 7853900
       }
     ]
   },
@@ -28485,11 +28485,11 @@
     "symbol": "RSP",
     "name": "Invesco S&P 500 Equal Weight ETF",
     "type": "ETF",
-    "price": 211.4,
-    "change": 2.44,
-    "changePercent": 1.1677,
-    "open": 209.97,
-    "dayHigh": 211.595,
+    "price": 212.57,
+    "change": 3.61,
+    "changePercent": 1.7276,
+    "open": 209.9,
+    "dayHigh": 212.63,
     "dayLow": 209.63,
     "previousClose": 208.96,
     "high52w": 224.2,
@@ -28505,7 +28505,7 @@
     "divGrowth5Y": 9.17,
     "divGrowth10Y": 8.5,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 508,
     "beta": null,
     "yieldTTM": null,
@@ -28622,14 +28622,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 218.039993,
-        "h": 219.13,
-        "l": 215.33,
-        "c": 215.75999,
-        "v": 12146500
-      },
       {
         "t": 1794960000,
         "o": 215.22,
@@ -28781,6 +28773,14 @@
         "l": 207.37,
         "c": 207.44,
         "v": 10873700
+      },
+      {
+        "t": 1797379200,
+        "o": 207.22,
+        "h": 209.72,
+        "l": 206.50999,
+        "c": 208.96001,
+        "v": 11181800
       }
     ]
   },
@@ -28788,11 +28788,11 @@
     "symbol": "IVE",
     "name": "iShares S&P 500 Value ETF",
     "type": "ETF",
-    "price": 227.73,
-    "change": 2.94,
-    "changePercent": 1.3079,
-    "open": 226.08,
-    "dayHigh": 227.815,
+    "price": 229.05,
+    "change": 4.26,
+    "changePercent": 1.8951,
+    "open": 226.03,
+    "dayHigh": 229.13,
     "dayLow": 225.86,
     "previousClose": 224.79,
     "high52w": 244.72,
@@ -28808,7 +28808,7 @@
     "divGrowth5Y": 3.6,
     "divGrowth10Y": 4.76,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 399,
     "beta": 0.89,
     "yieldTTM": 2,
@@ -28946,14 +28946,6 @@
     "return5Y": 64.49,
     "return10Y": 207.59,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 238.67999,
-        "h": 239.67999,
-        "l": 236,
-        "c": 236.67999,
-        "v": 770400
-      },
       {
         "t": 1794960000,
         "o": 235.89999,
@@ -29105,6 +29097,14 @@
         "l": 223.81,
         "c": 223.81,
         "v": 906100
+      },
+      {
+        "t": 1797379200,
+        "o": 223.50999,
+        "h": 225.67999,
+        "l": 222.63,
+        "c": 224.78999,
+        "v": 1004600
       }
     ]
   },
@@ -29112,11 +29112,11 @@
     "symbol": "FNDX",
     "name": "Schwab Fundamental U.S. Large C",
     "type": "ETF",
-    "price": 30.68,
-    "change": 0.44,
-    "changePercent": 1.455,
-    "open": 30.435,
-    "dayHigh": 30.685,
+    "price": 30.89,
+    "change": 0.65,
+    "changePercent": 2.1495,
+    "open": 30.43,
+    "dayHigh": 30.9,
     "dayLow": 30.41,
     "previousClose": 30.24,
     "high52w": 33.385,
@@ -29132,7 +29132,7 @@
     "divGrowth5Y": 5.92,
     "divGrowth10Y": 8.37,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 693,
     "beta": 0.9,
     "yieldTTM": 1.8,
@@ -29270,14 +29270,6 @@
     "return5Y": 80.98,
     "return10Y": 280.12,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 32.47,
-        "h": 32.59,
-        "l": 32.07,
-        "c": 32.17,
-        "v": 4434600
-      },
       {
         "t": 1794960000,
         "o": 32.049999,
@@ -29429,6 +29421,14 @@
         "l": 30.049999,
         "c": 30.07,
         "v": 5937200
+      },
+      {
+        "t": 1797379200,
+        "o": 30.01,
+        "h": 30.34,
+        "l": 29.93,
+        "c": 30.24,
+        "v": 5527100
       }
     ]
   },
@@ -29436,11 +29436,11 @@
     "symbol": "SPMD",
     "name": "State Street SPDR Portfolio S&P 400 Mid Cap ETF",
     "type": "ETF",
-    "price": 61.88,
-    "change": 0.77,
-    "changePercent": 1.26,
-    "open": 61.63,
-    "dayHigh": 61.915,
+    "price": 62.14,
+    "change": 1.03,
+    "changePercent": 1.6855,
+    "open": 61.48,
+    "dayHigh": 62.16,
     "dayLow": 61.45,
     "previousClose": 61.11,
     "high52w": 68.97,
@@ -29456,7 +29456,7 @@
     "divGrowth5Y": 9.48,
     "divGrowth10Y": -5.18,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 403,
     "beta": null,
     "yieldTTM": null,
@@ -29573,14 +29573,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 63.46,
-        "h": 63.82,
-        "l": 62.63,
-        "c": 62.83,
-        "v": 2640800
-      },
       {
         "t": 1794960000,
         "o": 62.57,
@@ -29732,6 +29724,14 @@
         "l": 60.54,
         "c": 60.56,
         "v": 1744800
+      },
+      {
+        "t": 1797379200,
+        "o": 60.75,
+        "h": 61.31,
+        "l": 60.4,
+        "c": 61.11,
+        "v": 1861300
       }
     ]
   },
@@ -29739,11 +29739,11 @@
     "symbol": "SCHM",
     "name": "Schwab U.S. Mid Cap ETF",
     "type": "ETF",
-    "price": 33.6,
-    "change": 0.43,
-    "changePercent": 1.2964,
-    "open": 33.3775,
-    "dayHigh": 33.62,
+    "price": 33.74,
+    "change": 0.57,
+    "changePercent": 1.7184,
+    "open": 33.37,
+    "dayHigh": 33.74,
     "dayLow": 33.33,
     "previousClose": 33.17,
     "high52w": 36.92,
@@ -29759,7 +29759,7 @@
     "divGrowth5Y": 11.14,
     "divGrowth10Y": 6.83,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 501,
     "beta": 1.03,
     "yieldTTM": 1.2,
@@ -29897,14 +29897,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 34.57,
-        "h": 34.72,
-        "l": 34.099998,
-        "c": 34.16,
-        "v": 1962800
-      },
       {
         "t": 1794960000,
         "o": 34.080002,
@@ -30056,6 +30048,14 @@
         "l": 32.88,
         "c": 32.89,
         "v": 2150400
+      },
+      {
+        "t": 1797379200,
+        "o": 32.95,
+        "h": 33.3,
+        "l": 32.77,
+        "c": 33.17,
+        "v": 2489700
       }
     ]
   },
@@ -30063,11 +30063,11 @@
     "symbol": "VTWO",
     "name": "Vanguard Russell 2000 ETF",
     "type": "ETF",
-    "price": 106.71,
-    "change": 1.86,
-    "changePercent": 1.774,
-    "open": 105.635,
-    "dayHigh": 106.84,
+    "price": 107.44,
+    "change": 2.59,
+    "changePercent": 2.4702,
+    "open": 105.68,
+    "dayHigh": 107.47,
     "dayLow": 105.56,
     "previousClose": 104.85,
     "high52w": 123.37,
@@ -30083,7 +30083,7 @@
     "divGrowth5Y": 8.94,
     "divGrowth10Y": 7.19,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1951,
     "beta": 1.25,
     "yieldTTM": 1.32,
@@ -30217,14 +30217,6 @@
     "return5Y": 33.41,
     "return10Y": 190.33,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 109.91,
-        "h": 110.31,
-        "l": 108.24,
-        "c": 108.66,
-        "v": 2033100
-      },
       {
         "t": 1794960000,
         "o": 108.32,
@@ -30376,6 +30368,14 @@
         "l": 104.010002,
         "c": 104.059998,
         "v": 1162500
+      },
+      {
+        "t": 1797379200,
+        "o": 104.35,
+        "h": 105.21,
+        "l": 103.63,
+        "c": 104.85,
+        "v": 1420800
       }
     ]
   },
@@ -30383,11 +30383,11 @@
     "symbol": "VFH",
     "name": "Vanguard Financials ETF",
     "type": "ETF",
-    "price": 128.73,
-    "change": 1.55,
-    "changePercent": 1.2187,
-    "open": 127.75,
-    "dayHigh": 128.9,
+    "price": 129.72,
+    "change": 2.54,
+    "changePercent": 1.9972,
+    "open": 127.8,
+    "dayHigh": 129.8875,
     "dayLow": 127.7,
     "previousClose": 127.18,
     "high52w": 145.5,
@@ -30403,7 +30403,7 @@
     "divGrowth5Y": 3.64,
     "divGrowth10Y": 6.63,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 431,
     "beta": 1.02,
     "yieldTTM": 1.8,
@@ -30541,14 +30541,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 139.53,
-        "h": 140.31,
-        "l": 137.74001,
-        "c": 137.92,
-        "v": 741000
-      },
       {
         "t": 1794960000,
         "o": 137.28,
@@ -30700,6 +30692,14 @@
         "l": 126.91,
         "c": 126.97,
         "v": 1987500
+      },
+      {
+        "t": 1797379200,
+        "o": 126.23,
+        "h": 127.6,
+        "l": 125.62,
+        "c": 127.18,
+        "v": 1475400
       }
     ]
   },
@@ -30707,11 +30707,11 @@
     "symbol": "EFA",
     "name": "iShares MSCI EAFE ETF",
     "type": "ETF",
-    "price": 96.62,
-    "change": 0.95,
-    "changePercent": 0.993,
+    "price": 97.34,
+    "change": 1.67,
+    "changePercent": 1.7456,
     "open": 96.26,
-    "dayHigh": 96.71,
+    "dayHigh": 97.39,
     "dayLow": 96.18,
     "previousClose": 95.67,
     "high52w": 108.89,
@@ -30727,7 +30727,7 @@
     "divGrowth5Y": 15.91,
     "divGrowth10Y": 7.2,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 643,
     "beta": 0.88,
     "yieldTTM": 3.2,
@@ -30865,14 +30865,6 @@
     "return5Y": 50.57,
     "return10Y": 141.26,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 101.86,
-        "h": 102,
-        "l": 101,
-        "c": 101.35,
-        "v": 16036100
-      },
       {
         "t": 1794960000,
         "o": 100.72,
@@ -31024,6 +31016,14 @@
         "l": 95.76,
         "c": 95.82,
         "v": 20592900
+      },
+      {
+        "t": 1797379200,
+        "o": 95.37,
+        "h": 95.8,
+        "l": 94.82,
+        "c": 95.67,
+        "v": 21562600
       }
     ]
   },
@@ -31031,12 +31031,12 @@
     "symbol": "BIV",
     "name": "Vanguard Intermediate-Term Bond",
     "type": "ETF",
-    "price": 73.63,
-    "change": -0.53,
-    "changePercent": -0.7147,
-    "open": 73.61,
-    "dayHigh": 73.65,
-    "dayLow": 73.53,
+    "price": 73.54,
+    "change": -0.62,
+    "changePercent": -0.836,
+    "open": 73.62,
+    "dayHigh": 73.6599,
+    "dayLow": 73.52,
     "previousClose": 74.16,
     "high52w": 79.085,
     "low52w": 72.31,
@@ -31051,7 +31051,7 @@
     "divGrowth5Y": 2.24,
     "divGrowth10Y": 2.64,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2100,
     "beta": 0.12,
     "yieldTTM": 3.4,
@@ -31093,14 +31093,6 @@
     "return5Y": 1.12,
     "return10Y": 20.68,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 73.27,
-        "h": 73.51,
-        "l": 73.25,
-        "c": 73.42,
-        "v": 1843700
-      },
       {
         "t": 1794960000,
         "o": 73.49,
@@ -31252,6 +31244,14 @@
         "l": 74.19,
         "c": 74.39,
         "v": 1885500
+      },
+      {
+        "t": 1797379200,
+        "o": 74.26,
+        "h": 74.38,
+        "l": 74.059998,
+        "c": 74.16,
+        "v": 1626800
       }
     ]
   },
@@ -31259,12 +31259,12 @@
     "symbol": "IWM",
     "name": "iShares Russell 2000 Index Fund",
     "type": "ETF",
-    "price": 263.01,
-    "change": 4.47,
-    "changePercent": 1.7289,
-    "open": 260.13,
-    "dayHigh": 263.455,
-    "dayLow": 260.13,
+    "price": 264.92,
+    "change": 6.38,
+    "changePercent": 2.4677,
+    "open": 260.53,
+    "dayHigh": 264.94,
+    "dayLow": 260.26,
     "previousClose": 258.54,
     "high52w": 305.18,
     "low52w": 238.69,
@@ -31279,7 +31279,7 @@
     "divGrowth5Y": 4.63,
     "divGrowth10Y": 4.23,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1770,
     "beta": 1.25,
     "yieldTTM": 1.36,
@@ -31319,14 +31319,6 @@
     "return5Y": 32.35,
     "return10Y": 186.66,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 272.029999,
-        "h": 273.049988,
-        "l": 267.87,
-        "c": 269.049988,
-        "v": 29111900
-      },
       {
         "t": 1794960000,
         "o": 268.14999,
@@ -31478,6 +31470,14 @@
         "l": 256.39999,
         "c": 256.57001,
         "v": 25703200
+      },
+      {
+        "t": 1797379200,
+        "o": 257.23001,
+        "h": 259.41,
+        "l": 255.45,
+        "c": 258.54001,
+        "v": 29029300
       }
     ],
     "top10Holdings": [
@@ -31583,11 +31583,11 @@
     "symbol": "SPSM",
     "name": "State Street SPDR Portfolio S&P 600 Small Cap ETF",
     "type": "ETF",
-    "price": 51.27,
-    "change": 0.69,
-    "changePercent": 1.3642,
-    "open": 50.84,
-    "dayHigh": 51.295,
+    "price": 51.59,
+    "change": 1.01,
+    "changePercent": 1.9968,
+    "open": 50.82,
+    "dayHigh": 51.6,
     "dayLow": 50.77,
     "previousClose": 50.58,
     "high52w": 58.595,
@@ -31603,7 +31603,7 @@
     "divGrowth5Y": 12.58,
     "divGrowth10Y": 4.74,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 603,
     "beta": null,
     "yieldTTM": null,
@@ -31720,14 +31720,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 53.78,
-        "h": 54.040001,
-        "l": 53.15,
-        "c": 53.25,
-        "v": 1485500
-      },
       {
         "t": 1794960000,
         "o": 53.060001,
@@ -31879,6 +31871,14 @@
         "l": 50.09,
         "c": 50.12,
         "v": 1514000
+      },
+      {
+        "t": 1797379200,
+        "o": 50.28,
+        "h": 50.78,
+        "l": 49.98,
+        "c": 50.58,
+        "v": 1710500
       }
     ]
   },
@@ -31886,11 +31886,11 @@
     "symbol": "ACWI",
     "name": "iShares MSCI ACWI ETF",
     "type": "ETF",
-    "price": 146.34,
-    "change": 2.68,
-    "changePercent": 1.8655,
-    "open": 145.1,
-    "dayHigh": 146.55,
+    "price": 147.54,
+    "change": 3.88,
+    "changePercent": 2.7008,
+    "open": 145.22,
+    "dayHigh": 147.84,
     "dayLow": 144.97,
     "previousClose": 143.66,
     "high52w": 162.7975,
@@ -31906,7 +31906,7 @@
     "divGrowth5Y": 11.06,
     "divGrowth10Y": 4.64,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2111,
     "beta": 0.95,
     "yieldTTM": 1.8,
@@ -32044,14 +32044,6 @@
     "return5Y": 70.01,
     "return10Y": 234.28,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 152.64,
-        "h": 152.71001,
-        "l": 150.37,
-        "c": 151.34,
-        "v": 2044700
-      },
       {
         "t": 1794960000,
         "o": 151.41,
@@ -32203,6 +32195,14 @@
         "l": 142.28999,
         "c": 142.50999,
         "v": 6162500
+      },
+      {
+        "t": 1797379200,
+        "o": 142.74001,
+        "h": 143.91,
+        "l": 141.89,
+        "c": 143.66,
+        "v": 4472900
       }
     ]
   },
@@ -32210,12 +32210,12 @@
     "symbol": "VGSH",
     "name": "Vanguard Short-Term Treasury ETF",
     "type": "ETF",
-    "price": 57.5,
-    "change": -0.26,
-    "changePercent": -0.4501,
-    "open": 57.52,
-    "dayHigh": 57.53,
-    "dayLow": 57.47,
+    "price": 57.47,
+    "change": -0.29,
+    "changePercent": -0.5021,
+    "open": 57.51,
+    "dayHigh": 57.51,
+    "dayLow": 57.46,
     "previousClose": 57.76,
     "high52w": 59.01,
     "low52w": 57.38,
@@ -32230,7 +32230,7 @@
     "divGrowth5Y": 22.88,
     "divGrowth10Y": 17.42,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 93,
     "beta": null,
     "yieldTTM": null,
@@ -32251,14 +32251,6 @@
     "top10Holdings": [],
     "sectorBreakdown": [],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 57.59,
-        "h": 57.67,
-        "l": 57.58,
-        "c": 57.66,
-        "v": 6221900
-      },
       {
         "t": 1794960000,
         "o": 57.63,
@@ -32410,6 +32402,14 @@
         "l": 57.71,
         "c": 57.78,
         "v": 5309900
+      },
+      {
+        "t": 1797379200,
+        "o": 57.78,
+        "h": 57.81,
+        "l": 57.74,
+        "c": 57.76,
+        "v": 5576800
       }
     ]
   },
@@ -32417,11 +32417,11 @@
     "symbol": "IWR",
     "name": "iShares Russell Midcap ETF",
     "type": "ETF",
-    "price": 105.61,
-    "change": 1.37,
-    "changePercent": 1.3143,
-    "open": 104.84,
-    "dayHigh": 105.68,
+    "price": 106.08,
+    "change": 1.84,
+    "changePercent": 1.7652,
+    "open": 104.85,
+    "dayHigh": 106.115,
     "dayLow": 104.69,
     "previousClose": 104.24,
     "high52w": 114.97,
@@ -32437,7 +32437,7 @@
     "divGrowth5Y": 9.12,
     "divGrowth10Y": 5.99,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 823,
     "beta": null,
     "yieldTTM": null,
@@ -32554,14 +32554,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 108.71,
-        "h": 109.050003,
-        "l": 107.050003,
-        "c": 107.29,
-        "v": 1500200
-      },
       {
         "t": 1794960000,
         "o": 107.040001,
@@ -32713,6 +32705,14 @@
         "l": 103.3,
         "c": 103.31,
         "v": 1674400
+      },
+      {
+        "t": 1797379200,
+        "o": 103.38,
+        "h": 104.55,
+        "l": 102.98,
+        "c": 104.24,
+        "v": 1853400
       }
     ]
   },
@@ -32720,11 +32720,11 @@
     "symbol": "XLY",
     "name": "State Street Consumer Discretio",
     "type": "ETF",
-    "price": 114.99,
-    "change": 1.66,
-    "changePercent": 1.4647,
-    "open": 113.99,
-    "dayHigh": 115.12,
+    "price": 115.36,
+    "change": 2.03,
+    "changePercent": 1.7912,
+    "open": 113.92,
+    "dayHigh": 115.39,
     "dayLow": 113.81,
     "previousClose": 113.33,
     "high52w": 125.01,
@@ -32740,7 +32740,7 @@
     "divGrowth5Y": 8.97,
     "divGrowth10Y": 4.21,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 50,
     "beta": 1.18,
     "yieldTTM": 0.9,
@@ -32878,14 +32878,6 @@
     "return5Y": 42.29,
     "return10Y": 232.97,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 117.64,
-        "h": 118.7,
-        "l": 116.69,
-        "c": 117.099998,
-        "v": 8852100
-      },
       {
         "t": 1794960000,
         "o": 117.23,
@@ -33037,6 +33029,14 @@
         "l": 113.63,
         "c": 113.66,
         "v": 6019800
+      },
+      {
+        "t": 1797379200,
+        "o": 113.16,
+        "h": 114,
+        "l": 112.5,
+        "c": 113.33,
+        "v": 7861000
       }
     ]
   },
@@ -33044,12 +33044,12 @@
     "symbol": "SCHO",
     "name": "Schwab Short-Term U.S. Treasury",
     "type": "ETF",
-    "price": 23.92,
-    "change": -0.02,
-    "changePercent": -0.0835,
-    "open": 23.935000000000002,
-    "dayHigh": 23.935000000000002,
-    "dayLow": 23.9,
+    "price": 23.9,
+    "change": -0.04,
+    "changePercent": -0.1671,
+    "open": 23.925,
+    "dayHigh": 23.93,
+    "dayLow": 23.89,
     "previousClose": 23.94,
     "high52w": 24.46,
     "low52w": 23.79,
@@ -33064,7 +33064,7 @@
     "divGrowth5Y": 33.34,
     "divGrowth10Y": 17.68,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 80,
     "beta": 0.04,
     "yieldTTM": 1.3,
@@ -33106,14 +33106,6 @@
     "top10Holdings": [],
     "sectorBreakdown": [],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 23.87,
-        "h": 23.9,
-        "l": 23.86,
-        "c": 23.9,
-        "v": 3820500
-      },
       {
         "t": 1794960000,
         "o": 23.89,
@@ -33265,6 +33257,14 @@
         "l": 23.92,
         "c": 23.95,
         "v": 4332800
+      },
+      {
+        "t": 1797379200,
+        "o": 23.94,
+        "h": 23.97,
+        "l": 23.93,
+        "c": 23.94,
+        "v": 6450900
       }
     ]
   },
@@ -33272,11 +33272,11 @@
     "symbol": "VOT",
     "name": "Vanguard Mid-Cap Growth ETF",
     "type": "ETF",
-    "price": 287.81,
-    "change": 6.27,
-    "changePercent": 2.227,
-    "open": 285.215,
-    "dayHigh": 288.0799,
+    "price": 289.85,
+    "change": 8.31,
+    "changePercent": 2.9516,
+    "open": 284.72,
+    "dayHigh": 289.85,
     "dayLow": 284.72,
     "previousClose": 281.54,
     "high52w": 315.145,
@@ -33292,7 +33292,7 @@
     "divGrowth5Y": 11.21,
     "divGrowth10Y": 6.82,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 121,
     "beta": null,
     "yieldTTM": null,
@@ -33409,14 +33409,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 282.17999,
-        "h": 283.37,
-        "l": 276.22,
-        "c": 277.94,
-        "v": 263200
-      },
       {
         "t": 1794960000,
         "o": 278.54999,
@@ -33568,6 +33560,14 @@
         "l": 277.57999,
         "c": 277.57999,
         "v": 283300
+      },
+      {
+        "t": 1797379200,
+        "o": 278.78,
+        "h": 282.26001,
+        "l": 277.10001,
+        "c": 281.54001,
+        "v": 342700
       }
     ]
   },
@@ -33575,12 +33575,12 @@
     "symbol": "VGIT",
     "name": "Vanguard Intermediate-Term Trea",
     "type": "ETF",
-    "price": 57.29,
-    "change": -0.41,
-    "changePercent": -0.7106,
-    "open": 57.3275,
-    "dayHigh": 57.3375,
-    "dayLow": 57.2237,
+    "price": 57.195,
+    "change": -0.505,
+    "changePercent": -0.8752,
+    "open": 57.315,
+    "dayHigh": 57.32,
+    "dayLow": 57.19,
     "previousClose": 57.7,
     "high52w": 60.76,
     "low52w": 56.35,
@@ -33595,7 +33595,7 @@
     "divGrowth5Y": 10.48,
     "divGrowth10Y": 7.76,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 85,
     "beta": 0.1,
     "yieldTTM": 1.8,
@@ -33637,14 +33637,6 @@
     "return5Y": 0.09,
     "return10Y": 12.77,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 56.99,
-        "h": 57.17,
-        "l": 56.97,
-        "c": 57.11,
-        "v": 5126100
-      },
       {
         "t": 1794960000,
         "o": 57.13,
@@ -33796,6 +33788,14 @@
         "l": 57.68,
         "c": 57.83,
         "v": 6266300
+      },
+      {
+        "t": 1797379200,
+        "o": 57.75,
+        "h": 57.83,
+        "l": 57.63,
+        "c": 57.7,
+        "v": 4537800
       }
     ]
   },
@@ -33803,11 +33803,11 @@
     "symbol": "VBK",
     "name": "Vanguard Small-Cap Growth ETF",
     "type": "ETF",
-    "price": 324.8,
-    "change": 6.58,
-    "changePercent": 2.0678,
-    "open": 322.775,
-    "dayHigh": 325.2499,
+    "price": 325.94,
+    "change": 7.72,
+    "changePercent": 2.426,
+    "open": 322.63,
+    "dayHigh": 326.26,
     "dayLow": 322.145,
     "previousClose": 318.22,
     "high52w": 367.0379,
@@ -33823,7 +33823,7 @@
     "divGrowth5Y": 7.15,
     "divGrowth10Y": 1.92,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 562,
     "beta": 1.32,
     "yieldTTM": 0.52,
@@ -33961,14 +33961,6 @@
       }
     ],
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 319.38,
-        "h": 320.82001,
-        "l": 312.10999,
-        "c": 315.57999,
-        "v": 175200
-      },
       {
         "t": 1794960000,
         "o": 315.19,
@@ -34120,6 +34112,14 @@
         "l": 313.16,
         "c": 313.31,
         "v": 230700
+      },
+      {
+        "t": 1797379200,
+        "o": 315.69,
+        "h": 319.35999,
+        "l": 313.26999,
+        "c": 318.22,
+        "v": 213500
       }
     ]
   },
@@ -34127,11 +34127,11 @@
     "symbol": "XLV",
     "name": "State Street Health Care Select",
     "type": "ETF",
-    "price": 177.05,
-    "change": 0.71,
-    "changePercent": 0.4026,
-    "open": 176.465,
-    "dayHigh": 177.25,
+    "price": 177.8,
+    "change": 1.46,
+    "changePercent": 0.8279,
+    "open": 176.82,
+    "dayHigh": 177.95,
     "dayLow": 175.98,
     "previousClose": 176.34,
     "high52w": 192.32,
@@ -34147,7 +34147,7 @@
     "divGrowth5Y": 8.01,
     "divGrowth10Y": 8.97,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 64,
     "beta": 0.72,
     "yieldTTM": 1.6,
@@ -34285,14 +34285,6 @@
     "return5Y": 27.97,
     "return10Y": 147.9,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 185.72,
-        "h": 187.21001,
-        "l": 184.52,
-        "c": 185.24001,
-        "v": 12419400
-      },
       {
         "t": 1794960000,
         "o": 183.69,
@@ -34444,6 +34436,14 @@
         "l": 175.75,
         "c": 175.89,
         "v": 14720400
+      },
+      {
+        "t": 1797379200,
+        "o": 174.070007,
+        "h": 177.50999,
+        "l": 173.55,
+        "c": 176.34,
+        "v": 13838700
       }
     ]
   },
@@ -34451,11 +34451,11 @@
     "symbol": "DGRW",
     "name": "WisdomTree U.S. Quality Dividen",
     "type": "ETF",
-    "price": 91.92,
-    "change": 1.94,
-    "changePercent": 2.156,
-    "open": 91.115,
-    "dayHigh": 92.07000000000001,
+    "price": 92.79,
+    "change": 2.81,
+    "changePercent": 3.1229,
+    "open": 90.9,
+    "dayHigh": 92.79,
     "dayLow": 90.9,
     "previousClose": 89.98,
     "high52w": 100.59,
@@ -34471,7 +34471,7 @@
     "divGrowth5Y": 3.72,
     "divGrowth10Y": 6.28,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 261,
     "beta": 0.88,
     "yieldTTM": 1.8,
@@ -34511,14 +34511,6 @@
     "return5Y": 75.76,
     "return10Y": 279.29,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 96.28,
-        "h": 96.57,
-        "l": 95,
-        "c": 95.57,
-        "v": 826500
-      },
       {
         "t": 1794960000,
         "o": 95.53,
@@ -34670,6 +34662,14 @@
         "l": 89.040001,
         "c": 89.040001,
         "v": 656100
+      },
+      {
+        "t": 1797379200,
+        "o": 89.55,
+        "h": 90.35,
+        "l": 89.15,
+        "c": 89.98,
+        "v": 481600
       }
     ],
     "top10Holdings": [
@@ -34771,9 +34771,9 @@
     "symbol": "SHV",
     "name": "iShares 0-1 Year Treasury Bond ",
     "type": "ETF",
-    "price": 110.1974,
-    "change": 0.0174,
-    "changePercent": 0.0158,
+    "price": 110.19,
+    "change": 0.01,
+    "changePercent": 0.0091,
     "open": 110.19,
     "dayHigh": 110.2,
     "dayLow": 110.19,
@@ -34791,7 +34791,7 @@
     "divGrowth5Y": 34.06,
     "divGrowth10Y": 46.36,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 37,
     "beta": 0.01,
     "yieldTTM": 0.85,
@@ -34833,14 +34833,6 @@
     "return5Y": 17.53,
     "return10Y": 24.42,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 110.2,
-        "h": 110.21,
-        "l": 110.2,
-        "c": 110.2,
-        "v": 2339700
-      },
       {
         "t": 1794960000,
         "o": 110.21,
@@ -34992,6 +34984,14 @@
         "l": 110.17,
         "c": 110.17,
         "v": 4030300
+      },
+      {
+        "t": 1797379200,
+        "o": 110.18,
+        "h": 110.19,
+        "l": 110.18,
+        "c": 110.18,
+        "v": 4296900
       }
     ]
   },
@@ -34999,11 +34999,11 @@
     "symbol": "XLE",
     "name": "State Street Energy Select Sect",
     "type": "ETF",
-    "price": 58.31,
-    "change": 1.12,
-    "changePercent": 1.9584,
-    "open": 57.79,
-    "dayHigh": 58.425,
+    "price": 58.69,
+    "change": 1.5,
+    "changePercent": 2.6228,
+    "open": 57.91,
+    "dayHigh": 58.79,
     "dayLow": 57.7095,
     "previousClose": 57.19,
     "high52w": 70.151,
@@ -35019,7 +35019,7 @@
     "divGrowth5Y": 7.43,
     "divGrowth10Y": 4.18,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 24,
     "beta": 0.8,
     "yieldTTM": 2.8,
@@ -35059,14 +35059,6 @@
     "return5Y": 165.34,
     "return10Y": 173.33,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 64.089996,
-        "h": 64.57,
-        "l": 63.07,
-        "c": 63.36,
-        "v": 23198500
-      },
       {
         "t": 1794960000,
         "o": 63,
@@ -35218,6 +35210,14 @@
         "l": 56.85,
         "c": 56.96,
         "v": 49496000
+      },
+      {
+        "t": 1797379200,
+        "o": 56.96,
+        "h": 57.39,
+        "l": 56.71,
+        "c": 57.19,
+        "v": 27835800
       }
     ],
     "top10Holdings": [
@@ -35323,11 +35323,11 @@
     "symbol": "VNQ",
     "name": "Vanguard Real Estate ETF",
     "type": "ETF",
-    "price": 95.46,
-    "change": 0.62,
-    "changePercent": 0.6537,
-    "open": 94.475,
-    "dayHigh": 95.625,
+    "price": 95.91,
+    "change": 1.07,
+    "changePercent": 1.1282,
+    "open": 94.35,
+    "dayHigh": 95.91,
     "dayLow": 94.35,
     "previousClose": 94.84,
     "high52w": 101.8,
@@ -35343,7 +35343,7 @@
     "divGrowth5Y": 1.64,
     "divGrowth10Y": -0.13,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 155,
     "beta": 0.82,
     "yieldTTM": 3.6,
@@ -35481,14 +35481,6 @@
     "return5Y": 17.88,
     "return10Y": 68.36,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 95.69,
-        "h": 96.17,
-        "l": 94.78,
-        "c": 94.89,
-        "v": 3750300
-      },
       {
         "t": 1794960000,
         "o": 94.18,
@@ -35640,6 +35632,14 @@
         "l": 94.56,
         "c": 94.62,
         "v": 2585700
+      },
+      {
+        "t": 1797379200,
+        "o": 93.8,
+        "h": 95.089996,
+        "l": 93.8,
+        "c": 94.84,
+        "v": 3443500
       }
     ]
   },
@@ -35647,11 +35647,11 @@
     "symbol": "USMV",
     "name": "iShares MSCI USA Min Vol Factor",
     "type": "ETF",
-    "price": 99.44,
-    "change": 1.05,
-    "changePercent": 1.0672,
-    "open": 98.82000000000001,
-    "dayHigh": 99.505,
+    "price": 100.13,
+    "change": 1.74,
+    "changePercent": 1.7685,
+    "open": 98.81,
+    "dayHigh": 100.13,
     "dayLow": 98.73,
     "previousClose": 98.39,
     "high52w": 104.67,
@@ -35667,7 +35667,7 @@
     "divGrowth5Y": 4.29,
     "divGrowth10Y": 5.33,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 177,
     "beta": 0.68,
     "yieldTTM": 1.8,
@@ -35805,14 +35805,6 @@
     "return5Y": 43.04,
     "return10Y": 160.08,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 102.92,
-        "h": 103.010002,
-        "l": 101.57,
-        "c": 101.82,
-        "v": 3297700
-      },
       {
         "t": 1794960000,
         "o": 101.69,
@@ -35964,6 +35956,14 @@
         "l": 97.95,
         "c": 97.95,
         "v": 1496600
+      },
+      {
+        "t": 1797379200,
+        "o": 97.75,
+        "h": 98.77,
+        "l": 97.55,
+        "c": 98.39,
+        "v": 1692600
       }
     ]
   },
@@ -35971,12 +35971,12 @@
     "symbol": "SCHR",
     "name": "Schwab Intermediate-Term US Treasury ETF",
     "type": "ETF",
-    "price": 24.05,
-    "change": -0.07,
-    "changePercent": -0.2902,
+    "price": 24,
+    "change": -0.12,
+    "changePercent": -0.4975,
     "open": 24.06,
     "dayHigh": 24.06,
-    "dayLow": 24.02,
+    "dayLow": 24,
     "previousClose": 24.12,
     "high52w": 25.42,
     "low52w": 23.5719,
@@ -35991,7 +35991,7 @@
     "divGrowth5Y": 20.33,
     "divGrowth10Y": 8.68,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 101,
     "beta": null,
     "yieldTTM": null,
@@ -36010,14 +36010,6 @@
     "profileUpdatedAt": "2026-12-14T15:16:53.082Z",
     "profileSource": "AlphaVantage",
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 23.82,
-        "h": 23.91,
-        "l": 23.82,
-        "c": 23.89,
-        "v": 3382900
-      },
       {
         "t": 1794960000,
         "o": 23.9,
@@ -36169,6 +36161,14 @@
         "l": 24.12,
         "c": 24.18,
         "v": 3892200
+      },
+      {
+        "t": 1797379200,
+        "o": 24.15,
+        "h": 24.19,
+        "l": 24.11,
+        "c": 24.12,
+        "v": 4570900
       }
     ],
     "top10Holdings": [],
@@ -36178,12 +36178,12 @@
     "symbol": "SHY",
     "name": "iShares 1-3 Year Treasury Bond ",
     "type": "ETF",
-    "price": 81.41,
-    "change": -0.09,
-    "changePercent": -0.1104,
-    "open": 81.415,
-    "dayHigh": 81.42500000000001,
-    "dayLow": 81.36,
+    "price": 81.36,
+    "change": -0.14,
+    "changePercent": -0.1718,
+    "open": 81.41,
+    "dayHigh": 81.41,
+    "dayLow": 81.34,
     "previousClose": 81.5,
     "high52w": 83.2,
     "low52w": 80.95,
@@ -36198,7 +36198,7 @@
     "divGrowth5Y": 46.14,
     "divGrowth10Y": 19.6,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 92,
     "beta": 0.04,
     "yieldTTM": 1.3,
@@ -36240,14 +36240,6 @@
     "return5Y": 8.72,
     "return10Y": 17.68,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 81.24,
-        "h": 81.35,
-        "l": 81.23,
-        "c": 81.32,
-        "v": 4347200
-      },
       {
         "t": 1794960000,
         "o": 81.31,
@@ -36399,6 +36391,14 @@
         "l": 81.43,
         "c": 81.5,
         "v": 5627100
+      },
+      {
+        "t": 1797379200,
+        "o": 81.51,
+        "h": 81.56,
+        "l": 81.46,
+        "c": 81.5,
+        "v": 5336300
       }
     ]
   },
@@ -36406,11 +36406,11 @@
     "symbol": "VHT",
     "name": "Vanguard Health Care ETF",
     "type": "ETF",
-    "price": 329.03,
-    "change": 1.83,
-    "changePercent": 0.5593,
-    "open": 328.32,
-    "dayHigh": 329.325,
+    "price": 330.25,
+    "change": 3.05,
+    "changePercent": 0.9322,
+    "open": 328.4,
+    "dayHigh": 330.41,
     "dayLow": 327.05,
     "previousClose": 327.2,
     "high52w": 354.83,
@@ -36426,7 +36426,7 @@
     "divGrowth5Y": 10.1,
     "divGrowth10Y": 8.83,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 418,
     "beta": 0.72,
     "yieldTTM": 1.5,
@@ -36466,14 +36466,6 @@
     "return5Y": 22.7,
     "return10Y": 149.21,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 342.45999,
-        "h": 344.16,
-        "l": 339.63,
-        "c": 341.070007,
-        "v": 234400
-      },
       {
         "t": 1794960000,
         "o": 338.45001,
@@ -36625,6 +36617,14 @@
         "l": 327.59,
         "c": 327.59,
         "v": 210100
+      },
+      {
+        "t": 1797379200,
+        "o": 323.10001,
+        "h": 328.97,
+        "l": 321.72,
+        "c": 327.20001,
+        "v": 238400
       }
     ],
     "top10Holdings": [
@@ -36730,12 +36730,12 @@
     "symbol": "QLD",
     "name": "ProShares Ultra QQQ",
     "type": "ETF",
-    "price": 72.96,
-    "change": 4.31,
-    "changePercent": 6.2782,
-    "open": 70.92,
-    "dayHigh": 73.23,
-    "dayLow": 70.92,
+    "price": 74.78,
+    "change": 6.13,
+    "changePercent": 8.9294,
+    "open": 71.21,
+    "dayHigh": 74.85,
+    "dayLow": 71.13,
     "previousClose": 68.65,
     "high52w": 101.62,
     "low52w": 56.595,
@@ -36750,7 +36750,7 @@
     "divGrowth5Y": 56.6,
     "divGrowth10Y": 30.63,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 109,
     "beta": null,
     "yieldTTM": null,
@@ -36769,14 +36769,6 @@
     "profileUpdatedAt": "2026-12-14T15:16:53.082Z",
     "profileSource": "AlphaVantage",
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 75.33,
-        "h": 75.39,
-        "l": 71.63,
-        "c": 73.98,
-        "v": 9222800
-      },
       {
         "t": 1794960000,
         "o": 74.81,
@@ -36928,6 +36920,14 @@
         "l": 66.07,
         "c": 66.07,
         "v": 4504800
+      },
+      {
+        "t": 1797379200,
+        "o": 67.96,
+        "h": 69.34,
+        "l": 66.39,
+        "c": 68.65,
+        "v": 5339800
       }
     ],
     "top10Holdings": [
@@ -37033,11 +37033,11 @@
     "symbol": "EWJ",
     "name": "iShares MSCI Japan Index Fund",
     "type": "ETF",
-    "price": 87.56,
-    "change": 2.14,
-    "changePercent": 2.5053,
-    "open": 87.305,
-    "dayHigh": 87.66,
+    "price": 88.37,
+    "change": 2.95,
+    "changePercent": 3.4535,
+    "open": 87.22,
+    "dayHigh": 88.43,
     "dayLow": 87.13,
     "previousClose": 85.42,
     "high52w": 99.98,
@@ -37053,7 +37053,7 @@
     "divGrowth5Y": 39.16,
     "divGrowth10Y": 19.53,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 250,
     "beta": 0.6,
     "yieldTTM": 1.5,
@@ -37136,14 +37136,6 @@
     "return5Y": 53.91,
     "return10Y": 138.74,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 89.23,
-        "h": 89.35,
-        "l": 88,
-        "c": 88.69,
-        "v": 3688200
-      },
       {
         "t": 1794960000,
         "o": 88.41,
@@ -37295,6 +37287,14 @@
         "l": 84.98,
         "c": 85,
         "v": 3032200
+      },
+      {
+        "t": 1797379200,
+        "o": 85.16,
+        "h": 85.71,
+        "l": 84.47,
+        "c": 85.42,
+        "v": 3699800
       }
     ]
   },
@@ -37302,11 +37302,11 @@
     "symbol": "IWS",
     "name": "iShares Russell Mid-Cap Value ETF",
     "type": "ETF",
-    "price": 161.96,
-    "change": 1.56,
-    "changePercent": 0.9726,
-    "open": 160.895,
-    "dayHigh": 162.09,
+    "price": 162.55,
+    "change": 2.15,
+    "changePercent": 1.3404,
+    "open": 160.91,
+    "dayHigh": 162.6,
     "dayLow": 160.64,
     "previousClose": 160.4,
     "high52w": 174.42,
@@ -37322,7 +37322,7 @@
     "divGrowth5Y": 6.17,
     "divGrowth10Y": 3.22,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 666,
     "beta": null,
     "yieldTTM": null,
@@ -37341,14 +37341,6 @@
     "profileUpdatedAt": "2026-12-14T15:16:53.082Z",
     "profileSource": "AlphaVantage",
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 169.71001,
-        "h": 170.36,
-        "l": 167.35001,
-        "c": 167.55,
-        "v": 612800
-      },
       {
         "t": 1794960000,
         "o": 167.25999,
@@ -37500,6 +37492,14 @@
         "l": 159.36,
         "c": 159.38,
         "v": 439900
+      },
+      {
+        "t": 1797379200,
+        "o": 159.44,
+        "h": 161,
+        "l": 158.57001,
+        "c": 160.39999,
+        "v": 642900
       }
     ],
     "top10Holdings": [
@@ -37605,11 +37605,11 @@
     "symbol": "IWN",
     "name": "iShares Russell 2000 Value ETF",
     "type": "ETF",
-    "price": 194.33,
-    "change": 2.32,
-    "changePercent": 1.2083,
-    "open": 192.9475,
-    "dayHigh": 194.77,
+    "price": 196.05,
+    "change": 4.04,
+    "changePercent": 2.1041,
+    "open": 193.06,
+    "dayHigh": 196.14,
     "dayLow": 192.73,
     "previousClose": 192.01,
     "high52w": 227.86,
@@ -37625,7 +37625,7 @@
     "divGrowth5Y": 8.52,
     "divGrowth10Y": 4.71,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1404,
     "beta": 1.14,
     "yieldTTM": 1.9,
@@ -37763,14 +37763,6 @@
     "return5Y": 36.42,
     "return10Y": 168.08,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 209.070007,
-        "h": 209.8,
-        "l": 206.27,
-        "c": 206.73,
-        "v": 563600
-      },
       {
         "t": 1794960000,
         "o": 205.75999,
@@ -37922,6 +37914,14 @@
         "l": 191.23,
         "c": 191.32001,
         "v": 1197100
+      },
+      {
+        "t": 1797379200,
+        "o": 191.53999,
+        "h": 192.67999,
+        "l": 190.27,
+        "c": 192.0099945,
+        "v": 1249300
       }
     ]
   },
@@ -37929,11 +37929,11 @@
     "symbol": "VDE",
     "name": "Vanguard Energy ETF",
     "type": "ETF",
-    "price": 160.53,
-    "change": 3.1,
-    "changePercent": 1.9691,
-    "open": 159.58,
-    "dayHigh": 160.84,
+    "price": 161.52,
+    "change": 4.09,
+    "changePercent": 2.598,
+    "open": 159.56,
+    "dayHigh": 161.82,
     "dayLow": 158.77,
     "previousClose": 157.43,
     "high52w": 195.8,
@@ -37949,7 +37949,7 @@
     "divGrowth5Y": 9.6,
     "divGrowth10Y": 1.72,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 116,
     "beta": 0.8,
     "yieldTTM": 3.2,
@@ -38087,14 +38087,6 @@
     "return5Y": 168.07,
     "return10Y": 160.92,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 178.050003,
-        "h": 179.25,
-        "l": 175.089996,
-        "c": 175.7,
-        "v": 302300
-      },
       {
         "t": 1794960000,
         "o": 175,
@@ -38246,6 +38238,14 @@
         "l": 157.42999,
         "c": 157.63,
         "v": 1047800
+      },
+      {
+        "t": 1797379200,
+        "o": 157.0099945,
+        "h": 157.94,
+        "l": 156.10001,
+        "c": 157.42999,
+        "v": 1183100
       }
     ]
   },
@@ -38253,11 +38253,11 @@
     "symbol": "MDY",
     "name": "State Street SPDR S&P MIDCAP 400 ETF Trust",
     "type": "ETF",
-    "price": 644.33,
-    "change": 7.83,
-    "changePercent": 1.2302,
-    "open": 640.4775,
-    "dayHigh": 644.92,
+    "price": 647.17,
+    "change": 10.67,
+    "changePercent": 1.6764,
+    "open": 640.43,
+    "dayHigh": 647.24,
     "dayLow": 640.06,
     "previousClose": 636.5,
     "high52w": 717.35,
@@ -38273,7 +38273,7 @@
     "divGrowth5Y": 9.77,
     "divGrowth10Y": 6.93,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 360,
     "beta": null,
     "yieldTTM": null,
@@ -38292,14 +38292,6 @@
     "profileUpdatedAt": "2026-12-14T15:16:53.082Z",
     "profileSource": "AlphaVantage",
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 661.28003,
-        "h": 664.59998,
-        "l": 652.28003,
-        "c": 654.33002,
-        "v": 726200
-      },
       {
         "t": 1794960000,
         "o": 651.94,
@@ -38451,6 +38443,14 @@
         "l": 630.32001,
         "c": 630.67999,
         "v": 502100
+      },
+      {
+        "t": 1797379200,
+        "o": 632.21002,
+        "h": 638.67999,
+        "l": 629.080017,
+        "c": 636.5,
+        "v": 359100
       }
     ],
     "top10Holdings": [
@@ -38556,12 +38556,12 @@
     "symbol": "IEI",
     "name": "iShares 3-7 Year Treasury Bond ETF",
     "type": "ETF",
-    "price": 114.83,
-    "change": -0.35,
-    "changePercent": -0.3039,
-    "open": 114.8575,
+    "price": 114.64,
+    "change": -0.54,
+    "changePercent": -0.4688,
+    "open": 114.87,
     "dayHigh": 114.87,
-    "dayLow": 114.7099,
+    "dayLow": 114.64,
     "previousClose": 115.18,
     "high52w": 120.7799,
     "low52w": 112.88,
@@ -38576,7 +38576,7 @@
     "divGrowth5Y": 30.03,
     "divGrowth10Y": 9.49,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 85,
     "beta": null,
     "yieldTTM": null,
@@ -38595,14 +38595,6 @@
     "profileUpdatedAt": "2026-12-14T15:16:53.082Z",
     "profileSource": "AlphaVantage",
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 113.93,
-        "h": 114.29,
-        "l": 113.92,
-        "c": 114.21,
-        "v": 2032300
-      },
       {
         "t": 1794960000,
         "o": 114.21,
@@ -38754,6 +38746,14 @@
         "l": 115.14,
         "c": 115.43,
         "v": 3025400
+      },
+      {
+        "t": 1797379200,
+        "o": 115.29,
+        "h": 115.45,
+        "l": 115.11,
+        "c": 115.18,
+        "v": 1723800
       }
     ],
     "top10Holdings": [],
@@ -38763,11 +38763,11 @@
     "symbol": "DVY",
     "name": "iShares Select Dividend ETF",
     "type": "ETF",
-    "price": 147.49,
-    "change": 1.31,
-    "changePercent": 0.8962,
-    "open": 146.54,
-    "dayHigh": 147.65,
+    "price": 148.44,
+    "change": 2.26,
+    "changePercent": 1.546,
+    "open": 146.55,
+    "dayHigh": 148.48,
     "dayLow": 146.31,
     "previousClose": 146.18,
     "high52w": 167.06,
@@ -38783,7 +38783,7 @@
     "divGrowth5Y": 8.2,
     "divGrowth10Y": 7.18,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 105,
     "beta": 0.82,
     "yieldTTM": 3.6,
@@ -38823,14 +38823,6 @@
     "return5Y": 48.27,
     "return10Y": 167.41,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 161.48,
-        "h": 162.49001,
-        "l": 160.12,
-        "c": 160.23,
-        "v": 269300
-      },
       {
         "t": 1794960000,
         "o": 159.63,
@@ -38982,6 +38974,14 @@
         "l": 146.10001,
         "c": 146.13,
         "v": 505600
+      },
+      {
+        "t": 1797379200,
+        "o": 145.63,
+        "h": 146.69,
+        "l": 145.050003,
+        "c": 146.17999,
+        "v": 552800
       }
     ],
     "top10Holdings": [
@@ -39087,11 +39087,11 @@
     "symbol": "IXN",
     "name": "iShares Global Tech ETF",
     "type": "ETF",
-    "price": 118.97,
-    "change": 4.43,
-    "changePercent": 3.8676,
-    "open": 117.48,
-    "dayHigh": 119.09,
+    "price": 120.96,
+    "change": 6.42,
+    "changePercent": 5.605,
+    "open": 117.26,
+    "dayHigh": 121.09,
     "dayLow": 117.26,
     "previousClose": 114.54,
     "high52w": 154.04,
@@ -39107,7 +39107,7 @@
     "divGrowth5Y": 28.34,
     "divGrowth10Y": 19.6,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 145,
     "beta": null,
     "yieldTTM": null,
@@ -39126,14 +39126,6 @@
     "profileUpdatedAt": "2026-12-14T15:16:53.082Z",
     "profileSource": "AlphaVantage",
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 123.44,
-        "h": 123.44,
-        "l": 119.32,
-        "c": 122.24,
-        "v": 3709500
-      },
       {
         "t": 1794960000,
         "o": 123.099998,
@@ -39285,6 +39277,14 @@
         "l": 111.07,
         "c": 111.17,
         "v": 791400
+      },
+      {
+        "t": 1797379200,
+        "o": 113.66,
+        "h": 115.18,
+        "l": 111.89,
+        "c": 114.54,
+        "v": 822100
       }
     ],
     "top10Holdings": [
@@ -39390,11 +39390,11 @@
     "symbol": "SCZ",
     "name": "iShares MSCI EAFE Small-Cap ETF",
     "type": "ETF",
-    "price": 78.17,
-    "change": 0.92,
-    "changePercent": 1.1909,
-    "open": 77.755,
-    "dayHigh": 78.22,
+    "price": 78.77,
+    "change": 1.52,
+    "changePercent": 1.9676,
+    "open": 77.81,
+    "dayHigh": 78.85,
     "dayLow": 77.7409,
     "previousClose": 77.25,
     "high52w": 87.85,
@@ -39410,7 +39410,7 @@
     "divGrowth5Y": 20.22,
     "divGrowth10Y": 9.54,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2029,
     "beta": 0.92,
     "yieldTTM": 2.4,
@@ -39548,14 +39548,6 @@
     "return5Y": 31.61,
     "return10Y": 122.63,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 81,
-        "h": 81.15,
-        "l": 80.3,
-        "c": 80.58,
-        "v": 1854700
-      },
       {
         "t": 1794960000,
         "o": 80.15,
@@ -39707,6 +39699,14 @@
         "l": 77.18,
         "c": 77.25,
         "v": 1162500
+      },
+      {
+        "t": 1797379200,
+        "o": 77.029999,
+        "h": 77.43,
+        "l": 76.65,
+        "c": 77.25,
+        "v": 3021500
       }
     ]
   },
@@ -39714,10 +39714,10 @@
     "symbol": "FBND",
     "name": "Fidelity Total Bond ETF",
     "type": "ETF",
-    "price": 44,
-    "change": -0.12,
-    "changePercent": -0.272,
-    "open": 44.02,
+    "price": 43.95,
+    "change": -0.17,
+    "changePercent": -0.3853,
+    "open": 44.01,
     "dayHigh": 44.09,
     "dayLow": 43.9265,
     "previousClose": 44.12,
@@ -39734,7 +39734,7 @@
     "divGrowth5Y": -3.84,
     "divGrowth10Y": 3.2,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1,
     "beta": null,
     "yieldTTM": null,
@@ -39753,14 +39753,6 @@
     "profileUpdatedAt": "2026-12-14T15:16:53.082Z",
     "profileSource": "AlphaVantage",
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 43.68,
-        "h": 43.82,
-        "l": 43.65,
-        "c": 43.76,
-        "v": 6901600
-      },
       {
         "t": 1794960000,
         "o": 43.81,
@@ -39912,6 +39904,14 @@
         "l": 44.17,
         "c": 44.26,
         "v": 3263100
+      },
+      {
+        "t": 1797379200,
+        "o": 44.2,
+        "h": 44.27,
+        "l": 44.064999,
+        "c": 44.12,
+        "v": 3182500
       }
     ],
     "top10Holdings": [
@@ -39927,11 +39927,11 @@
     "symbol": "IQLT",
     "name": "iShares MSCI Intl Quality Factor ETF",
     "type": "ETF",
-    "price": 46.96,
-    "change": 0.45,
-    "changePercent": 0.9675,
+    "price": 47.29,
+    "change": 0.78,
+    "changePercent": 1.6771,
     "open": 46.8,
-    "dayHigh": 47,
+    "dayHigh": 47.31,
     "dayLow": 46.77,
     "previousClose": 46.51,
     "high52w": 52.36,
@@ -39947,7 +39947,7 @@
     "divGrowth5Y": 13.07,
     "divGrowth10Y": 4.19,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 320,
     "beta": null,
     "yieldTTM": null,
@@ -39966,14 +39966,6 @@
     "profileUpdatedAt": "2026-12-14T15:16:53.082Z",
     "profileSource": "AlphaVantage",
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 49.37,
-        "h": 49.44,
-        "l": 48.975,
-        "c": 49.16,
-        "v": 996100
-      },
       {
         "t": 1794960000,
         "o": 48.9,
@@ -40125,6 +40117,14 @@
         "l": 46.44,
         "c": 46.46,
         "v": 1841100
+      },
+      {
+        "t": 1797379200,
+        "o": 46.42,
+        "h": 46.585,
+        "l": 46.175,
+        "c": 46.51,
+        "v": 2329300
       }
     ],
     "top10Holdings": [
@@ -40230,11 +40230,11 @@
     "symbol": "IWP",
     "name": "iShares Russell Midcap Growth E",
     "type": "ETF",
-    "price": 129.45,
-    "change": 2.98,
-    "changePercent": 2.3563,
-    "open": 128.38,
-    "dayHigh": 129.63,
+    "price": 130.41,
+    "change": 3.94,
+    "changePercent": 3.1154,
+    "open": 128.21,
+    "dayHigh": 130.485,
     "dayLow": 128.21,
     "previousClose": 126.47,
     "high52w": 148.29,
@@ -40250,7 +40250,7 @@
     "divGrowth5Y": 6.83,
     "divGrowth10Y": -0.77,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 235,
     "beta": 1.2,
     "yieldTTM": 0.4,
@@ -40388,14 +40388,6 @@
     "return5Y": 36.72,
     "return10Y": 217.77,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 125.8,
-        "h": 126.24,
-        "l": 122.69,
-        "c": 123.9,
-        "v": 848700
-      },
       {
         "t": 1794960000,
         "o": 124.13,
@@ -40547,6 +40539,14 @@
         "l": 124.19,
         "c": 124.22,
         "v": 3512700
+      },
+      {
+        "t": 1797379200,
+        "o": 125.43,
+        "h": 126.78,
+        "l": 124.18,
+        "c": 126.47,
+        "v": 949600
       }
     ]
   },
@@ -40554,11 +40554,11 @@
     "symbol": "IWO",
     "name": "iShares Russell 2000 Growth Fun",
     "type": "ETF",
-    "price": 343.63,
-    "change": 7.19,
-    "changePercent": 2.1371,
+    "price": 345.55,
+    "change": 9.11,
+    "changePercent": 2.7078,
     "open": 339.98,
-    "dayHigh": 344.25,
+    "dayHigh": 345.74,
     "dayLow": 339.711,
     "previousClose": 336.44,
     "high52w": 396.69,
@@ -40574,7 +40574,7 @@
     "divGrowth5Y": 5.14,
     "divGrowth10Y": 2.29,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1114,
     "beta": 1.38,
     "yieldTTM": 0.5,
@@ -40712,14 +40712,6 @@
     "return5Y": 28.23,
     "return10Y": 195.83,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 343.070007,
-        "h": 344.089996,
-        "l": 335.88,
-        "c": 338.5,
-        "v": 414400
-      },
       {
         "t": 1794960000,
         "o": 338.079987,
@@ -40871,6 +40863,14 @@
         "l": 332.20001,
         "c": 332.23999,
         "v": 465300
+      },
+      {
+        "t": 1797379200,
+        "o": 333.63,
+        "h": 337.66,
+        "l": 331.38,
+        "c": 336.44,
+        "v": 735800
       }
     ]
   },
@@ -40878,10 +40878,10 @@
     "symbol": "MINT",
     "name": "PIMCO Enhanced Short Maturity Active Exchange-Traded Fund",
     "type": "ETF",
-    "price": 100.525,
-    "change": -0.005,
-    "changePercent": -0.005,
-    "open": 100.5225,
+    "price": 100.52,
+    "change": -0.01,
+    "changePercent": -0.0099,
+    "open": 100.53,
     "dayHigh": 100.53,
     "dayLow": 100.51,
     "previousClose": 100.53,
@@ -40898,7 +40898,7 @@
     "divGrowth5Y": 46.18,
     "divGrowth10Y": 15.2,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1063,
     "beta": null,
     "yieldTTM": null,
@@ -40917,14 +40917,6 @@
     "profileUpdatedAt": "2026-12-15T15:28:36.436Z",
     "profileSource": "AlphaVantage",
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 100.59,
-        "h": 100.6,
-        "l": 100.58,
-        "c": 100.6,
-        "v": 1966100
-      },
       {
         "t": 1794960000,
         "o": 100.61,
@@ -41076,6 +41068,14 @@
         "l": 100.49,
         "c": 100.5,
         "v": 2401300
+      },
+      {
+        "t": 1797379200,
+        "o": 100.51,
+        "h": 100.53,
+        "l": 100.51,
+        "c": 100.53,
+        "v": 1648800
       }
     ],
     "top10Holdings": [],
@@ -41085,11 +41085,11 @@
     "symbol": "GLD",
     "name": "SPDR Gold Shares",
     "type": "ETF",
-    "price": 336.08,
-    "change": 0.99,
-    "changePercent": 0.2954,
-    "open": 336.195,
-    "dayHigh": 336.715,
+    "price": 339.19,
+    "change": 4.1,
+    "changePercent": 1.2236,
+    "open": 335.74,
+    "dayHigh": 340.54,
     "dayLow": 335.225,
     "previousClose": 335.09,
     "high52w": 509.7,
@@ -41105,7 +41105,7 @@
     "divGrowth5Y": null,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1,
     "beta": 0.04,
     "yieldTTM": 0,
@@ -41145,14 +41145,6 @@
     "return5Y": 138.95,
     "return10Y": 241.56,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 353.87,
-        "h": 356.53,
-        "l": 352.01001,
-        "c": 352.48001,
-        "v": 8021300
-      },
       {
         "t": 1794960000,
         "o": 346.31,
@@ -41304,6 +41296,14 @@
         "l": 336.89001,
         "c": 339.13,
         "v": 6640000
+      },
+      {
+        "t": 1797379200,
+        "o": 333.76001,
+        "h": 335.23999,
+        "l": 330.94,
+        "c": 335.089996,
+        "v": 8245600
       }
     ],
     "top10Holdings": [],
@@ -41313,11 +41313,11 @@
     "symbol": "RDVY",
     "name": "First Trust Rising Dividend Achievers ETF",
     "type": "ETF",
-    "price": 73.26,
-    "change": 1.16,
-    "changePercent": 1.6089,
-    "open": 72.79,
-    "dayHigh": 73.32209900000001,
+    "price": 73.81,
+    "change": 1.71,
+    "changePercent": 2.3717,
+    "open": 72.8,
+    "dayHigh": 73.81,
     "dayLow": 72.66,
     "previousClose": 72.1,
     "high52w": 84.0199,
@@ -41333,7 +41333,7 @@
     "divGrowth5Y": 2.44,
     "divGrowth10Y": 0.57,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 74,
     "beta": null,
     "yieldTTM": null,
@@ -41352,14 +41352,6 @@
     "profileUpdatedAt": "2026-12-15T15:28:36.436Z",
     "profileSource": "AlphaVantage",
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 78.32,
-        "h": 78.668,
-        "l": 77.196,
-        "c": 77.58,
-        "v": 1486600
-      },
       {
         "t": 1794960000,
         "o": 77.62,
@@ -41511,6 +41503,14 @@
         "l": 71.2,
         "c": 71.21,
         "v": 1305600
+      },
+      {
+        "t": 1797379200,
+        "o": 71.41,
+        "h": 72.28,
+        "l": 71.14,
+        "c": 72.099998,
+        "v": 2507400
       }
     ],
     "top10Holdings": [
@@ -41616,12 +41616,12 @@
     "symbol": "SCHZ",
     "name": "Schwab US Aggregate Bond ETF",
     "type": "ETF",
-    "price": 22.41,
-    "change": -0.06,
-    "changePercent": -0.267,
+    "price": 22.38,
+    "change": -0.09,
+    "changePercent": -0.4005,
     "open": 22.41,
     "dayHigh": 22.45,
-    "dayLow": 22.3732,
+    "dayLow": 22.3726,
     "previousClose": 22.47,
     "high52w": 23.73,
     "low52w": 21.92,
@@ -41636,7 +41636,7 @@
     "divGrowth5Y": 8.18,
     "divGrowth10Y": 5.58,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 4200,
     "beta": 0.06,
     "yieldTTM": 2.8,
@@ -41676,14 +41676,6 @@
     "return5Y": 0.09,
     "return10Y": 16.02,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 22.21,
-        "h": 22.32,
-        "l": 22.2,
-        "c": 22.27,
-        "v": 4766200
-      },
       {
         "t": 1794960000,
         "o": 22.29,
@@ -41835,6 +41827,14 @@
         "l": 22.49,
         "c": 22.54,
         "v": 5117400
+      },
+      {
+        "t": 1797379200,
+        "o": 22.49,
+        "h": 22.54,
+        "l": 22.44,
+        "c": 22.47,
+        "v": 3385700
       }
     ],
     "top10Holdings": [],
@@ -41844,11 +41844,11 @@
     "symbol": "EFG",
     "name": "iShares MSCI EAFE Growth ETF",
     "type": "ETF",
-    "price": 37.22,
-    "change": 0.49,
-    "changePercent": 1.3341,
-    "open": 37.05,
-    "dayHigh": 37.25,
+    "price": 37.5,
+    "change": 0.77,
+    "changePercent": 2.0964,
+    "open": 37.04,
+    "dayHigh": 37.51,
     "dayLow": 37.03,
     "previousClose": 36.73,
     "high52w": 42.47,
@@ -41864,7 +41864,7 @@
     "divGrowth5Y": 27.37,
     "divGrowth10Y": 9.35,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 306,
     "beta": null,
     "yieldTTM": null,
@@ -41883,14 +41883,6 @@
     "profileUpdatedAt": "2026-12-15T15:28:36.436Z",
     "profileSource": "AlphaVantage",
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 38.4,
-        "h": 38.49,
-        "l": 38.049999,
-        "c": 38.23,
-        "v": 2839700
-      },
       {
         "t": 1794960000,
         "o": 38.02,
@@ -42042,6 +42034,14 @@
         "l": 36.58,
         "c": 36.58,
         "v": 5364900
+      },
+      {
+        "t": 1797379200,
+        "o": 36.49,
+        "h": 36.79,
+        "l": 36.34,
+        "c": 36.73,
+        "v": 6249000
       }
     ],
     "top10Holdings": [
@@ -42147,11 +42147,11 @@
     "symbol": "IAU",
     "name": "iShares Gold Trust Shares",
     "type": "ETF",
-    "price": 68.94,
-    "change": 0.21,
-    "changePercent": 0.3055,
-    "open": 68.95,
-    "dayHigh": 69.05,
+    "price": 69.57,
+    "change": 0.84,
+    "changePercent": 1.2222,
+    "open": 68.86,
+    "dayHigh": 69.835,
     "dayLow": 68.755,
     "previousClose": 68.73,
     "high52w": 104.4,
@@ -42167,7 +42167,7 @@
     "divGrowth5Y": null,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1,
     "beta": 0.04,
     "yieldTTM": 0,
@@ -42209,14 +42209,6 @@
     "return5Y": 140.64,
     "return10Y": 246.72,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 72.53,
-        "h": 73.099998,
-        "l": 72.18,
-        "c": 72.27,
-        "v": 7371500
-      },
       {
         "t": 1794960000,
         "o": 71.010002,
@@ -42368,6 +42360,14 @@
         "l": 69.099998,
         "c": 69.57,
         "v": 4441500
+      },
+      {
+        "t": 1797379200,
+        "o": 68.45,
+        "h": 68.75,
+        "l": 67.88,
+        "c": 68.73,
+        "v": 5212900
       }
     ]
   },
@@ -42375,11 +42375,11 @@
     "symbol": "SDY",
     "name": "State Street SPDR S&P Dividend ",
     "type": "ETF",
-    "price": 155.62,
-    "change": 0.76,
-    "changePercent": 0.4908,
-    "open": 154.68,
-    "dayHigh": 155.64,
+    "price": 156.36,
+    "change": 1.5,
+    "changePercent": 0.9686,
+    "open": 154.77,
+    "dayHigh": 156.36,
     "dayLow": 154.56,
     "previousClose": 154.86,
     "high52w": 166.61,
@@ -42395,7 +42395,7 @@
     "divGrowth5Y": 3.14,
     "divGrowth10Y": -2.24,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 157,
     "beta": 0.83,
     "yieldTTM": 3.7,
@@ -42435,14 +42435,6 @@
     "return5Y": 33.28,
     "return10Y": 147.25,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 162.87,
-        "h": 163.8,
-        "l": 161.32001,
-        "c": 161.42,
-        "v": 301600
-      },
       {
         "t": 1794960000,
         "o": 160.34,
@@ -42594,6 +42586,14 @@
         "l": 154.75,
         "c": 154.75,
         "v": 243300
+      },
+      {
+        "t": 1797379200,
+        "o": 154,
+        "h": 155.41,
+        "l": 153.50999,
+        "c": 154.86,
+        "v": 298100
       }
     ],
     "top10Holdings": [
@@ -42699,11 +42699,11 @@
     "symbol": "IGM",
     "name": "iShares Expanded Tech Sector ETF",
     "type": "ETF",
-    "price": 144.54,
-    "change": 5.23,
-    "changePercent": 3.7542,
-    "open": 142.72,
-    "dayHigh": 144.85,
+    "price": 146.8,
+    "change": 7.49,
+    "changePercent": 5.3765,
+    "open": 142.73,
+    "dayHigh": 146.8,
     "dayLow": 142.605,
     "previousClose": 139.31,
     "high52w": 175.16,
@@ -42719,7 +42719,7 @@
     "divGrowth5Y": 6.28,
     "divGrowth10Y": 2.39,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 297,
     "beta": null,
     "yieldTTM": null,
@@ -42738,14 +42738,6 @@
     "profileUpdatedAt": "2026-12-16T09:31:58.959Z",
     "profileSource": "AlphaVantage",
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 143.99001,
-        "h": 143.99001,
-        "l": 139.13,
-        "c": 141.95,
-        "v": 706500
-      },
       {
         "t": 1794960000,
         "o": 143.3,
@@ -42897,6 +42889,14 @@
         "l": 135.41,
         "c": 135.41,
         "v": 559900
+      },
+      {
+        "t": 1797379200,
+        "o": 138.47,
+        "h": 140,
+        "l": 136.13,
+        "c": 139.31,
+        "v": 606100
       }
     ],
     "top10Holdings": [
@@ -43002,11 +43002,11 @@
     "symbol": "GDXJ",
     "name": "VanEck Junior Gold Miners ETF",
     "type": "ETF",
-    "price": 92.85,
-    "change": 1.5,
-    "changePercent": 1.642,
-    "open": 92.87,
-    "dayHigh": 93.62,
+    "price": 93.84,
+    "change": 2.49,
+    "changePercent": 2.7258,
+    "open": 92.9,
+    "dayHigh": 94.56,
     "dayLow": 92.02,
     "previousClose": 91.35,
     "high52w": 157.49,
@@ -43022,7 +43022,7 @@
     "divGrowth5Y": 25.37,
     "divGrowth10Y": 34.28,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 158,
     "beta": null,
     "yieldTTM": null,
@@ -43041,14 +43041,6 @@
     "profileUpdatedAt": "2026-12-16T09:31:58.959Z",
     "profileSource": "AlphaVantage",
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 95.59,
-        "h": 98.2,
-        "l": 94.86,
-        "c": 95.84,
-        "v": 4260300
-      },
       {
         "t": 1794960000,
         "o": 92.37,
@@ -43200,6 +43192,14 @@
         "l": 92.050003,
         "c": 92.37,
         "v": 3739400
+      },
+      {
+        "t": 1797379200,
+        "o": 90.27,
+        "h": 91.91,
+        "l": 88.86,
+        "c": 91.35,
+        "v": 4433000
       }
     ],
     "top10Holdings": [
@@ -43305,15 +43305,15 @@
     "symbol": "HYG",
     "name": "iShares iBoxx $ High Yield Corp",
     "type": "ETF",
-    "price": 76.16,
-    "change": 0.08,
-    "changePercent": 0.1052,
-    "open": 76.145,
-    "dayHigh": 76.19,
+    "price": 76.26,
+    "change": 0.18,
+    "changePercent": 0.2366,
+    "open": 76.17,
+    "dayHigh": 76.27,
     "dayLow": 76.1,
     "previousClose": 76.08,
     "high52w": 81.24,
-    "low52w": 75.95,
+    "low52w": 75.88,
     "volume": 6310194,
     "avgVolume": 39716330,
     "totalAssets": 17400000000,
@@ -43325,7 +43325,7 @@
     "divGrowth5Y": 3.34,
     "divGrowth10Y": -0.16,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1000,
     "beta": 0.35,
     "yieldTTM": 5.8,
@@ -43365,14 +43365,6 @@
     "return5Y": 20.19,
     "return10Y": 62.43,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 76.72,
-        "h": 76.78,
-        "l": 76.62,
-        "c": 76.63,
-        "v": 39300400
-      },
       {
         "t": 1794960000,
         "o": 76.66,
@@ -43524,6 +43516,14 @@
         "l": 76,
         "c": 76.07,
         "v": 37622100
+      },
+      {
+        "t": 1797379200,
+        "o": 76.07,
+        "h": 76.099998,
+        "l": 75.88,
+        "c": 76.080002,
+        "v": 42331300
       }
     ],
     "top10Holdings": [],
@@ -43533,12 +43533,12 @@
     "symbol": "EMB",
     "name": "iShares J.P. Morgan USD Emergin",
     "type": "ETF",
-    "price": 89.96,
-    "change": -0.1,
-    "changePercent": -0.111,
-    "open": 90.015,
-    "dayHigh": 90.05000000000001,
-    "dayLow": 89.885,
+    "price": 89.99,
+    "change": -0.07,
+    "changePercent": -0.0777,
+    "open": 90.01,
+    "dayHigh": 90.065,
+    "dayLow": 89.87,
     "previousClose": 90.06,
     "high52w": 97.8,
     "low52w": 89.615,
@@ -43553,7 +43553,7 @@
     "divGrowth5Y": 2.48,
     "divGrowth10Y": -0.89,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 600,
     "beta": 0.38,
     "yieldTTM": 5.6,
@@ -43595,14 +43595,6 @@
     "return5Y": 9.16,
     "return10Y": 36.93,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 90.64,
-        "h": 90.76,
-        "l": 90.48,
-        "c": 90.72,
-        "v": 7572300
-      },
       {
         "t": 1794960000,
         "o": 90.79,
@@ -43754,6 +43746,14 @@
         "l": 89.95,
         "c": 90.029999,
         "v": 4165800
+      },
+      {
+        "t": 1797379200,
+        "o": 90.059998,
+        "h": 90.080002,
+        "l": 89.86,
+        "c": 90.059998,
+        "v": 6057600
       }
     ]
   },
@@ -43761,11 +43761,11 @@
     "symbol": "MGC",
     "name": "Vanguard Mega Cap ETF",
     "type": "ETF",
-    "price": 260.01,
-    "change": 5.95,
-    "changePercent": 2.342,
-    "open": 258.04,
-    "dayHigh": 260.41,
+    "price": 262.86,
+    "change": 8.8,
+    "changePercent": 3.4637,
+    "open": 257.4,
+    "dayHigh": 262.94,
     "dayLow": 257.4,
     "previousClose": 254.06,
     "high52w": 289.095,
@@ -43781,7 +43781,7 @@
     "divGrowth5Y": 4.86,
     "divGrowth10Y": 4.72,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 173,
     "beta": 1,
     "yieldTTM": 0.95,
@@ -43821,14 +43821,6 @@
     "return5Y": 97.31,
     "return10Y": 356.04,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 269.79001,
-        "h": 270.39001,
-        "l": 265.89001,
-        "c": 267.92001,
-        "v": 147500
-      },
       {
         "t": 1794960000,
         "o": 268.64999,
@@ -43980,6 +43972,14 @@
         "l": 251.13,
         "c": 251.17,
         "v": 131500
+      },
+      {
+        "t": 1797379200,
+        "o": 252.67,
+        "h": 254.78999,
+        "l": 250.85001,
+        "c": 254.059998,
+        "v": 122200
       }
     ],
     "top10Holdings": [
@@ -44085,11 +44085,11 @@
     "symbol": "SGOL",
     "name": "abrdn Physical Gold Shares ETF",
     "type": "ETF",
-    "price": 34.92,
-    "change": 0.12,
-    "changePercent": 0.3448,
-    "open": 34.94,
-    "dayHigh": 34.97,
+    "price": 35.25,
+    "change": 0.45,
+    "changePercent": 1.2931,
+    "open": 34.88,
+    "dayHigh": 35.38,
     "dayLow": 34.825,
     "previousClose": 34.8,
     "high52w": 52.84,
@@ -44105,7 +44105,7 @@
     "divGrowth5Y": null,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 1,
     "beta": 0.04,
     "yieldTTM": 0,
@@ -44147,14 +44147,6 @@
     "return5Y": 141.77,
     "return10Y": 247.66,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 36.73,
-        "h": 37.0099983,
-        "l": 36.56,
-        "c": 36.6,
-        "v": 7397000
-      },
       {
         "t": 1794960000,
         "o": 35.96,
@@ -44306,6 +44298,14 @@
         "l": 35,
         "c": 35.23,
         "v": 1449100
+      },
+      {
+        "t": 1797379200,
+        "o": 34.66,
+        "h": 34.82,
+        "l": 34.38,
+        "c": 34.8,
+        "v": 1798900
       }
     ]
   },
@@ -44313,12 +44313,12 @@
     "symbol": "VPL",
     "name": "Vanguard FTSE Pacific ETF",
     "type": "ETF",
-    "price": 101.65,
-    "change": 1.85,
-    "changePercent": 1.8537,
-    "open": 100.945,
-    "dayHigh": 101.72,
-    "dayLow": 100.945,
+    "price": 102.76,
+    "change": 2.96,
+    "changePercent": 2.9659,
+    "open": 100.95,
+    "dayHigh": 102.8,
+    "dayLow": 100.95,
     "previousClose": 99.8,
     "high52w": 121.23,
     "low52w": 89,
@@ -44333,7 +44333,7 @@
     "divGrowth5Y": 20.32,
     "divGrowth10Y": 10.17,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 2400,
     "beta": 0.68,
     "yieldTTM": 2.1,
@@ -44416,14 +44416,6 @@
     "return5Y": 59.58,
     "return10Y": 166.14,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 103.14,
-        "h": 103.27,
-        "l": 101.65,
-        "c": 102.61,
-        "v": 363100
-      },
       {
         "t": 1794960000,
         "o": 102.61,
@@ -44575,6 +44567,14 @@
         "l": 98.89,
         "c": 98.91,
         "v": 266100
+      },
+      {
+        "t": 1797379200,
+        "o": 99.07,
+        "h": 100.010002,
+        "l": 98.35,
+        "c": 99.8,
+        "v": 612500
       }
     ]
   },
@@ -44582,11 +44582,11 @@
     "symbol": "VSS",
     "name": "Vanguard FTSE All-Wld ex-US SmC",
     "type": "ETF",
-    "price": 142.1,
-    "change": 1.93,
-    "changePercent": 1.3769,
-    "open": 141.34,
-    "dayHigh": 142.1701,
+    "price": 143.15,
+    "change": 2.98,
+    "changePercent": 2.126,
+    "open": 141.31,
+    "dayHigh": 143.23,
     "dayLow": 141.1874,
     "previousClose": 140.17,
     "high52w": 162.91,
@@ -44602,7 +44602,7 @@
     "divGrowth5Y": 16.04,
     "divGrowth10Y": 7.01,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 28,
     "beta": 0.88,
     "yieldTTM": 2.8,
@@ -44642,14 +44642,6 @@
     "return5Y": 38.05,
     "return10Y": 122.89,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 144.020004,
-        "h": 144.39999,
-        "l": 142.96001,
-        "c": 143.56,
-        "v": 369100
-      },
       {
         "t": 1794960000,
         "o": 142.84,
@@ -44801,6 +44793,14 @@
         "l": 139.69,
         "c": 139.69,
         "v": 333700
+      },
+      {
+        "t": 1797379200,
+        "o": 139.60001,
+        "h": 140.42,
+        "l": 138.72,
+        "c": 140.17,
+        "v": 326900
       }
     ],
     "top10Holdings": [
@@ -44902,11 +44902,11 @@
     "symbol": "IGV",
     "name": "iShares Expanded Tech-Software ",
     "type": "ETF",
-    "price": 99.95,
-    "change": 2.05,
-    "changePercent": 2.094,
-    "open": 99.68,
-    "dayHigh": 100.235,
+    "price": 101.2,
+    "change": 3.3,
+    "changePercent": 3.3708,
+    "open": 99.67,
+    "dayHigh": 101.35,
     "dayLow": 99.13,
     "previousClose": 97.9,
     "high52w": 113.66,
@@ -44922,7 +44922,7 @@
     "divGrowth5Y": -20.3,
     "divGrowth10Y": -17.46,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 109,
     "beta": 1.3,
     "yieldTTM": 0.2,
@@ -45060,14 +45060,6 @@
     "return5Y": 36.45,
     "return10Y": 362.46,
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 98.6,
-        "h": 98.83,
-        "l": 94.52,
-        "c": 95.74,
-        "v": 15421400
-      },
       {
         "t": 1794960000,
         "o": 96.15,
@@ -45219,6 +45211,14 @@
         "l": 95.63,
         "c": 96.6,
         "v": 10153800
+      },
+      {
+        "t": 1797379200,
+        "o": 97.48,
+        "h": 98.3,
+        "l": 95.69,
+        "c": 97.9,
+        "v": 5734200
       }
     ]
   },
@@ -45226,11 +45226,11 @@
     "symbol": "ONEQ",
     "name": "Fidelity Nasdaq Composite Index ETF",
     "type": "ETF",
-    "price": 95.26,
-    "change": 2.79,
-    "changePercent": 3.0172,
-    "open": 94.245,
-    "dayHigh": 95.48,
+    "price": 96.44,
+    "change": 3.97,
+    "changePercent": 4.2933,
+    "open": 94.12,
+    "dayHigh": 96.44,
     "dayLow": 94.12,
     "previousClose": 92.47,
     "high52w": 109.24,
@@ -45246,7 +45246,7 @@
     "divGrowth5Y": 9.22,
     "divGrowth10Y": 9.39,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 997,
     "beta": null,
     "yieldTTM": null,
@@ -45265,14 +45265,6 @@
     "profileUpdatedAt": "2026-12-16T09:31:58.959Z",
     "profileSource": "AlphaVantage",
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 96.64,
-        "h": 96.79,
-        "l": 94.64,
-        "c": 95.93,
-        "v": 523700
-      },
       {
         "t": 1794960000,
         "o": 96.51,
@@ -45424,6 +45416,14 @@
         "l": 91.27,
         "c": 91.27,
         "v": 1801900
+      },
+      {
+        "t": 1797379200,
+        "o": 92.080002,
+        "h": 92.95,
+        "l": 90.97,
+        "c": 92.47,
+        "v": 446700
       }
     ],
     "top10Holdings": [
@@ -45529,11 +45529,11 @@
     "symbol": "VONE",
     "name": "Vanguard Russell 1000 ETF",
     "type": "ETF",
-    "price": 322.88,
-    "change": 6.79,
-    "changePercent": 2.1481,
-    "open": 320.18,
-    "dayHigh": 323.375,
+    "price": 326.1,
+    "change": 10.01,
+    "changePercent": 3.1668,
+    "open": 320.11,
+    "dayHigh": 326.1,
     "dayLow": 319.97,
     "previousClose": 316.09,
     "high52w": 353.24,
@@ -45549,7 +45549,7 @@
     "divGrowth5Y": 6.65,
     "divGrowth10Y": 6.25,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-17T15:16:57.093Z",
+    "updatedAt": "2026-12-18T00:43:56.593Z",
     "numHoldings": 993,
     "beta": null,
     "yieldTTM": null,
@@ -45568,14 +45568,6 @@
     "profileUpdatedAt": "2026-12-16T09:31:58.959Z",
     "profileSource": "AlphaVantage",
     "dailyCandles": [
-      {
-        "t": 1794873600,
-        "o": 334.97,
-        "h": 334.97,
-        "l": 329.35001,
-        "c": 331.38,
-        "v": 140000
-      },
       {
         "t": 1794960000,
         "o": 332.23001,
@@ -45727,6 +45719,14 @@
         "l": 312.81,
         "c": 312.94,
         "v": 346000
+      },
+      {
+        "t": 1797379200,
+        "o": 314.13,
+        "h": 317.019989,
+        "l": 312.38,
+        "c": 316.089996,
+        "v": 342200
       }
     ],
     "top10Holdings": [
