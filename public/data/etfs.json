@@ -23,7 +23,7 @@
     "divGrowth5Y": null,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1,
     "beta": null,
     "yieldTTM": 0,
@@ -57,7 +57,7 @@
     "marketCap": 0,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "return3Y": null,
     "return5Y": null,
@@ -251,7 +251,7 @@
     "divGrowth5Y": 0,
     "divGrowth10Y": 0,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 86,
     "beta": 0,
     "yieldTTM": 0,
@@ -559,8 +559,8 @@
     "divGrowth5Y": 0,
     "divGrowth10Y": 0,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
-    "numHoldings": 471,
+    "updatedAt": "2026-12-26T15:16:47.610Z",
+    "numHoldings": 469,
     "beta": 0,
     "yieldTTM": 0,
     "inceptionDate": "2022-08-29",
@@ -577,53 +577,53 @@
     "marketCap": 0,
     "inPortfolio": true,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [
       {
         "symbol": "AAPL",
         "name": "APPLE INC",
-        "weight": 0.0834
+        "weight": 0.0808
       },
       {
         "symbol": "MSFT",
         "name": "MICROSOFT CORP",
-        "weight": 0.055
+        "weight": 0.0528
       },
       {
         "symbol": "NVDA",
         "name": "NVIDIA CORP",
-        "weight": 0.0523
+        "weight": 0.0489
       },
       {
         "symbol": "AMZN",
         "name": "AMAZON.COM INC",
-        "weight": 0.0411
+        "weight": 0.0417
       },
       {
         "symbol": "AVGO",
         "name": "BROADCOM INC",
-        "weight": 0.0244
-      },
-      {
-        "symbol": "GOOGL",
-        "name": "ALPHABET INC CLASS A",
-        "weight": 0.0234
+        "weight": 0.0281
       },
       {
         "symbol": "META",
         "name": "META PLATFORMS INC CLASS A",
-        "weight": 0.0233
+        "weight": 0.0245
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "ALPHABET INC CLASS A",
+        "weight": 0.0226
       },
       {
         "symbol": "FXFXX",
         "name": "FIRST AMERICAN TREASURY OBLIGS X",
-        "weight": 0.0209
+        "weight": 0.0217
       },
       {
         "symbol": "GOOG",
         "name": "ALPHABET INC CLASS C",
-        "weight": 0.0201
+        "weight": 0.0194
       },
       {
         "symbol": "LLY",
@@ -634,19 +634,19 @@
     "sectorBreakdown": [
       {
         "sector": "INFORMATION TECHNOLOGY",
-        "weight": 0.345
+        "weight": 0.341
       },
       {
         "sector": "HEALTHCARE",
-        "weight": 0.104
+        "weight": 0.105
       },
       {
         "sector": "FINANCIALS",
-        "weight": 0.102
+        "weight": 0.1
       },
       {
         "sector": "CONSUMER DISCRETIONARY",
-        "weight": 0.097
+        "weight": 0.099
       },
       {
         "sector": "COMMUNICATION SERVICES",
@@ -662,7 +662,7 @@
       },
       {
         "sector": "ENERGY",
-        "weight": 0.036
+        "weight": 0.034
       },
       {
         "sector": "UTILITIES",
@@ -670,7 +670,7 @@
       },
       {
         "sector": "MATERIALS",
-        "weight": 0.017
+        "weight": 0.016
       },
       {
         "sector": "REAL ESTATE",
@@ -867,7 +867,7 @@
     "divGrowth5Y": 0,
     "divGrowth10Y": 0,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 107,
     "beta": 0,
     "yieldTTM": 0,
@@ -885,7 +885,7 @@
     "marketCap": 0,
     "inPortfolio": true,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [
       {
@@ -1175,8 +1175,8 @@
     "divGrowth5Y": 0,
     "divGrowth10Y": 0,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
-    "numHoldings": 791,
+    "updatedAt": "2026-12-26T15:16:47.610Z",
+    "numHoldings": 792,
     "beta": 0,
     "yieldTTM": 0,
     "inceptionDate": "2019-09-24",
@@ -1188,13 +1188,18 @@
     "marketCap": 0,
     "inPortfolio": true,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [
       {
         "symbol": "GATX",
         "name": "GATX CORP",
-        "weight": 0.0106
+        "weight": 0.0108
+      },
+      {
+        "symbol": "MATX",
+        "name": "MATSON INC",
+        "weight": 0.0099
       },
       {
         "symbol": "LYFT",
@@ -1202,58 +1207,53 @@
         "weight": 0.0093
       },
       {
-        "symbol": "MATX",
-        "name": "MATSON INC",
-        "weight": 0.0089
-      },
-      {
         "symbol": "ANF",
         "name": "ABERCROMBIE & FITCH CO CLASS A",
-        "weight": 0.0087
-      },
-      {
-        "symbol": "M",
-        "name": "MACY'S INC",
-        "weight": 0.008
-      },
-      {
-        "symbol": "CROX",
-        "name": "CROCS INC",
-        "weight": 0.0074
-      },
-      {
-        "symbol": "RUSHA",
-        "name": "RUSH ENTERPRISES INC CLASS A",
-        "weight": 0.0073
+        "weight": 0.0092
       },
       {
         "symbol": "TPC",
         "name": "TUTOR PERINI CORP",
-        "weight": 0.0073
+        "weight": 0.0085
       },
       {
-        "symbol": "CBT",
-        "name": "CABOT CORP",
+        "symbol": "QLYS",
+        "name": "QUALYS INC",
+        "weight": 0.0082
+      },
+      {
+        "symbol": "RUSHA",
+        "name": "RUSH ENTERPRISES INC CLASS A",
+        "weight": 0.0076
+      },
+      {
+        "symbol": "UNFI",
+        "name": "UNITED NATURAL FOODS INC",
+        "weight": 0.0074
+      },
+      {
+        "symbol": "INGR",
+        "name": "INGREDION INC",
+        "weight": 0.0072
+      },
+      {
+        "symbol": "CROX",
+        "name": "CROCS INC",
         "weight": 0.0071
-      },
-      {
-        "symbol": "LEA",
-        "name": "LEAR CORP",
-        "weight": 0.0066
       }
     ],
     "sectorBreakdown": [
       {
         "sector": "FINANCIALS",
-        "weight": 0.268
+        "weight": 0.259
       },
       {
         "sector": "CONSUMER DISCRETIONARY",
-        "weight": 0.195
+        "weight": 0.188
       },
       {
         "sector": "INDUSTRIALS",
-        "weight": 0.144
+        "weight": 0.147
       },
       {
         "sector": "ENERGY",
@@ -1261,23 +1261,23 @@
       },
       {
         "sector": "CONSUMER STAPLES",
-        "weight": 0.056
+        "weight": 0.059
       },
       {
         "sector": "MATERIALS",
-        "weight": 0.054
+        "weight": 0.057
       },
       {
         "sector": "INFORMATION TECHNOLOGY",
-        "weight": 0.042
+        "weight": 0.043
       },
       {
         "sector": "HEALTHCARE",
-        "weight": 0.039
+        "weight": 0.043
       },
       {
         "sector": "COMMUNICATION SERVICES",
-        "weight": 0.023
+        "weight": 0.027
       },
       {
         "sector": "UTILITIES",
@@ -1478,7 +1478,7 @@
     "divGrowth5Y": 71.15,
     "divGrowth10Y": 118.15,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 38,
     "beta": null,
     "yieldTTM": null,
@@ -1781,7 +1781,7 @@
     "divGrowth5Y": 5.76,
     "divGrowth10Y": 6.07,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 475,
     "beta": 1,
     "yieldTTM": 1.26,
@@ -2105,7 +2105,7 @@
     "divGrowth5Y": 7.22,
     "divGrowth10Y": 5.41,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 468,
     "beta": 1,
     "yieldTTM": 1.27,
@@ -2429,7 +2429,7 @@
     "divGrowth5Y": 5.82,
     "divGrowth10Y": 5.49,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 505,
     "beta": 1,
     "yieldTTM": 1.28,
@@ -2753,7 +2753,7 @@
     "divGrowth5Y": 5.92,
     "divGrowth10Y": 6.34,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2531,
     "beta": 1,
     "yieldTTM": 1.3,
@@ -3077,7 +3077,7 @@
     "divGrowth5Y": 501.61,
     "divGrowth10Y": 81.33,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 107,
     "beta": null,
     "yieldTTM": null,
@@ -3380,7 +3380,7 @@
     "divGrowth5Y": 9.72,
     "divGrowth10Y": 9.12,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 104,
     "beta": 1.15,
     "yieldTTM": 0.5,
@@ -3704,7 +3704,7 @@
     "divGrowth5Y": 8.02,
     "divGrowth10Y": 6.83,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 26,
     "beta": 1.35,
     "yieldTTM": 0.55,
@@ -4028,7 +4028,7 @@
     "divGrowth5Y": 2.54,
     "divGrowth10Y": 5.49,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 320,
     "beta": 1.22,
     "yieldTTM": 0.45,
@@ -4352,7 +4352,7 @@
     "divGrowth5Y": 6.84,
     "divGrowth10Y": 6.52,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 79,
     "beta": 1.2,
     "yieldTTM": 0.85,
@@ -4676,7 +4676,7 @@
     "divGrowth5Y": 3.59,
     "divGrowth10Y": 3.75,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 140,
     "beta": 1.13,
     "yieldTTM": 0.52,
@@ -5000,7 +5000,7 @@
     "divGrowth5Y": 12,
     "divGrowth10Y": 6.01,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2839,
     "beta": 0.86,
     "yieldTTM": 3.05,
@@ -5324,7 +5324,7 @@
     "divGrowth5Y": 7.99,
     "divGrowth10Y": 3.38,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 10600,
     "beta": 0.06,
     "yieldTTM": 2.9,
@@ -5552,7 +5552,7 @@
     "divGrowth5Y": 11.35,
     "divGrowth10Y": 6.14,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 37,
     "beta": 0.85,
     "yieldTTM": 2.8,
@@ -5872,7 +5872,7 @@
     "divGrowth5Y": 9.81,
     "divGrowth10Y": 15.63,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 33,
     "beta": 1.33,
     "yieldTTM": 0.6,
@@ -6196,7 +6196,7 @@
     "divGrowth5Y": 3.88,
     "divGrowth10Y": 7.99,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 252,
     "beta": null,
     "yieldTTM": null,
@@ -6499,7 +6499,7 @@
     "divGrowth5Y": 11.34,
     "divGrowth10Y": 3.63,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 9800,
     "beta": 0.06,
     "yieldTTM": 2.85,
@@ -6727,7 +6727,7 @@
     "divGrowth5Y": 9.91,
     "divGrowth10Y": 6.64,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 314,
     "beta": 0.93,
     "yieldTTM": 1.75,
@@ -7047,7 +7047,7 @@
     "divGrowth5Y": 12.03,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 104,
     "beta": 1.1,
     "yieldTTM": 0.75,
@@ -7371,7 +7371,7 @@
     "divGrowth5Y": 19.35,
     "divGrowth10Y": 8.31,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2324,
     "beta": 0.87,
     "yieldTTM": 3.1,
@@ -7695,7 +7695,7 @@
     "divGrowth5Y": 8.75,
     "divGrowth10Y": 6.3,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1,
     "beta": null,
     "yieldTTM": null,
@@ -7908,7 +7908,7 @@
     "divGrowth5Y": 5.88,
     "divGrowth10Y": 6.29,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 306,
     "beta": 0.87,
     "yieldTTM": 1.8,
@@ -8232,7 +8232,7 @@
     "divGrowth5Y": 5.29,
     "divGrowth10Y": 6.11,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1900,
     "beta": null,
     "yieldTTM": null,
@@ -8535,7 +8535,7 @@
     "divGrowth5Y": 9.57,
     "divGrowth10Y": 4.58,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 191,
     "beta": 1.12,
     "yieldTTM": 0.55,
@@ -8859,7 +8859,7 @@
     "divGrowth5Y": 9.77,
     "divGrowth10Y": 6.39,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2350,
     "beta": 0.9,
     "yieldTTM": 2.2,
@@ -9179,7 +9179,7 @@
     "divGrowth5Y": 2.12,
     "divGrowth10Y": 1.87,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 384,
     "beta": 1.14,
     "yieldTTM": 0.55,
@@ -9503,7 +9503,7 @@
     "divGrowth5Y": 3.49,
     "divGrowth10Y": 3.46,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 217,
     "beta": 1.1,
     "yieldTTM": 0.47,
@@ -9823,7 +9823,7 @@
     "divGrowth5Y": 9.42,
     "divGrowth10Y": 3.46,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 12,
     "beta": 0.88,
     "yieldTTM": 2.5,
@@ -10143,7 +10143,7 @@
     "divGrowth5Y": 2.22,
     "divGrowth10Y": 1.5,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 56,
     "beta": 1.15,
     "yieldTTM": 0.48,
@@ -10467,7 +10467,7 @@
     "divGrowth5Y": -6.89,
     "divGrowth10Y": -1.9,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 152,
     "beta": 1.22,
     "yieldTTM": 0.45,
@@ -10791,7 +10791,7 @@
     "divGrowth5Y": 4.49,
     "divGrowth10Y": 5.82,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 745,
     "beta": 1,
     "yieldTTM": 1.1,
@@ -11115,7 +11115,7 @@
     "divGrowth5Y": 4.13,
     "divGrowth10Y": 4,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 377,
     "beta": 1.14,
     "yieldTTM": 0.52,
@@ -11439,7 +11439,7 @@
     "divGrowth5Y": 12.6,
     "divGrowth10Y": 5.63,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2524,
     "beta": 0.85,
     "yieldTTM": 2.7,
@@ -11763,7 +11763,7 @@
     "divGrowth5Y": 2.43,
     "divGrowth10Y": 5.1,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 365,
     "beta": null,
     "yieldTTM": null,
@@ -12066,7 +12066,7 @@
     "divGrowth5Y": 17.04,
     "divGrowth10Y": 10.2,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1400,
     "beta": null,
     "yieldTTM": null,
@@ -12369,7 +12369,7 @@
     "divGrowth5Y": 4.45,
     "divGrowth10Y": 5.85,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2100,
     "beta": 1,
     "yieldTTM": 1.2,
@@ -12689,7 +12689,7 @@
     "divGrowth5Y": 17.16,
     "divGrowth10Y": 7.03,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 42,
     "beta": 0.85,
     "yieldTTM": 2.6,
@@ -13009,7 +13009,7 @@
     "divGrowth5Y": 6.01,
     "divGrowth10Y": 6.21,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 389,
     "beta": 1,
     "yieldTTM": 1.1,
@@ -13333,7 +13333,7 @@
     "divGrowth5Y": 13.75,
     "divGrowth10Y": 2.65,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 11106,
     "beta": null,
     "yieldTTM": null,
@@ -13540,7 +13540,7 @@
     "divGrowth5Y": 8.57,
     "divGrowth10Y": 3.16,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 11388,
     "beta": null,
     "yieldTTM": null,
@@ -13747,7 +13747,7 @@
     "divGrowth5Y": 8.14,
     "divGrowth10Y": 6.91,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 341,
     "beta": 0.8,
     "yieldTTM": 1.7,
@@ -14071,7 +14071,7 @@
     "divGrowth5Y": -0.22,
     "divGrowth10Y": 0.87,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 220,
     "beta": 1.1,
     "yieldTTM": 0.55,
@@ -14391,7 +14391,7 @@
     "divGrowth5Y": 2.77,
     "divGrowth10Y": 3.55,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 220,
     "beta": 1.1,
     "yieldTTM": 0.5,
@@ -14711,7 +14711,7 @@
     "divGrowth5Y": 3.15,
     "divGrowth10Y": 4.96,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 599,
     "beta": 0.8,
     "yieldTTM": 3,
@@ -15035,7 +15035,7 @@
     "divGrowth5Y": 18.4,
     "divGrowth10Y": 7.44,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2250,
     "beta": null,
     "yieldTTM": null,
@@ -15338,7 +15338,7 @@
     "divGrowth5Y": 10.88,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1582,
     "beta": null,
     "yieldTTM": null,
@@ -15641,7 +15641,7 @@
     "divGrowth5Y": 27.71,
     "divGrowth10Y": 9.96,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 6800,
     "beta": 0.05,
     "yieldTTM": 2.4,
@@ -15869,7 +15869,7 @@
     "divGrowth5Y": 10.32,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 10189,
     "beta": null,
     "yieldTTM": null,
@@ -16076,7 +16076,7 @@
     "divGrowth5Y": 8.68,
     "divGrowth10Y": 10.43,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 102,
     "beta": 0.78,
     "yieldTTM": 3.9,
@@ -16400,7 +16400,7 @@
     "divGrowth5Y": 7.01,
     "divGrowth10Y": 6.34,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1472,
     "beta": null,
     "yieldTTM": null,
@@ -16697,13 +16697,13 @@
     "totalAssets": 219500000000,
     "expenseRatio": 0.03,
     "trackingIndex": "CRSP US Mid Cap Index",
-    "divYield": 1.4500000000000002,
+    "divYield": 1.47,
     "distributionRate": 2.996,
     "divGrowth3Y": 9.74,
     "divGrowth5Y": 8.41,
     "divGrowth10Y": 7.92,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 235,
     "beta": 1.05,
     "yieldTTM": 1.3,
@@ -16737,7 +16737,7 @@
     "marketCap": 0,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [
       {
@@ -17027,8 +17027,8 @@
     "divGrowth5Y": 9.6,
     "divGrowth10Y": 7.18,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
-    "numHoldings": 404,
+    "updatedAt": "2026-12-26T15:16:47.610Z",
+    "numHoldings": 363,
     "beta": 1.07,
     "yieldTTM": 1.5,
     "inceptionDate": "2000-05-22",
@@ -17061,88 +17061,88 @@
     "marketCap": 0,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [
       {
         "symbol": "ATI",
         "name": "ATI INC",
-        "weight": 0.0084
+        "weight": 0.0086
       },
       {
-        "symbol": "ROIV",
-        "name": "ROIVANT SCIENCES LTD ORDINARY SHARES",
-        "weight": 0.0073
-      },
-      {
-        "symbol": "FTI",
-        "name": "TECHNIPFMC PLC",
-        "weight": 0.0073
-      },
-      {
-        "symbol": "USFD",
-        "name": "US FOODS HOLDING CORP",
-        "weight": 0.0072
-      },
-      {
-        "symbol": "XPO",
-        "name": "XPO INC",
-        "weight": 0.007
+        "symbol": "LSCC",
+        "name": "LATTICE SEMICONDUCTOR CORP",
+        "weight": 0.0075
       },
       {
         "symbol": "UTHR",
         "name": "UNITED THERAPEUTICS CORP",
-        "weight": 0.007
+        "weight": 0.0074
       },
       {
-        "symbol": "RGLD",
-        "name": "ROYAL GOLD INC",
-        "weight": 0.0068
+        "symbol": "USFD",
+        "name": "US FOODS HOLDING CORP",
+        "weight": 0.0073
       },
       {
         "symbol": "THC",
         "name": "TENET HEALTHCARE CORP",
-        "weight": 0.0066
+        "weight": 0.0072
+      },
+      {
+        "symbol": "FTI",
+        "name": "TECHNIPFMC PLC",
+        "weight": 0.0071
+      },
+      {
+        "symbol": "ROIV",
+        "name": "ROIVANT SCIENCES LTD ORDINARY SHARES",
+        "weight": 0.0071
       },
       {
         "symbol": "ENTG",
         "name": "ENTEGRIS INC",
+        "weight": 0.0071
+      },
+      {
+        "symbol": "RGLD",
+        "name": "ROYAL GOLD INC",
         "weight": 0.0066
       },
       {
-        "symbol": "WWD",
-        "name": "WOODWARD INC",
-        "weight": 0.0064
+        "symbol": "XPO",
+        "name": "XPO INC",
+        "weight": 0.0066
       }
     ],
     "sectorBreakdown": [
       {
         "sector": "INDUSTRIALS",
-        "weight": 0.238
+        "weight": 0.236
       },
       {
         "sector": "FINANCIALS",
-        "weight": 0.148
+        "weight": 0.144
       },
       {
         "sector": "INFORMATION TECHNOLOGY",
-        "weight": 0.119
+        "weight": 0.126
       },
       {
         "sector": "HEALTHCARE",
-        "weight": 0.104
+        "weight": 0.108
       },
       {
         "sector": "CONSUMER DISCRETIONARY",
-        "weight": 0.098
+        "weight": 0.096
       },
       {
         "sector": "MATERIALS",
-        "weight": 0.064
+        "weight": 0.062
       },
       {
         "sector": "ENERGY",
-        "weight": 0.052
+        "weight": 0.049
       },
       {
         "sector": "CONSUMER STAPLES",
@@ -17351,7 +17351,7 @@
     "divGrowth5Y": 1.22,
     "divGrowth10Y": 1.49,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 104,
     "beta": null,
     "yieldTTM": null,
@@ -17367,7 +17367,7 @@
     "return10Y": 503.96,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [
       {
@@ -17654,8 +17654,8 @@
     "divGrowth5Y": 5.56,
     "divGrowth10Y": 5.06,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
-    "numHoldings": 955,
+    "updatedAt": "2026-12-26T15:16:47.610Z",
+    "numHoldings": 959,
     "beta": 1,
     "yieldTTM": 0.94,
     "inceptionDate": "2000-05-15",
@@ -17688,96 +17688,96 @@
     "marketCap": 0,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [
       {
         "symbol": "AAPL",
         "name": "APPLE INC",
-        "weight": 0.0743
-      },
-      {
-        "symbol": "NVDA",
-        "name": "NVIDIA CORP",
-        "weight": 0.0534
+        "weight": 0.0723
       },
       {
         "symbol": "MSFT",
         "name": "MICROSOFT CORP",
-        "weight": 0.0517
+        "weight": 0.048
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA CORP",
+        "weight": 0.044
       },
       {
         "symbol": "AMZN",
         "name": "AMAZON.COM INC",
-        "weight": 0.0373
-      },
-      {
-        "symbol": "GOOGL",
-        "name": "ALPHABET INC CLASS A",
-        "weight": 0.0256
+        "weight": 0.0372
       },
       {
         "symbol": "AVGO",
         "name": "BROADCOM INC",
-        "weight": 0.0233
+        "weight": 0.0257
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "ALPHABET INC CLASS A",
+        "weight": 0.0237
       },
       {
         "symbol": "META",
         "name": "META PLATFORMS INC CLASS A",
-        "weight": 0.0208
+        "weight": 0.0228
       },
       {
         "symbol": "GOOG",
         "name": "ALPHABET INC CLASS C",
-        "weight": 0.0206
-      },
-      {
-        "symbol": "TSLA",
-        "name": "TESLA INC",
-        "weight": 0.0181
+        "weight": 0.0194
       },
       {
         "symbol": "LLY",
         "name": "ELI LILLY AND CO",
-        "weight": 0.0161
+        "weight": 0.0163
+      },
+      {
+        "symbol": "TSLA",
+        "name": "TESLA INC",
+        "weight": 0.0163
       }
     ],
     "sectorBreakdown": [
       {
         "sector": "INFORMATION TECHNOLOGY",
-        "weight": 0.334
-      },
-      {
-        "sector": "FINANCIALS",
-        "weight": 0.108
+        "weight": 0.329
       },
       {
         "sector": "HEALTHCARE",
-        "weight": 0.104
+        "weight": 0.107
+      },
+      {
+        "sector": "FINANCIALS",
+        "weight": 0.105
       },
       {
         "sector": "CONSUMER DISCRETIONARY",
-        "weight": 0.1
+        "weight": 0.098
+      },
+      {
+        "sector": "COMMUNICATION SERVICES",
+        "weight": 0.096
       },
       {
         "sector": "INDUSTRIALS",
         "weight": 0.093
       },
       {
-        "sector": "COMMUNICATION SERVICES",
-        "weight": 0.091
-      },
-      {
         "sector": "CONSUMER STAPLES",
-        "weight": 0.05
+        "weight": 0.051
       },
       {
         "sector": "ENERGY",
-        "weight": 0.037
+        "weight": 0.034
       },
       {
         "sector": "UTILITIES",
-        "weight": 0.021
+        "weight": 0.022
       },
       {
         "sector": "MATERIALS",
@@ -17972,13 +17972,13 @@
     "totalAssets": 175900000000,
     "expenseRatio": 0.03,
     "trackingIndex": "CRSP US Small Cap Index",
-    "divYield": 1.3299999999999998,
+    "divYield": 1.3599999999999999,
     "distributionRate": 2.557,
     "divGrowth3Y": 5.17,
     "divGrowth5Y": 8.57,
     "divGrowth10Y": 6.36,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1300,
     "beta": 1.18,
     "yieldTTM": 1.12,
@@ -18012,7 +18012,7 @@
     "marketCap": 0,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [
       {
@@ -18302,8 +18302,8 @@
     "divGrowth5Y": 8.63,
     "divGrowth10Y": 5.83,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
-    "numHoldings": 150,
+    "updatedAt": "2026-12-26T15:16:47.610Z",
+    "numHoldings": 154,
     "beta": 0.88,
     "yieldTTM": 2.2,
     "inceptionDate": "2013-04-16",
@@ -18336,88 +18336,88 @@
     "marketCap": 0,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [
       {
         "symbol": "MU",
         "name": "MICRON TECHNOLOGY INC",
-        "weight": 0.1584
-      },
-      {
-        "symbol": "CSCO",
-        "name": "CISCO SYSTEMS INC",
-        "weight": 0.0411
+        "weight": 0.2094
       },
       {
         "symbol": "GM",
         "name": "GENERAL MOTORS CO",
-        "weight": 0.0403
+        "weight": 0.0396
       },
       {
         "symbol": "VZ",
         "name": "VERIZON COMMUNICATIONS INC",
-        "weight": 0.0326
+        "weight": 0.0281
       },
       {
         "symbol": "T",
         "name": "AT&T INC",
-        "weight": 0.0273
-      },
-      {
-        "symbol": "DIS",
-        "name": "THE WALT DISNEY CO",
-        "weight": 0.0213
-      },
-      {
-        "symbol": "CMCSA",
-        "name": "COMCAST CORP CLASS A",
-        "weight": 0.0205
-      },
-      {
-        "symbol": "PFE",
-        "name": "PFIZER INC",
-        "weight": 0.0198
+        "weight": 0.0236
       },
       {
         "symbol": "F",
         "name": "FORD MOTOR CO",
-        "weight": 0.019
+        "weight": 0.0197
       },
       {
         "symbol": "BAC",
         "name": "BANK OF AMERICA CORP",
-        "weight": 0.0189
+        "weight": 0.0197
+      },
+      {
+        "symbol": "DIS",
+        "name": "THE WALT DISNEY CO",
+        "weight": 0.0196
+      },
+      {
+        "symbol": "CMCSA",
+        "name": "COMCAST CORP CLASS A",
+        "weight": 0.0194
+      },
+      {
+        "symbol": "PFE",
+        "name": "PFIZER INC",
+        "weight": 0.0187
+      },
+      {
+        "symbol": "QCOM",
+        "name": "QUALCOMM INC",
+        "weight": 0.0167
       }
     ],
     "sectorBreakdown": [
       {
         "sector": "INFORMATION TECHNOLOGY",
-        "weight": 0.335
+        "weight": 0.354
       },
       {
         "sector": "FINANCIALS",
-        "weight": 0.117
-      },
-      {
-        "sector": "COMMUNICATION SERVICES",
-        "weight": 0.111
-      },
-      {
-        "sector": "CONSUMER DISCRETIONARY",
-        "weight": 0.101
+        "weight": 0.112
       },
       {
         "sector": "HEALTHCARE",
-        "weight": 0.093
+        "weight": 0.103
+      },
+      {
+        "sector": "CONSUMER DISCRETIONARY",
+        "weight": 0.098
+      },
+      {
+        "sector": "COMMUNICATION SERVICES",
+        "weight": 0.097
       },
       {
         "sector": "INDUSTRIALS",
-        "weight": 0.09
+        "weight": 0.083
       },
       {
         "sector": "CONSUMER STAPLES",
-        "weight": 0.052
+        "weight": 0.05
       },
       {
         "sector": "ENERGY",
@@ -18425,7 +18425,7 @@
       },
       {
         "sector": "UTILITIES",
-        "weight": 0.021
+        "weight": 0.022
       },
       {
         "sector": "MATERIALS",
@@ -18626,7 +18626,7 @@
     "divGrowth5Y": 14.77,
     "divGrowth10Y": 9.45,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 128,
     "beta": null,
     "yieldTTM": null,
@@ -18642,7 +18642,7 @@
     "return10Y": 349.96,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [
       {
@@ -18929,7 +18929,7 @@
     "divGrowth5Y": 5.21,
     "divGrowth10Y": 5.01,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 104,
     "beta": null,
     "yieldTTM": null,
@@ -18945,96 +18945,96 @@
     "return10Y": 371.63,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [
       {
         "symbol": "AAPL",
         "name": "APPLE INC",
-        "weight": 0.1136
+        "weight": 0.1095
       },
       {
         "symbol": "MSFT",
         "name": "MICROSOFT CORP",
-        "weight": 0.0751
+        "weight": 0.072
       },
       {
         "symbol": "NVDA",
         "name": "NVIDIA CORP",
-        "weight": 0.071
+        "weight": 0.0685
       },
       {
         "symbol": "AMZN",
         "name": "AMAZON.COM INC",
-        "weight": 0.0558
-      },
-      {
-        "symbol": "GOOGL",
-        "name": "ALPHABET INC CLASS A",
-        "weight": 0.0366
+        "weight": 0.0564
       },
       {
         "symbol": "AVGO",
         "name": "BROADCOM INC",
-        "weight": 0.0332
+        "weight": 0.0394
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "ALPHABET INC CLASS A",
+        "weight": 0.0359
       },
       {
         "symbol": "META",
         "name": "META PLATFORMS INC CLASS A",
-        "weight": 0.0317
+        "weight": 0.0343
       },
       {
         "symbol": "GOOG",
         "name": "ALPHABET INC CLASS C",
-        "weight": 0.0292
+        "weight": 0.0286
       },
       {
         "symbol": "LLY",
         "name": "ELI LILLY AND CO",
-        "weight": 0.0249
+        "weight": 0.0245
       },
       {
         "symbol": "BRK-B",
         "name": "BERKSHIRE HATHAWAY INC CLASS B",
-        "weight": 0.0235
+        "weight": 0.0239
       }
     ],
     "sectorBreakdown": [
       {
         "sector": "INFORMATION TECHNOLOGY",
-        "weight": 0.414
+        "weight": 0.415
       },
       {
         "sector": "COMMUNICATION SERVICES",
-        "weight": 0.12
-      },
-      {
-        "sector": "HEALTHCARE",
-        "weight": 0.103
+        "weight": 0.121
       },
       {
         "sector": "CONSUMER DISCRETIONARY",
-        "weight": 0.099
+        "weight": 0.102
+      },
+      {
+        "sector": "HEALTHCARE",
+        "weight": 0.102
       },
       {
         "sector": "FINANCIALS",
-        "weight": 0.09
+        "weight": 0.088
       },
       {
         "sector": "CONSUMER STAPLES",
-        "weight": 0.056
+        "weight": 0.055
       },
       {
         "sector": "INDUSTRIALS",
-        "weight": 0.05
+        "weight": 0.049
       },
       {
         "sector": "ENERGY",
-        "weight": 0.028
+        "weight": 0.026
       },
       {
         "sector": "UTILITIES",
-        "weight": 0.009
+        "weight": 0.008
       },
       {
         "sector": "MATERIALS",
@@ -19232,7 +19232,7 @@
     "divGrowth5Y": 9.96,
     "divGrowth10Y": 5.84,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 86,
     "beta": 1.02,
     "yieldTTM": 1.1,
@@ -19556,7 +19556,7 @@
     "divGrowth5Y": 4.21,
     "divGrowth10Y": 5.16,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 395,
     "beta": 0.89,
     "yieldTTM": 1.72,
@@ -19590,7 +19590,7 @@
     "marketCap": 0,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [
       {
@@ -19880,7 +19880,7 @@
     "divGrowth5Y": 7.09,
     "divGrowth10Y": 8.72,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 355,
     "beta": 0.82,
     "yieldTTM": 2.5,
@@ -20204,7 +20204,7 @@
     "divGrowth5Y": 16,
     "divGrowth10Y": 13.37,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 4604,
     "beta": null,
     "yieldTTM": null,
@@ -20220,7 +20220,7 @@
     "return10Y": 30.75,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [],
     "sectorBreakdown": [],
@@ -20411,7 +20411,7 @@
     "divGrowth5Y": 9.75,
     "divGrowth10Y": 3.4,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1900,
     "beta": 0.15,
     "yieldTTM": 3.8,
@@ -20445,7 +20445,7 @@
     "marketCap": 0,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [],
     "sectorBreakdown": [],
@@ -20639,8 +20639,8 @@
     "divGrowth5Y": 13.77,
     "divGrowth10Y": 4.61,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
-    "numHoldings": 1169,
+    "updatedAt": "2026-12-26T15:16:47.610Z",
+    "numHoldings": 1181,
     "beta": 0.88,
     "yieldTTM": 3.5,
     "inceptionDate": "2005-03-04",
@@ -20673,33 +20673,33 @@
     "marketCap": 0,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [
       {
         "symbol": "n/a",
         "name": "ASML HOLDING NV",
-        "weight": 0.0391
+        "weight": 0.0335
       },
       {
         "symbol": "n/a",
         "name": "ROCHE HOLDING AG ORDINARY SHARES NEW",
-        "weight": 0.0221
-      },
-      {
-        "symbol": "n/a",
-        "name": "SHELL PLC",
-        "weight": 0.0203
-      },
-      {
-        "symbol": "n/a",
-        "name": "NOVARTIS AG REGISTERED SHARES",
-        "weight": 0.0194
+        "weight": 0.0224
       },
       {
         "symbol": "n/a",
         "name": "HSBC HOLDINGS PLC",
-        "weight": 0.0189
+        "weight": 0.0186
+      },
+      {
+        "symbol": "n/a",
+        "name": "NOVARTIS AG REGISTERED SHARES",
+        "weight": 0.0185
+      },
+      {
+        "symbol": "n/a",
+        "name": "SHELL PLC",
+        "weight": 0.0185
       },
       {
         "symbol": "AZN:XLON",
@@ -20709,22 +20709,22 @@
       {
         "symbol": "n/a",
         "name": "NESTLE SA",
-        "weight": 0.017
+        "weight": 0.0176
       },
       {
         "symbol": "n/a",
         "name": "SAP SE",
-        "weight": 0.0148
+        "weight": 0.0135
       },
       {
         "symbol": "n/a",
         "name": "SIEMENS AG",
-        "weight": 0.0138
+        "weight": 0.0133
       },
       {
-        "symbol": "TTE:XPAR",
-        "name": "TOTALENERGIES SE",
-        "weight": 0.0124
+        "symbol": "n/a",
+        "name": "ALLIANZ SE",
+        "weight": 0.0128
       }
     ],
     "sectorBreakdown": [
@@ -20734,22 +20734,18 @@
       },
       {
         "sector": "CONSUMER DISCRETIONARY",
-        "weight": 0.015
+        "weight": 0.016
+      },
+      {
+        "sector": "HEALTHCARE",
+        "weight": 0.005
       },
       {
         "sector": "REAL ESTATE",
         "weight": 0.005
       },
       {
-        "sector": "HEALTHCARE",
-        "weight": 0.004
-      },
-      {
         "sector": "ENERGY",
-        "weight": 0.001
-      },
-      {
-        "sector": "FINANCIALS",
         "weight": 0.001
       },
       {
@@ -20770,6 +20766,10 @@
       },
       {
         "sector": "UTILITIES",
+        "weight": 0
+      },
+      {
+        "sector": "FINANCIALS",
         "weight": 0
       }
     ],
@@ -20963,8 +20963,8 @@
     "divGrowth5Y": 5.14,
     "divGrowth10Y": 5.16,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
-    "numHoldings": 723,
+    "updatedAt": "2026-12-26T15:16:47.610Z",
+    "numHoldings": 695,
     "beta": 0.88,
     "yieldTTM": 2,
     "inceptionDate": "2000-07-24",
@@ -20997,23 +20997,23 @@
     "marketCap": 0,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [
       {
         "symbol": "AAPL",
         "name": "APPLE INC",
-        "weight": 0.0805
+        "weight": 0.0786
       },
       {
         "symbol": "AMZN",
         "name": "AMAZON.COM INC",
-        "weight": 0.0372
+        "weight": 0.0381
       },
       {
         "symbol": "XOM",
         "name": "EXXONMOBIL HOLDINGS CORP",
-        "weight": 0.021
+        "weight": 0.0199
       },
       {
         "symbol": "WMT",
@@ -21023,62 +21023,62 @@
       {
         "symbol": "COST",
         "name": "COSTCO WHOLESALE CORP",
-        "weight": 0.015
-      },
-      {
-        "symbol": "CVX",
-        "name": "CHEVRON CORP",
-        "weight": 0.0131
+        "weight": 0.0148
       },
       {
         "symbol": "PG",
         "name": "PROCTER & GAMBLE CO",
-        "weight": 0.0128
+        "weight": 0.0132
       },
       {
         "symbol": "TSLA",
         "name": "TESLA INC",
-        "weight": 0.0117
+        "weight": 0.0128
+      },
+      {
+        "symbol": "CVX",
+        "name": "CHEVRON CORP",
+        "weight": 0.0126
       },
       {
         "symbol": "MRK",
         "name": "MERCK & CO INC",
-        "weight": 0.011
+        "weight": 0.0109
       },
       {
         "symbol": "HD",
         "name": "THE HOME DEPOT INC",
-        "weight": 0.0109
+        "weight": 0.0108
       }
     ],
     "sectorBreakdown": [
       {
         "sector": "INFORMATION TECHNOLOGY",
-        "weight": 0.187
+        "weight": 0.188
       },
       {
         "sector": "FINANCIALS",
-        "weight": 0.152
+        "weight": 0.15
       },
       {
         "sector": "HEALTHCARE",
-        "weight": 0.129
+        "weight": 0.131
       },
       {
         "sector": "INDUSTRIALS",
-        "weight": 0.116
+        "weight": 0.115
       },
       {
         "sector": "CONSUMER DISCRETIONARY",
-        "weight": 0.103
+        "weight": 0.106
       },
       {
         "sector": "CONSUMER STAPLES",
-        "weight": 0.094
+        "weight": 0.095
       },
       {
         "sector": "ENERGY",
-        "weight": 0.075
+        "weight": 0.072
       },
       {
         "sector": "UTILITIES",
@@ -21086,11 +21086,11 @@
       },
       {
         "sector": "MATERIALS",
-        "weight": 0.035
+        "weight": 0.034
       },
       {
         "sector": "COMMUNICATION SERVICES",
-        "weight": 0.028
+        "weight": 0.029
       },
       {
         "sector": "REAL ESTATE",
@@ -21287,7 +21287,7 @@
     "divGrowth5Y": 16.65,
     "divGrowth10Y": 7.73,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2400,
     "beta": 0.07,
     "yieldTTM": 3.2,
@@ -21321,7 +21321,7 @@
     "marketCap": 0,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [],
     "sectorBreakdown": [],
@@ -21515,7 +21515,7 @@
     "divGrowth5Y": 10.93,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 7999,
     "beta": null,
     "yieldTTM": null,
@@ -21531,7 +21531,7 @@
     "return10Y": 24.31,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [],
     "sectorBreakdown": [],
@@ -21716,13 +21716,13 @@
     "totalAssets": 14200000000,
     "expenseRatio": 0.05,
     "trackingIndex": "",
-    "divYield": 1.7399999999999998,
+    "divYield": 1.7999999999999998,
     "distributionRate": 0,
     "divGrowth3Y": 5.22,
     "divGrowth5Y": 7.06,
     "divGrowth10Y": 6.7,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 123,
     "beta": null,
     "yieldTTM": null,
@@ -21738,7 +21738,7 @@
     "return10Y": 232.13,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [
       {
@@ -22025,8 +22025,8 @@
     "divGrowth5Y": 9.03,
     "divGrowth10Y": 6.94,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
-    "numHoldings": 605,
+    "updatedAt": "2026-12-26T15:16:47.610Z",
+    "numHoldings": 607,
     "beta": 1.1,
     "yieldTTM": 1.2,
     "inceptionDate": "2000-05-22",
@@ -22059,53 +22059,53 @@
     "marketCap": 0,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [
       {
         "symbol": "n/a",
         "name": "BLACKROCK CASH FUNDS TREASURY SL AGENCY",
-        "weight": 0.0121
+        "weight": 0.0154
       },
       {
-        "symbol": "TGTX",
-        "name": "TG THERAPEUTICS INC",
-        "weight": 0.0058
-      },
-      {
-        "symbol": "PTGX",
-        "name": "PROTAGONIST THERAPEUTICS INC",
-        "weight": 0.0057
-      },
-      {
-        "symbol": "VSAT",
-        "name": "VIASAT INC",
-        "weight": 0.0057
+        "symbol": "SKY",
+        "name": "CHAMPION HOMES INC",
+        "weight": 0.0064
       },
       {
         "symbol": "MTCH",
         "name": "MATCH GROUP INC ORDINARY SHARES NEW",
-        "weight": 0.0057
+        "weight": 0.006
+      },
+      {
+        "symbol": "PTGX",
+        "name": "PROTAGONIST THERAPEUTICS INC",
+        "weight": 0.0058
       },
       {
         "symbol": "RHP",
         "name": "RYMAN HOSPITALITY PROPERTIES INC",
+        "weight": 0.0057
+      },
+      {
+        "symbol": "ALKS",
+        "name": "ALKERMES PLC",
         "weight": 0.0056
+      },
+      {
+        "symbol": "TGTX",
+        "name": "TG THERAPEUTICS INC",
+        "weight": 0.0055
+      },
+      {
+        "symbol": "VSAT",
+        "name": "VIASAT INC",
+        "weight": 0.0055
       },
       {
         "symbol": "LTH",
         "name": "LIFE TIME GROUP HOLDINGS INC",
         "weight": 0.0051
-      },
-      {
-        "symbol": "ALKS",
-        "name": "ALKERMES PLC",
-        "weight": 0.0051
-      },
-      {
-        "symbol": "RAL",
-        "name": "RALLIANT CORP",
-        "weight": 0.0048
       },
       {
         "symbol": "EPAM",
@@ -22120,35 +22120,35 @@
       },
       {
         "sector": "FINANCIALS",
-        "weight": 0.172
+        "weight": 0.169
       },
       {
         "sector": "CONSUMER DISCRETIONARY",
-        "weight": 0.139
+        "weight": 0.138
       },
       {
         "sector": "INFORMATION TECHNOLOGY",
-        "weight": 0.122
+        "weight": 0.121
       },
       {
         "sector": "HEALTHCARE",
-        "weight": 0.11
+        "weight": 0.111
       },
       {
         "sector": "ENERGY",
-        "weight": 0.059
+        "weight": 0.055
       },
       {
         "sector": "CONSUMER STAPLES",
-        "weight": 0.041
+        "weight": 0.042
       },
       {
         "sector": "MATERIALS",
-        "weight": 0.04
+        "weight": 0.042
       },
       {
         "sector": "COMMUNICATION SERVICES",
-        "weight": 0.038
+        "weight": 0.039
       },
       {
         "sector": "UTILITIES",
@@ -22349,8 +22349,8 @@
     "divGrowth5Y": 19.57,
     "divGrowth10Y": 12.12,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
-    "numHoldings": 904,
+    "updatedAt": "2026-12-26T15:16:47.610Z",
+    "numHoldings": 864,
     "beta": null,
     "yieldTTM": null,
     "inceptionDate": "2013-08-15",
@@ -22365,64 +22365,64 @@
     "return10Y": 202.1,
     "inPortfolio": false,
     "inWatchlist": false,
-    "profileUpdatedAt": "2026-12-19T15:16:23.934Z",
+    "profileUpdatedAt": "2026-12-26T15:16:47.610Z",
     "profileSource": "AlphaVantage",
     "top10Holdings": [
       {
         "symbol": "n/a",
         "name": "SHELL PLC",
-        "weight": 0.0294
+        "weight": 0.0278
       },
       {
         "symbol": "n/a",
         "name": "SAMSUNG ELECTRONICS CO LTD",
-        "weight": 0.0227
+        "weight": 0.0225
       },
       {
         "symbol": "TTE:XPAR",
         "name": "TOTALENERGIES SE",
-        "weight": 0.0181
-      },
-      {
-        "symbol": "n/a",
-        "name": "BP PLC",
-        "weight": 0.0121
+        "weight": 0.0173
       },
       {
         "symbol": "n/a",
         "name": "TOYOTA MOTOR CORP",
-        "weight": 0.0113
+        "weight": 0.0118
+      },
+      {
+        "symbol": "n/a",
+        "name": "BP PLC",
+        "weight": 0.0115
       },
       {
         "symbol": "n/a",
         "name": "ROCHE HOLDING AG COMMON STOCK CHF.001",
-        "weight": 0.0103
-      },
-      {
-        "symbol": "n/a",
-        "name": "BHP GROUP LTD",
         "weight": 0.0102
       },
       {
         "symbol": "n/a",
+        "name": "BHP GROUP LTD",
+        "weight": 0.01
+      },
+      {
+        "symbol": "n/a",
         "name": "HSBC HOLDINGS PLC",
-        "weight": 0.0094
+        "weight": 0.009
       },
       {
         "symbol": "n/a",
         "name": "NESTLE SA",
-        "weight": 0.0085
+        "weight": 0.0088
       },
       {
         "symbol": "n/a",
-        "name": "GLENCORE PLC",
-        "weight": 0.0081
+        "name": "DEUTSCHE TELEKOM AG",
+        "weight": 0.0078
       }
     ],
     "sectorBreakdown": [
       {
         "sector": "FINANCIALS",
-        "weight": 0.183
+        "weight": 0.179
       },
       {
         "sector": "INDUSTRIALS",
@@ -22434,11 +22434,11 @@
       },
       {
         "sector": "ENERGY",
-        "weight": 0.115
+        "weight": 0.111
       },
       {
         "sector": "MATERIALS",
-        "weight": 0.099
+        "weight": 0.098
       },
       {
         "sector": "CONSUMER STAPLES",
@@ -22446,7 +22446,7 @@
       },
       {
         "sector": "INFORMATION TECHNOLOGY",
-        "weight": 0.077
+        "weight": 0.078
       },
       {
         "sector": "HEALTHCARE",
@@ -22454,7 +22454,7 @@
       },
       {
         "sector": "COMMUNICATION SERVICES",
-        "weight": 0.047
+        "weight": 0.049
       },
       {
         "sector": "UTILITIES",
@@ -22652,7 +22652,7 @@
     "divGrowth5Y": 7.17,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 384,
     "beta": null,
     "yieldTTM": null,
@@ -22955,7 +22955,7 @@
     "divGrowth5Y": 19.63,
     "divGrowth10Y": 10.61,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2800,
     "beta": 0.05,
     "yieldTTM": 2.8,
@@ -23183,7 +23183,7 @@
     "divGrowth5Y": 7.85,
     "divGrowth10Y": 2.58,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 5000,
     "beta": 0.05,
     "yieldTTM": 2.4,
@@ -23411,7 +23411,7 @@
     "divGrowth5Y": 7.58,
     "divGrowth10Y": 7.14,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 102,
     "beta": null,
     "yieldTTM": null,
@@ -23714,7 +23714,7 @@
     "divGrowth5Y": 1.87,
     "divGrowth10Y": 5.66,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2609,
     "beta": 1.12,
     "yieldTTM": 1.1,
@@ -24034,7 +24034,7 @@
     "divGrowth5Y": 1.59,
     "divGrowth10Y": 5.12,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 128,
     "beta": null,
     "yieldTTM": null,
@@ -24337,7 +24337,7 @@
     "divGrowth5Y": 9.87,
     "divGrowth10Y": 7.59,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2547,
     "beta": null,
     "yieldTTM": null,
@@ -24640,7 +24640,7 @@
     "divGrowth5Y": 4.85,
     "divGrowth10Y": 4.04,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2126,
     "beta": null,
     "yieldTTM": null,
@@ -24939,7 +24939,7 @@
     "divGrowth5Y": 6.51,
     "divGrowth10Y": 4.92,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 831,
     "beta": null,
     "yieldTTM": null,
@@ -25242,7 +25242,7 @@
     "divGrowth5Y": 1.42,
     "divGrowth10Y": 4.24,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 566,
     "beta": 0.87,
     "yieldTTM": 1.9,
@@ -25566,7 +25566,7 @@
     "divGrowth5Y": 6.07,
     "divGrowth10Y": 4.79,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 81,
     "beta": 1.05,
     "yieldTTM": 1.3,
@@ -25890,7 +25890,7 @@
     "divGrowth5Y": 6.39,
     "divGrowth10Y": 3.58,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 828,
     "beta": 0.86,
     "yieldTTM": 1.9,
@@ -26214,7 +26214,7 @@
     "divGrowth5Y": 9.54,
     "divGrowth10Y": 6.26,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 804,
     "beta": 1.07,
     "yieldTTM": 1.95,
@@ -26538,7 +26538,7 @@
     "divGrowth5Y": 18.77,
     "divGrowth10Y": 5.52,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 5107,
     "beta": null,
     "yieldTTM": null,
@@ -26745,7 +26745,7 @@
     "divGrowth5Y": 2.29,
     "divGrowth10Y": 3.38,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 78,
     "beta": 0.72,
     "yieldTTM": 3.8,
@@ -27069,7 +27069,7 @@
     "divGrowth5Y": 10.82,
     "divGrowth10Y": 6.45,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2965,
     "beta": null,
     "yieldTTM": null,
@@ -27276,7 +27276,7 @@
     "divGrowth5Y": 7.25,
     "divGrowth10Y": 6.04,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 171,
     "beta": null,
     "yieldTTM": null,
@@ -27579,7 +27579,7 @@
     "divGrowth5Y": 8.01,
     "divGrowth10Y": 6.82,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2060,
     "beta": null,
     "yieldTTM": null,
@@ -27878,7 +27878,7 @@
     "divGrowth5Y": 8.16,
     "divGrowth10Y": 5.18,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1671,
     "beta": 1.15,
     "yieldTTM": 1.3,
@@ -28202,7 +28202,7 @@
     "divGrowth5Y": 21.06,
     "divGrowth10Y": 5.93,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 374,
     "beta": null,
     "yieldTTM": null,
@@ -28505,7 +28505,7 @@
     "divGrowth5Y": 9.17,
     "divGrowth10Y": 8.5,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 485,
     "beta": null,
     "yieldTTM": null,
@@ -28808,7 +28808,7 @@
     "divGrowth5Y": 3.6,
     "divGrowth10Y": 4.76,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 397,
     "beta": 0.89,
     "yieldTTM": 2,
@@ -29132,7 +29132,7 @@
     "divGrowth5Y": 5.92,
     "divGrowth10Y": 8.37,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 692,
     "beta": 0.9,
     "yieldTTM": 1.8,
@@ -29456,7 +29456,7 @@
     "divGrowth5Y": 9.48,
     "divGrowth10Y": -5.18,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 363,
     "beta": null,
     "yieldTTM": null,
@@ -29759,7 +29759,7 @@
     "divGrowth5Y": 11.14,
     "divGrowth10Y": 6.83,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 460,
     "beta": 1.03,
     "yieldTTM": 1.2,
@@ -30083,7 +30083,7 @@
     "divGrowth5Y": 8.94,
     "divGrowth10Y": 7.19,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1951,
     "beta": 1.25,
     "yieldTTM": 1.32,
@@ -30403,7 +30403,7 @@
     "divGrowth5Y": 3.64,
     "divGrowth10Y": 6.63,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 431,
     "beta": 1.02,
     "yieldTTM": 1.8,
@@ -30727,7 +30727,7 @@
     "divGrowth5Y": 15.91,
     "divGrowth10Y": 7.2,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 622,
     "beta": 0.88,
     "yieldTTM": 3.2,
@@ -31051,7 +31051,7 @@
     "divGrowth5Y": 2.24,
     "divGrowth10Y": 2.64,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2100,
     "beta": 0.12,
     "yieldTTM": 3.4,
@@ -31279,7 +31279,7 @@
     "divGrowth5Y": 4.63,
     "divGrowth10Y": 4.23,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1770,
     "beta": 1.25,
     "yieldTTM": 1.36,
@@ -31603,7 +31603,7 @@
     "divGrowth5Y": 12.58,
     "divGrowth10Y": 4.74,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 570,
     "beta": null,
     "yieldTTM": null,
@@ -31906,7 +31906,7 @@
     "divGrowth5Y": 11.06,
     "divGrowth10Y": 4.64,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2111,
     "beta": 0.95,
     "yieldTTM": 1.8,
@@ -32230,7 +32230,7 @@
     "divGrowth5Y": 22.88,
     "divGrowth10Y": 17.42,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 93,
     "beta": null,
     "yieldTTM": null,
@@ -32437,7 +32437,7 @@
     "divGrowth5Y": 9.12,
     "divGrowth10Y": 5.99,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 823,
     "beta": null,
     "yieldTTM": null,
@@ -32740,7 +32740,7 @@
     "divGrowth5Y": 8.97,
     "divGrowth10Y": 4.21,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 51,
     "beta": 1.18,
     "yieldTTM": 0.9,
@@ -33064,7 +33064,7 @@
     "divGrowth5Y": 33.34,
     "divGrowth10Y": 17.68,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 80,
     "beta": 0.04,
     "yieldTTM": 1.3,
@@ -33292,7 +33292,7 @@
     "divGrowth5Y": 11.21,
     "divGrowth10Y": 6.82,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 121,
     "beta": null,
     "yieldTTM": null,
@@ -33595,7 +33595,7 @@
     "divGrowth5Y": 10.48,
     "divGrowth10Y": 7.76,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 85,
     "beta": 0.1,
     "yieldTTM": 1.8,
@@ -33823,7 +33823,7 @@
     "divGrowth5Y": 7.15,
     "divGrowth10Y": 1.92,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 517,
     "beta": 1.32,
     "yieldTTM": 0.52,
@@ -34147,7 +34147,7 @@
     "divGrowth5Y": 8.01,
     "divGrowth10Y": 8.97,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 63,
     "beta": 0.72,
     "yieldTTM": 1.6,
@@ -34471,7 +34471,7 @@
     "divGrowth5Y": 3.72,
     "divGrowth10Y": 6.28,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 261,
     "beta": 0.88,
     "yieldTTM": 1.8,
@@ -34791,7 +34791,7 @@
     "divGrowth5Y": 34.06,
     "divGrowth10Y": 46.36,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 37,
     "beta": 0.01,
     "yieldTTM": 0.85,
@@ -35019,7 +35019,7 @@
     "divGrowth5Y": 7.43,
     "divGrowth10Y": 4.18,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 24,
     "beta": 0.8,
     "yieldTTM": 2.8,
@@ -35343,7 +35343,7 @@
     "divGrowth5Y": 1.64,
     "divGrowth10Y": -0.13,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 156,
     "beta": 0.82,
     "yieldTTM": 3.6,
@@ -35667,7 +35667,7 @@
     "divGrowth5Y": 4.29,
     "divGrowth10Y": 5.33,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 178,
     "beta": 0.68,
     "yieldTTM": 1.8,
@@ -35991,7 +35991,7 @@
     "divGrowth5Y": 20.33,
     "divGrowth10Y": 8.68,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 101,
     "beta": null,
     "yieldTTM": null,
@@ -36198,7 +36198,7 @@
     "divGrowth5Y": 46.14,
     "divGrowth10Y": 19.6,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 92,
     "beta": 0.04,
     "yieldTTM": 1.3,
@@ -36426,7 +36426,7 @@
     "divGrowth5Y": 10.1,
     "divGrowth10Y": 8.83,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 418,
     "beta": 0.72,
     "yieldTTM": 1.5,
@@ -36750,7 +36750,7 @@
     "divGrowth5Y": 56.6,
     "divGrowth10Y": 30.63,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 108,
     "beta": null,
     "yieldTTM": null,
@@ -37053,7 +37053,7 @@
     "divGrowth5Y": 39.16,
     "divGrowth10Y": 19.53,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 250,
     "beta": 0.6,
     "yieldTTM": 1.5,
@@ -37322,7 +37322,7 @@
     "divGrowth5Y": 6.17,
     "divGrowth10Y": 3.22,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 673,
     "beta": null,
     "yieldTTM": null,
@@ -37625,7 +37625,7 @@
     "divGrowth5Y": 8.52,
     "divGrowth10Y": 4.71,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1404,
     "beta": 1.14,
     "yieldTTM": 1.9,
@@ -37949,7 +37949,7 @@
     "divGrowth5Y": 9.6,
     "divGrowth10Y": 1.72,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 116,
     "beta": 0.8,
     "yieldTTM": 3.2,
@@ -38273,7 +38273,7 @@
     "divGrowth5Y": 9.77,
     "divGrowth10Y": 6.93,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 360,
     "beta": null,
     "yieldTTM": null,
@@ -38576,7 +38576,7 @@
     "divGrowth5Y": 30.03,
     "divGrowth10Y": 9.49,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 85,
     "beta": null,
     "yieldTTM": null,
@@ -38783,7 +38783,7 @@
     "divGrowth5Y": 8.2,
     "divGrowth10Y": 7.18,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 105,
     "beta": 0.82,
     "yieldTTM": 3.6,
@@ -39107,7 +39107,7 @@
     "divGrowth5Y": 28.34,
     "divGrowth10Y": 19.6,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 145,
     "beta": null,
     "yieldTTM": null,
@@ -39410,7 +39410,7 @@
     "divGrowth5Y": 20.22,
     "divGrowth10Y": 9.54,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2029,
     "beta": 0.92,
     "yieldTTM": 2.4,
@@ -39734,7 +39734,7 @@
     "divGrowth5Y": -3.84,
     "divGrowth10Y": 3.2,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1,
     "beta": null,
     "yieldTTM": null,
@@ -39947,7 +39947,7 @@
     "divGrowth5Y": 13.07,
     "divGrowth10Y": 4.19,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 301,
     "beta": null,
     "yieldTTM": null,
@@ -40250,7 +40250,7 @@
     "divGrowth5Y": 6.83,
     "divGrowth10Y": -0.77,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 278,
     "beta": 1.2,
     "yieldTTM": 0.4,
@@ -40574,7 +40574,7 @@
     "divGrowth5Y": 5.14,
     "divGrowth10Y": 2.29,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1114,
     "beta": 1.38,
     "yieldTTM": 0.5,
@@ -40898,7 +40898,7 @@
     "divGrowth5Y": 46.18,
     "divGrowth10Y": 15.2,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1063,
     "beta": null,
     "yieldTTM": null,
@@ -41105,7 +41105,7 @@
     "divGrowth5Y": null,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1,
     "beta": 0.04,
     "yieldTTM": 0,
@@ -41333,7 +41333,7 @@
     "divGrowth5Y": 2.44,
     "divGrowth10Y": 0.57,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 74,
     "beta": null,
     "yieldTTM": null,
@@ -41636,7 +41636,7 @@
     "divGrowth5Y": 8.18,
     "divGrowth10Y": 5.58,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 4200,
     "beta": 0.06,
     "yieldTTM": 2.8,
@@ -41864,7 +41864,7 @@
     "divGrowth5Y": 27.37,
     "divGrowth10Y": 9.35,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 361,
     "beta": null,
     "yieldTTM": null,
@@ -42167,7 +42167,7 @@
     "divGrowth5Y": null,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1,
     "beta": 0.04,
     "yieldTTM": 0,
@@ -42395,7 +42395,7 @@
     "divGrowth5Y": 3.14,
     "divGrowth10Y": -2.24,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 157,
     "beta": 0.83,
     "yieldTTM": 3.7,
@@ -42719,7 +42719,7 @@
     "divGrowth5Y": 6.28,
     "divGrowth10Y": 2.39,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 297,
     "beta": null,
     "yieldTTM": null,
@@ -43022,7 +43022,7 @@
     "divGrowth5Y": 25.37,
     "divGrowth10Y": 34.28,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 156,
     "beta": null,
     "yieldTTM": null,
@@ -43325,7 +43325,7 @@
     "divGrowth5Y": 3.34,
     "divGrowth10Y": -0.16,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1000,
     "beta": 0.35,
     "yieldTTM": 5.8,
@@ -43553,7 +43553,7 @@
     "divGrowth5Y": 2.48,
     "divGrowth10Y": -0.89,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 600,
     "beta": 0.38,
     "yieldTTM": 5.6,
@@ -43781,7 +43781,7 @@
     "divGrowth5Y": 4.86,
     "divGrowth10Y": 4.72,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 173,
     "beta": 1,
     "yieldTTM": 0.95,
@@ -44105,7 +44105,7 @@
     "divGrowth5Y": null,
     "divGrowth10Y": null,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 1,
     "beta": 0.04,
     "yieldTTM": 0,
@@ -44333,7 +44333,7 @@
     "divGrowth5Y": 20.32,
     "divGrowth10Y": 10.17,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 2400,
     "beta": 0.68,
     "yieldTTM": 2.1,
@@ -44602,7 +44602,7 @@
     "divGrowth5Y": 16.04,
     "divGrowth10Y": 7.01,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 28,
     "beta": 0.88,
     "yieldTTM": 2.8,
@@ -44922,7 +44922,7 @@
     "divGrowth5Y": -20.3,
     "divGrowth10Y": -17.46,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 109,
     "beta": 1.3,
     "yieldTTM": 0.2,
@@ -45246,7 +45246,7 @@
     "divGrowth5Y": 9.22,
     "divGrowth10Y": 9.39,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 997,
     "beta": null,
     "yieldTTM": null,
@@ -45549,7 +45549,7 @@
     "divGrowth5Y": 6.65,
     "divGrowth10Y": 6.25,
     "priceSource": "Finnhub",
-    "updatedAt": "2026-12-26T01:16:47.295Z",
+    "updatedAt": "2026-12-26T15:16:47.610Z",
     "numHoldings": 993,
     "beta": null,
     "yieldTTM": null,
